@@ -5934,14 +5934,38 @@
   {
    "file": "desiderio-26.2-fabric-arreglado.jar",
    "url": "https://github.com/shusukegxe/modsitosde-miencraft-.v/releases/download/desiderio-26.2/desiderio-26.2-fabric-arreglado.jar",
-   "size": 380006056,
-   "sha1": "bd4120afff748d6f52651537c4d57caa46ba36e5"
+   "size": 380005899,
+   "sha1": "a289a2bc646a55d43576cb49c45bf7a1929b0263"
   },
   {
    "file": "yet_another_config_lib_v3-3.9.7+26.2-fabric.jar",
    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/DoR7RYgi/yet_another_config_lib_v3-3.9.7%2B26.2-fabric.jar",
    "size": 1125271,
    "sha1": "79c8ee7f8a0e775190dfff59be1e505e2f432998"
+  },
+  {
+   "file": "ferritecore-9.0.0-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+   "size": 72677,
+   "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc"
+  },
+  {
+   "file": "spark-1.10.187-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/e3hsPc1o/spark-1.10.187-fabric.jar",
+   "size": 3838499,
+   "sha1": "0940b4089affdfca37d6b6d0ea5ecae4dbd8fe98"
+  },
+  {
+   "file": "Chunky-Fabric-1.5.66.jar",
+   "url": "https://cdn.modrinth.com/data/fALzjamp/versions/86FKD9qx/Chunky-Fabric-1.5.66.jar",
+   "size": 442176,
+   "sha1": "f78eca46c3882ee637d3ba3982da217776f55fc7"
+  },
+  {
+   "file": "NoChatReports-FABRIC-MC26.2-v2.20.5.jar",
+   "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/HHDjKcBs/NoChatReports-FABRIC-MC26.2-v2.20.5.jar",
+   "size": 226061,
+   "sha1": "0ae35b482eec67e92f8c1d282d0bf986162fd474"
   }
  ]
 }
