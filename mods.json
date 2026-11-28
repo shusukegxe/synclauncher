@@ -5967,5 +5967,19 @@
    "size": 226061,
    "sha1": "0ae35b482eec67e92f8c1d282d0bf986162fd474"
   }
+ ],
+ "desiderio-original": [
+  {
+   "file": "desiderio-1.1.0.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9400/973/desiderio-1.1.0.jar",
+   "size": 370874195,
+   "sha1": "88423c39f990cdbf188a7e76de0fc98b16678236"
+  },
+  {
+   "file": "spark-1.10.53-forge.jar",
+   "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar",
+   "size": 3114590,
+   "sha1": "231fb325368c0660954f47bfb03493f5246fa4d1"
+  }
  ]
 }

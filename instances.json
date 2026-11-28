@@ -98,6 +98,14 @@
    "version": "26.2",
    "puro": true,
    "servidor_dinamico": true
+  },
+  "desiderio-original": {
+   "nombre": "Desiderio Original (1.20.1)",
+   "ruta": "desiderio-original",
+   "server": "",
+   "version": "1.20.1",
+   "loader": "forge",
+   "puro": true
   }
  }
 }
