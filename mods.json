@@ -5976,10 +5976,106 @@
    "sha1": "88423c39f990cdbf188a7e76de0fc98b16678236"
   },
   {
+   "file": "modernfix-forge-5.28.9+mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar",
+   "size": 1045690,
+   "sha1": "3bc9424f39067142bea6852c33cd6e88d8e9adf9"
+  },
+  {
+   "file": "Fastload-Reforged-mc1.20.1-3.4.0.jar",
+   "url": "https://cdn.modrinth.com/data/kCpssoSb/versions/5caSj7kt/Fastload-Reforged-mc1.20.1-3.4.0.jar",
+   "size": 66989,
+   "sha1": "27d58f123951e0404c94caf16ff9b96b442f371c"
+  },
+  {
+   "file": "FastWorkbench-1.20.1-8.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/5NYPwQRn/versions/ymC5ORfn/FastWorkbench-1.20.1-8.0.4.jar",
+   "size": 28188,
+   "sha1": "1a322a85e7c7024b8a0715c12d27b5ed0930d729"
+  },
+  {
+   "file": "rubidium-mc1.20.1-0.7.1.jar",
+   "url": "https://cdn.modrinth.com/data/4ZqxOvjD/versions/VKligEsm/rubidium-mc1.20.1-0.7.1.jar",
+   "size": 704856,
+   "sha1": "9c532360e08cca8c8dd2d94827c24fc7eaac8b4b"
+  },
+  {
+   "file": "entityculling-forge-1.12.2-mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/emm9vBGn/entityculling-forge-1.12.2-mc1.20.1.jar",
+   "size": 1529393,
+   "sha1": "f8f6564ad5a3861fbf6751438e8fd830c3da88d9"
+  },
+  {
+   "file": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+   "size": 532063,
+   "sha1": "9eacd407b7dea636d375dc47335d92f616484ea2"
+  },
+  {
+   "file": "Clumps-forge-1.20.1-12.0.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar",
+   "size": 20300,
+   "sha1": "8809c7aa6c71389e9c59abfe5def52c1cb8d4f1c"
+  },
+  {
    "file": "spark-1.10.53-forge.jar",
    "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar",
    "size": 3114590,
    "sha1": "231fb325368c0660954f47bfb03493f5246fa4d1"
+  },
+  {
+   "file": "Chunky-1.3.146.jar",
+   "url": "https://cdn.modrinth.com/data/fALzjamp/versions/4FTDk9wv/Chunky-1.3.146.jar",
+   "size": 341451,
+   "sha1": "0b782d12b4ac3b03a94c28f32e9b2d5587d1dd50"
+  },
+  {
+   "file": "cloth-config-11.1.136-forge.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar",
+   "size": 1181413,
+   "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f"
+  },
+  {
+   "file": "shulkerboxtooltip-forge-4.0.4+1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/QMp2SF1u/shulkerboxtooltip-forge-4.0.4%2B1.20.1.jar",
+   "size": 221121,
+   "sha1": "467a97815cd47ee8843f1e3b6e520ca1d6a81fe7"
+  },
+  {
+   "file": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/7JVXOe3K/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "size": 76237,
+   "sha1": "d751153e722a4e014691c83f39f5b07c6ec5333c"
+  },
+  {
+   "file": "freecam-forge-1.2.1+1.20.jar",
+   "url": "https://cdn.modrinth.com/data/XeEZ3fK2/versions/bvoDmWip/freecam-forge-1.2.1%2B1.20.jar",
+   "size": 75389,
+   "sha1": "e4224b56750a1fe3956ae73a65f4470be3e0df3b"
+  },
+  {
+   "file": "appleskin-forge-mc1.20.1-2.5.1.jar",
+   "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar",
+   "size": 47428,
+   "sha1": "81919356f84eab14258db98924b66c3c38e372b1"
+  },
+  {
+   "file": "NoChatReports-FORGE-MC1.20.1-v2.2.6.jar",
+   "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/nxKNBgJb/NoChatReports-FORGE-MC1.20.1-v2.2.6.jar",
+   "size": 199889,
+   "sha1": "ca0465e94d07fc867a6d814865f837ec75f6d6fd"
+  },
+  {
+   "file": "CustomSkinLoader_Universal-15.1.jar",
+   "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
+   "size": 222917,
+   "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
+  },
+  {
+   "file": "Safra-forge-1.20.1-3.2.jar",
+   "url": "https://cdn.modrinth.com/data/XtEbzMqr/versions/hAa7VcFU/Safra-forge-1.20.1-3.2.jar",
+   "size": 1052487,
+   "sha1": "3f9ec89e409ac72ee76d27b33e5ee397361c8a84"
   }
  ]
 }
