@@ -3529,24 +3529,6 @@
    "sha1": "83e1ae7d1fdd64ce3dee8cd25c1cdee6b6d6570d"
   },
   {
-   "file": "lambdynamiclights-4.12.4+26.2.jar",
-   "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/XVsaQXSm/lambdynamiclights-4.12.4%2B26.2.jar",
-   "size": 1344429,
-   "sha1": "c842011792dbaf95bb6243df1ad7f39c576f944d"
-  },
-  {
-   "file": "notenoughanimations-fabric-1.12.5-mc26.2.jar",
-   "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/ocinaOmO/notenoughanimations-fabric-1.12.5-mc26.2.jar",
-   "size": 1863477,
-   "sha1": "a497dfeb1a7c27c5376a9a7a54ef7634a90d9c3d"
-  },
-  {
-   "file": "firstperson-fabric-2.7.3-mc26.2.jar",
-   "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/f4rPoQxS/firstperson-fabric-2.7.3-mc26.2.jar",
-   "size": 1526783,
-   "sha1": "9a5f7f95c274ce2aa110cf19297426d63955b561"
-  },
-  {
    "file": "xaerominimap-fabric-26.2-26.6.2.jar",
    "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/kYWdcLLn/xaerominimap-fabric-26.2-26.6.2.jar",
    "size": 2225160,
@@ -3613,46 +3595,16 @@
    "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
   },
   {
-   "file": "Cinematic Interaction-Fabric-26.2-0.18.30.jar",
-   "url": "https://mediafilez.forgecdn.net/files/9345/438/Cinematic%20Interaction-Fabric-26.2-0.18.30.jar",
-   "size": 1327629,
-   "sha1": "cf928e9066eda827d51319d7bfbc84dc5eb8a56c"
-  },
-  {
    "file": "midnightlib-fabric-1.10.0+26.2.jar",
    "url": "https://cdn.modrinth.com/data/codAaoxh/versions/FYtROxFj/midnightlib-fabric-1.10.0%2B26.2.jar",
    "size": 65792,
    "sha1": "8c4ee3680ff901e39f2a04049799d2c203f85fce"
   },
   {
-   "file": "replaymod-26.2-2.6.28.jar",
-   "url": "https://cdn.modrinth.com/data/Nv2fQJo5/versions/eHbYuA7P/replaymod-26.2-2.6.28.jar",
-   "size": 15764380,
-   "sha1": "4c0a9b4fa4852af576c20083c4f07e4fea1a32f0"
-  },
-  {
-   "file": "CameraOverhaul-v2.1.2-fabric+mc[26.2].jar",
-   "url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/gjQzjTnd/CameraOverhaul-v2.1.2-fabric%2Bmc%5B26.2%5D.jar",
-   "size": 137245,
-   "sha1": "ee93254f8e96a6a57d3a1968b432422b39f9a206"
-  },
-  {
-   "file": "cinematic_respawn-26.2-fabric-1.4.3.jar",
-   "url": "https://cdn.modrinth.com/data/CFJWaa89/versions/k4Ukn0Ua/cinematic_respawn-26.2-fabric-1.4.3.jar",
-   "size": 172053,
-   "sha1": "52fb43cf6f85d308478e3f07afbf224fb5cb78fa"
-  },
-  {
    "file": "Smooth F5 v1.3.2-26.2.jar",
    "url": "https://cdn.modrinth.com/data/eSO2d8oJ/versions/f959GZMl/Smooth%20F5%20v1.3.2-26.2.jar",
    "size": 33281,
    "sha1": "bf79651818fb6ab2df40cdb42decb0077d536391"
-  },
-  {
-   "file": "afk-cinematics-1.0.5+26.2.jar",
-   "url": "https://cdn.modrinth.com/data/MjVuY1gY/versions/ggKNg45G/afk-cinematics-1.0.5%2B26.2.jar",
-   "size": 70831,
-   "sha1": "331728cd3e44e55d769355673e6286a0fc74292a"
   },
   {
    "file": "camerapture-1.10.15+mc26.2.jar",
@@ -4126,24 +4078,6 @@
    "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/Qnq8I4rX/architectury-fabric-21.1.13.jar",
    "size": 624173,
    "sha1": "1a6c88dd2d372f6aa60d27eef855bccaf8443c74"
-  },
-  {
-   "file": "sound-physics-remastered-fabric-1.5.2+26.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/sound-physics-remastered-fabric-1.5.2+26.2.jar",
-   "size": 202335,
-   "sha1": "d59f8b345a1b62b8045634eb94d2c7a8f0c3a2c9"
-  },
-  {
-   "file": "PresenceFootsteps-1.13.3+26.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/PresenceFootsteps-1.13.3+26.2.jar",
-   "size": 5749193,
-   "sha1": "07791ec2f22d779c42cb06e71cff834da9d85456"
-  },
-  {
-   "file": "AmbientSounds_FABRIC_v6.3.6_mc26.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/AmbientSounds_FABRIC_v6.3.6_mc26.2.jar",
-   "size": 84821411,
-   "sha1": "b4fa62c189907192933fae4853eeebeb6d57d836"
   },
   {
    "file": "kirin-1.22.0+26.2.jar",
