@@ -6672,6 +6672,18 @@
    "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
    "size": 222917,
    "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
+  },
+  {
+   "file": "Placebo-1.21.1-9.9.1.jar",
+   "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/kb8pGRQR/Placebo-1.21.1-9.9.1.jar",
+   "size": 324056,
+   "sha1": "1c2b8c38066d6f36209c5dadee25c184ef65202e"
+  },
+  {
+   "file": "cloth-config-15.0.130-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/DqgODWcH/cloth-config-15.0.130-neoforge.jar",
+   "size": 1151101,
+   "sha1": "4ff6b51cfb5c6cac437b18067d991a0f5f8743a7"
   }
  ],
  "recontra": [
