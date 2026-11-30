@@ -114,6 +114,14 @@
    "version": "26.2",
    "puro": true,
    "servidor_dinamico": true
+  },
+  "wonderland": {
+   "nombre": "1.20.1 Wonderland P2P",
+   "ruta": "wonderland",
+   "server": "",
+   "version": "1.20.1",
+   "loader": "forge",
+   "puro": true
   }
  }
 }
