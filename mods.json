@@ -6560,5 +6560,103 @@
    "size": 18382,
    "sha1": "fa2576297c7bd12b28aa7070e8141792bd66da4c"
   }
+ ],
+ "recontra": [
+  {
+   "file": "VanillaBackport-fabric-1.21.1-1.2.2.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/VanillaBackport-fabric-1.21.1-1.2.2.jar",
+   "size": 63988749,
+   "sha1": "acbe2ddd1425fe608cab0cd0b9e7848c4293545a"
+  },
+  {
+   "file": "Platform-fabric-1.21.1-1.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/Platform-fabric-1.21.1-1.4.jar",
+   "size": 848000,
+   "sha1": "3cbdf209292c0f02d62e3db2a54ad6fea8bbd685"
+  },
+  {
+   "file": "fabric-api-0.116.18+1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/fabric-api-0.116.18+1.21.1.jar",
+   "size": 2453884,
+   "sha1": "584d303f646287ee6be059ecb2fc451255be9ee9"
+  },
+  {
+   "file": "cloth-config-15.0.140-fabric.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/cloth-config-15.0.140-fabric.jar",
+   "size": 1157166,
+   "sha1": "5d82342a2df53fd6df712bfdd583a811572918a4"
+  },
+  {
+   "file": "sodium-fabric-0.8.13+mc1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/sodium-fabric-0.8.13+mc1.21.1.jar",
+   "size": 1574609,
+   "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1"
+  },
+  {
+   "file": "lithium-fabric-0.15.4+mc1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/lithium-fabric-0.15.4+mc1.21.1.jar",
+   "size": 797454,
+   "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63"
+  },
+  {
+   "file": "ferritecore-7.0.3-fabric.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ferritecore-7.0.3-fabric.jar",
+   "size": 123450,
+   "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad"
+  },
+  {
+   "file": "modernfix-fabric-5.25.1+mc1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/modernfix-fabric-5.25.1+mc1.21.1.jar",
+   "size": 471258,
+   "sha1": "4ab39e9c736e7204146792c545ec5b29fc0a3872"
+  },
+  {
+   "file": "entityculling-fabric-1.12.1-mc1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/entityculling-fabric-1.12.1-mc1.21.1.jar",
+   "size": 1533262,
+   "sha1": "1a28b70786ba203b160a406080232ef9834e500c"
+  },
+  {
+   "file": "ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+   "size": 342235,
+   "sha1": "5067bdff1d5cc6d2dd89986f98bd8bd7ae62fb98"
+  },
+  {
+   "file": "moreculling-fabric-1.21.1-1.0.11.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/moreculling-fabric-1.21.1-1.0.11.jar",
+   "size": 333742,
+   "sha1": "f962d360322dbc37146bf32391f80bef0d3491f3"
+  },
+  {
+   "file": "krypton-0.2.8.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/krypton-0.2.8.jar",
+   "size": 161045,
+   "sha1": "73e792eb5f120787becda4b87b6ff18b26caea50"
+  },
+  {
+   "file": "dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+   "size": 217532,
+   "sha1": "c0ee92c6d8a48e077aa9b02f3470619eab17d59c"
+  },
+  {
+   "file": "c2me-fabric-mc1.21.1-0.4.0-alpha.0.30.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/c2me-fabric-mc1.21.1-0.4.0-alpha.0.30.jar",
+   "size": 3810456,
+   "sha1": "7ce266eb1d7ff617751ed1f0ebb203662ed641b3"
+  },
+  {
+   "file": "ScalableLux-fabric-0.3.0-alpha.0.7-all.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ScalableLux-fabric-0.3.0-alpha.0.7-all.jar",
+   "size": 196331,
+   "sha1": "ff6baa9ab1f2aecf0eba5b72595085551adddc7a"
+  },
+  {
+   "file": "noisium-fabric-2.3.0+mc1.21-1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/noisium-fabric-2.3.0+mc1.21-1.21.1.jar",
+   "size": 216183,
+   "sha1": "642a672cfc60ff1e1262a39d7e160b1381c5120c"
+  }
  ]
 }
