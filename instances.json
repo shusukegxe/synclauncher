@@ -130,6 +130,14 @@
    "version": "1.21.1",
    "loader": "neoforge",
    "puro": true
+  },
+  "terrormp": {
+   "nombre": "1.20.1 Terror Multiplayer",
+   "ruta": "terrormp",
+   "server": "",
+   "version": "1.20.1",
+   "loader": "forge",
+   "puro": true
   }
  }
 }
