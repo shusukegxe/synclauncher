@@ -6537,28 +6537,101 @@
    "sha1": "2d2ba02e0a8f084ce42bf08e6cbcbf2a719b9159"
   },
   {
-   "file": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar",
-   "size": 1524256,
-   "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b"
+   "file": "sodium-neoforge-0.6.0+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Ci7BTU2N/sodium-neoforge-0.6.0%2Bmc1.21.1.jar",
+   "size": 1148443,
+   "sha1": "497c0cdf99c235cc5005f31019a77ac75cc80974"
   },
   {
-   "file": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
-   "size": 643128,
-   "sha1": "394ceee6751bb4139972337828d6b2fb61272a85"
+   "file": "lithium-neoforge-0.14.2-snapshot+mc1.21.1-build.90.jar",
+   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/KhdehJ6l/lithium-neoforge-0.14.2-snapshot%2Bmc1.21.1-build.90.jar",
+   "size": 721315,
+   "sha1": "e72f983955c36f6c3e2ccd09d41659310241344a"
   },
   {
-   "file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
-   "size": 368896,
-   "sha1": "f991166f7c82b493481c876e3c83c9fac4159671"
+   "file": "ferritecore-7.0.0-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/BkJB5PPB/ferritecore-7.0.0-neoforge.jar",
+   "size": 115359,
+   "sha1": "b82ff769aca2b8c542ce09b633bfa4ffd03c06d8"
+  },
+  {
+   "file": "noisium-neoforge-2.3.0+mc1.21-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/nJBE6tif/noisium-neoforge-2.3.0%2Bmc1.21-1.21.1.jar",
+   "size": 60296,
+   "sha1": "1bea6b61378ba80f038256c4345d9ff3b67928c4"
+  },
+  {
+   "file": "sodium-extra-neoforge-0.6.0+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/pFmw1eci/sodium-extra-neoforge-0.6.0%2Bmc1.21.1.jar",
+   "size": 367047,
+   "sha1": "7473bb42753902c639294821af13e9cd9ee735da"
+  },
+  {
+   "file": "moreculling-neoforge-1.21.1-1.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/51shyZVL/versions/GYNJ69DS/moreculling-neoforge-1.21.1-1.0.0.jar",
+   "size": 333797,
+   "sha1": "8f23a5dd162c4d6cb4f41475af29a0d83da067c3"
+  },
+  {
+   "file": "entityculling-neoforge-1.6.7-mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/VgprkY4E/entityculling-neoforge-1.6.7-mc1.21.jar",
+   "size": 68376,
+   "sha1": "a1ab198b9de80d46c0b648918c3646c5dd9af9cd"
+  },
+  {
+   "file": "entity_model_features_neoforge_1.21-2.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/5hE1VVkN/entity_model_features_neoforge_1.21-2.1.3.jar",
+   "size": 411770,
+   "sha1": "af16e84aecff88a70c5f8990941d106a9fa00217"
+  },
+  {
+   "file": "entity_texture_features_neoforge_1.21-6.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/sDShx7xX/entity_texture_features_neoforge_1.21-6.1.3.jar",
+   "size": 621808,
+   "sha1": "5f2b0fdb476162c1dd372e4d8603f86c38b4c134"
+  },
+  {
+   "file": "modernfix-neoforge-5.19.0+mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/vNbpPeOM/modernfix-neoforge-5.19.0%2Bmc1.21.jar",
+   "size": 471945,
+   "sha1": "16925c3620fb809a8ecac5fcc6810b3116434cfd"
+  },
+  {
+   "file": "ImmediatelyFast-NeoForge-1.2.19+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/scqbRe6G/ImmediatelyFast-NeoForge-1.2.19%2B1.21.1.jar",
+   "size": 267532,
+   "sha1": "5eca47060f8ba42c8d8ac04fb41f3680e6f0c03a"
   },
   {
    "file": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
    "size": 18382,
    "sha1": "fa2576297c7bd12b28aa7070e8141792bd66da4c"
+  },
+  {
+   "file": "FastWorkbench-1.21.1-9.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/5NYPwQRn/versions/IwciHwPN/FastWorkbench-1.21.1-9.1.3.jar",
+   "size": 28636,
+   "sha1": "cfe55dc815979028d2a2211e26115dbd02273f87"
+  },
+  {
+   "file": "alternate_current-mc1.21-1.9.0.jar",
+   "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/PCNyL6v4/alternate_current-mc1.21-1.9.0.jar",
+   "size": 50425,
+   "sha1": "1201c14362f2bad7062d315f8a9b26afbabd2c9c"
+  },
+  {
+   "file": "spark-1.10.97-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/mHuABI9W/spark-1.10.97-neoforge.jar",
+   "size": 3633810,
+   "sha1": "51f7c7c64224cfe817eb1c9f506094860896cbab"
+  },
+  {
+   "file": "options.txt",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/brokenscript/options.txt",
+   "size": 130,
+   "sha1": "c15f0f185b3092e08989dcd79474bc1c72490d31",
+   "destino": "raiz"
   }
  ],
  "recontra": [
