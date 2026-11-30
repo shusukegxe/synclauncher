@@ -106,6 +106,14 @@
    "version": "1.20.1",
    "loader": "forge",
    "puro": true
+  },
+  "fabulously": {
+   "nombre": "26.2 Fabulously",
+   "ruta": "fabulously",
+   "server": "cf4dwg3v.free.tryportwarp.cc:10534",
+   "version": "26.2",
+   "puro": true,
+   "servidor_dinamico": true
   }
  }
 }
