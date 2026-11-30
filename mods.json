@@ -6684,6 +6684,152 @@
    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/DqgODWcH/cloth-config-15.0.130-neoforge.jar",
    "size": 1151101,
    "sha1": "4ff6b51cfb5c6cac437b18067d991a0f5f8743a7"
+  },
+  {
+   "file": "iris-neoforge-1.8.0+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/S793sibh/iris-neoforge-1.8.0%2Bmc1.21.1.jar",
+   "size": 2419528,
+   "sha1": "17d614ca30288f87f529f9ce3f434d9ac81f2590"
+  },
+  {
+   "file": "ComplementaryReimagined_r5.9.3.zip",
+   "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/Bqen1mJX/ComplementaryReimagined_r5.9.3.zip",
+   "size": 553397,
+   "sha1": "838139b54cddb56b2e83cd260d8efd960ac536d6",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "ComplementaryUnbound_r5.9.3.zip",
+   "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/B1kyfoUZ/ComplementaryUnbound_r5.9.3.zip",
+   "size": 553400,
+   "sha1": "2ee08300e1d6f039e63eae8484dddf57b3aaaf67",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "BSL_v10.1.8.zip",
+   "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
+   "size": 1134153,
+   "sha1": "e89818c8827d0131c102fb480c3c3446624db0df",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "photon_v1.4.zip",
+   "url": "https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip",
+   "size": 3857333,
+   "sha1": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "Solas Shader V3.9.zip",
+   "url": "https://cdn.modrinth.com/data/EpQFjzrQ/versions/IsqhVpb8/Solas%20Shader%20V3.9.zip",
+   "size": 1243081,
+   "sha1": "7130b2ef691aa90f117231ba9ab01e7f6fca6fab",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+   "url": "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip",
+   "size": 1791406,
+   "sha1": "ded6c8a98305f8aff90ef781e7585b33b8452cfd",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "MakeUp-UltraFast-9.6.zip",
+   "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/t4YRxQug/MakeUp-UltraFast-9.6.zip",
+   "size": 406830,
+   "sha1": "e2a930f1ffb7ca6a56cf466c13c9e36193425a38",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "Mellow v3.5.zip",
+   "url": "https://cdn.modrinth.com/data/BUxf36AP/versions/DmXr7SxM/Mellow%20v3.5.zip",
+   "size": 1955122,
+   "sha1": "9c309a5170ae555990cf2adfde71c7ac755f560c",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "AstraLex-Shaders-V93.0.zip",
+   "url": "https://cdn.modrinth.com/data/RphJSnEs/versions/qSbtQS2o/%C2%A7r%C2%A7lAstra%C2%A74%C2%A7lLex%C2%A7r%C2%A7l_By_LexBoosT_%C2%A74%C2%A7lV93.0%C2%A7r%C2%A7l.zip",
+   "size": 3184524,
+   "sha1": "1041c11b811ee3546bca75cbb14c8c1916a2e9c3",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "miniature-shader-2.19.zip",
+   "url": "https://cdn.modrinth.com/data/UaS8ROxa/versions/LWmZ94RG/miniature-shader-2.19.zip",
+   "size": 43913,
+   "sha1": "f66501ebcc5197f72ef19065eb0fa851707d7f9f",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "Spooklementary_v2.0.4.zip",
+   "url": "https://cdn.modrinth.com/data/6uJCfiCH/versions/rcr90eRP/Spooklementary_v2.0.4.zip",
+   "size": 558206,
+   "sha1": "38651af0c334b9a5d454b903c982ccb24db0869a",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "I Like Vanilla v1.5.0b.zip",
+   "url": "https://cdn.modrinth.com/data/DoODk4HD/versions/lrndU3YJ/I%20Like%20Vanilla%20v1.5.0b.zip",
+   "size": 334513,
+   "sha1": "d681b1555f28b521f1967a8e8ed84f8c281a7aba",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "Noble v1.9.9.zip",
+   "url": "https://cdn.modrinth.com/data/sclYVqbt/versions/5g32dX2k/Noble%20v1.9.9.zip",
+   "size": 16823335,
+   "sha1": "d717efc78a6051cccbd9a5e42f2a6b243ca40192",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "Bloop-1.8.0-Alpha-3.zip",
+   "url": "https://cdn.modrinth.com/data/Q6RQF9Oa/versions/WvrEQHFq/Bloop-1.8.0-Alpha-3.zip",
+   "size": 4728538,
+   "sha1": "2d02d58f3f4259aee5c4ac56c07958a38461ba88",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "E-LITE shaders 5.1.3.zip",
+   "url": "https://cdn.modrinth.com/data/LTvf5Tji/versions/ChU59bMQ/%C2%A7lE-LITE%20shaders%205.1.3.zip",
+   "size": 546229,
+   "sha1": "69b00c8662df174034e918f4ca52c35dd2e66e9d",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "Fantasy Shaders Reimagined v1.11.zip",
+   "url": "https://cdn.modrinth.com/data/l6di6hYz/versions/nLDvebj3/Fantasy%20Shaders%20Reimagined%20v1.11.zip",
+   "size": 493160,
+   "sha1": "2d3c92ae3a979192053fab01ff61fc9bf493468a",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "Clarity 1.1.3.zip",
+   "url": "https://cdn.modrinth.com/data/rinvvngy/versions/BOa5cSU4/Clarity%201.1.3.zip",
+   "size": 66796,
+   "sha1": "11202ee317924962416e89617148b1755fec5cdd",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "RedHat_v34.3.1.zip",
+   "url": "https://cdn.modrinth.com/data/ZvitaqQh/versions/Ca8OxUZj/RedHat_v34.3.1.zip",
+   "size": 194767,
+   "sha1": "357e3062b2930a269332c94ac863e7916d023116",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "Sildur's Vibrant Shaders v2.02 Extreme.zip",
+   "url": "https://cdn.modrinth.com/data/z8EjLYqN/versions/J4RlzpKF/Sildur%27s%20Vibrant%20Shaders%20v2.02%20Extreme.zip",
+   "size": 251371,
+   "sha1": "2362f4dd27178879c30374c8f33965999bc350c8",
+   "destino": "shaderpacks"
+  },
+  {
+   "file": "BVS - Best Vanilla Shader 1.9.3.zip",
+   "url": "https://cdn.modrinth.com/data/chKtnjkM/versions/1NSEqI17/BVS%20-%20Best%20Vanilla%20Shader%201.9.3.zip",
+   "size": 66262,
+   "sha1": "5d5c866f3acb73d3edbf9c0cca4c33fde8da251b",
+   "destino": "shaderpacks"
   }
  ],
  "recontra": [
