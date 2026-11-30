@@ -1708,7 +1708,8 @@
    "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/lite262/options.txt",
    "size": 260,
    "sha1": "22b188f801407d2e923e95030fecf5561cf51201",
-   "destino": "raiz"
+   "destino": "raiz",
+   "solo_si_falta": true
   },
   {
    "file": "PatPat-1.3.2+26.2+fabric.jar",
@@ -2983,7 +2984,8 @@
    "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/terrorlite/options.txt",
    "size": 351,
    "sha1": "78c79820bc365938896220a3f83ea136d50dbec9",
-   "destino": "raiz"
+   "destino": "raiz",
+   "solo_si_falta": true
   },
   {
    "file": "PatPat-1.3.2+26.2+fabric.jar",
@@ -6544,7 +6546,8 @@
    "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/wonderland/options.txt",
    "size": 130,
    "sha1": "c15f0f185b3092e08989dcd79474bc1c72490d31",
-   "destino": "raiz"
+   "destino": "raiz",
+   "solo_si_falta": true
   },
   {
    "file": "CustomSkinLoader_Universal-15.1.jar",
@@ -6661,7 +6664,8 @@
    "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/brokenscript/options.txt",
    "size": 130,
    "sha1": "c15f0f185b3092e08989dcd79474bc1c72490d31",
-   "destino": "raiz"
+   "destino": "raiz",
+   "solo_si_falta": true
   },
   {
    "file": "CustomSkinLoader_Universal-15.1.jar",
