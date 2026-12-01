@@ -7264,6 +7264,84 @@
    "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
    "size": 121559,
    "sha1": "9563692efb708b6b568df27a01ec52f6311928ef"
+  },
+  {
+   "file": "the_knocker-1.5.2-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/hTju2zcV/versions/JnhR7dWq/the_knocker-1.5.2-neoforge-1.21.1.jar",
+   "size": 993804,
+   "sha1": "96ebf978760c7e6f7f7bf2152f6079925621c3fc"
+  },
+  {
+   "file": "forge-weeping_angels-mc1.21-v1.0.5-forge.jar",
+   "url": "https://cdn.modrinth.com/data/TEzJJY7H/versions/gkP5Pj73/forge-weeping_angels-mc1.21-v1.0.5-forge.jar",
+   "size": 2996126,
+   "sha1": "2f5843d18e0fe3905d3569cc19022d4f2f7e7570"
+  },
+  {
+   "file": "the_hollowed-0.9.3-neoforge-1.20.4.jar",
+   "url": "https://cdn.modrinth.com/data/7pRlNVU0/versions/i4YzAtRa/the_hollowed-0.9.3-neoforge-1.20.4.jar",
+   "size": 1071100,
+   "sha1": "c68950fef5702a89724cf38e280eeaec44d4dc83"
+  },
+  {
+   "file": "sound-physics-remastered-neoforge-1.21.1-1.5.1.jar",
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/Dd2tmpsk/sound-physics-remastered-neoforge-1.21.1-1.5.1.jar",
+   "size": 202454,
+   "sha1": "a5ac35ccb902231047709530a5708fb71dc3e3b5"
+  },
+  {
+   "file": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar",
+   "size": 1524256,
+   "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b"
+  },
+  {
+   "file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+   "size": 368896,
+   "sha1": "f991166f7c82b493481c876e3c83c9fac4159671"
+  },
+  {
+   "file": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+   "size": 774220,
+   "sha1": "97212e45c963730bbfc7c44780df99317814c21b"
+  },
+  {
+   "file": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+   "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+   "size": 18382,
+   "sha1": "fa2576297c7bd12b28aa7070e8141792bd66da4c"
+  },
+  {
+   "file": "alternate_current-mc1.21-1.9.0.jar",
+   "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/PCNyL6v4/alternate_current-mc1.21-1.9.0.jar",
+   "size": 50425,
+   "sha1": "1201c14362f2bad7062d315f8a9b26afbabd2c9c"
+  },
+  {
+   "file": "noisium-neoforge-2.3.0+mc1.21-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/nJBE6tif/noisium-neoforge-2.3.0%2Bmc1.21-1.21.1.jar",
+   "size": 60296,
+   "sha1": "1bea6b61378ba80f038256c4345d9ff3b67928c4"
+  },
+  {
+   "file": "moreculling-neoforge-1.21.1-1.0.7.jar",
+   "url": "https://cdn.modrinth.com/data/51shyZVL/versions/BvOuEhk4/moreculling-neoforge-1.21.1-1.0.7.jar",
+   "size": 344279,
+   "sha1": "834cc35294be3bb514bc0ba571ab7337961af383"
+  },
+  {
+   "file": "cloth-config-15.0.140-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar",
+   "size": 1163890,
+   "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2"
+  },
+  {
+   "file": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+   "size": 220193,
+   "sha1": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e"
   }
  ]
 }
