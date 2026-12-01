@@ -6836,6 +6836,36 @@
    "url": "https://cdn.modrinth.com/data/eEGSRZhq/versions/B3HCcecM/backrooms-2.0.0.jar",
    "size": 311746,
    "sha1": "2994d905871bc615287fb85c584bf35d768be08c"
+  },
+  {
+   "file": "places-0.5.5-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Ic0nDh2h/versions/Qeq2ckbB/places-0.5.5-neoforge-1.21.1.jar",
+   "size": 128015428,
+   "sha1": "0ebee1a87176657c1c47f74861fc398395e380e7"
+  },
+  {
+   "file": "continuity-3.0.0+1.21.neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/1IjD5062/versions/eXGUs5sy/continuity-3.0.0%2B1.21.neoforge.jar",
+   "size": 1014626,
+   "sha1": "0aecd2d043ac25299254623fafdd9129ab2ba9c2"
+  },
+  {
+   "file": "backbone-neoforge-1.2.3.jar",
+   "url": "https://cdn.modrinth.com/data/cUdfdzGr/versions/PLihP7TD/backbone-neoforge-1.2.3.jar",
+   "size": 84864,
+   "sha1": "14dbfab328d218088edb96be38482ab3f3be8cd6"
+  },
+  {
+   "file": "connector-2.0.0-beta.17+1.21.1-full.jar",
+   "url": "https://cdn.modrinth.com/data/u58R1TMW/versions/IITF0PRC/connector-2.0.0-beta.17%2B1.21.1-full.jar",
+   "size": 4573244,
+   "sha1": "15e652d3628b1bcb644b93576fcab154496f770a"
+  },
+  {
+   "file": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Aqlf1Shp/versions/C4eskNuR/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
+   "size": 5612888,
+   "sha1": "1fe1ca9f440cd30c86186e42505694b70ececc11"
   }
  ],
  "recontra": [
@@ -7148,12 +7178,6 @@
    "url": "https://mediafilez.forgecdn.net/files/5951/921/porkyslegacy_eoc-1.1.333-forge-1.20.1.jar",
    "size": 16094515,
    "sha1": "525b28cdf83085983cb738c9ad37ad99919c8458"
-  },
-  {
-   "file": "places-0.4.9a-forge-1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/Ic0nDh2h/versions/EqSPx4YH/places-0.4.9a-forge-1.20.1.jar",
-   "size": 117809412,
-   "sha1": "10dc34c1e7b872312e10fc11409535068039f0bf"
   }
  ]
 }
