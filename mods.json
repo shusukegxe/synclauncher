@@ -6830,6 +6830,12 @@
    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/pFmw1eci/sodium-extra-neoforge-0.6.0%2Bmc1.21.1.jar",
    "size": 367047,
    "sha1": "7473bb42753902c639294821af13e9cd9ee735da"
+  },
+  {
+   "file": "backrooms-2.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/eEGSRZhq/versions/B3HCcecM/backrooms-2.0.0.jar",
+   "size": 311746,
+   "sha1": "2994d905871bc615287fb85c584bf35d768be08c"
   }
  ],
  "recontra": [
@@ -7142,6 +7148,12 @@
    "url": "https://mediafilez.forgecdn.net/files/5951/921/porkyslegacy_eoc-1.1.333-forge-1.20.1.jar",
    "size": 16094515,
    "sha1": "525b28cdf83085983cb738c9ad37ad99919c8458"
+  },
+  {
+   "file": "places-0.4.9a-forge-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/Ic0nDh2h/versions/EqSPx4YH/places-0.4.9a-forge-1.20.1.jar",
+   "size": 117809412,
+   "sha1": "10dc34c1e7b872312e10fc11409535068039f0bf"
   }
  ]
 }
