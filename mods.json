@@ -7258,6 +7258,12 @@
    "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
    "size": 222917,
    "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
+  },
+  {
+   "file": "ferritecore-7.0.3-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
+   "size": 121559,
+   "sha1": "9563692efb708b6b568df27a01ec52f6311928ef"
   }
  ]
 }
