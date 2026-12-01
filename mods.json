@@ -6686,12 +6686,6 @@
    "sha1": "4ff6b51cfb5c6cac437b18067d991a0f5f8743a7"
   },
   {
-   "file": "iris-neoforge-1.8.0+mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/S793sibh/iris-neoforge-1.8.0%2Bmc1.21.1.jar",
-   "size": 2419528,
-   "sha1": "17d614ca30288f87f529f9ce3f434d9ac81f2590"
-  },
-  {
    "file": "ComplementaryReimagined_r5.9.3.zip",
    "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/Bqen1mJX/ComplementaryReimagined_r5.9.3.zip",
    "size": 553397,
@@ -6830,6 +6824,12 @@
    "size": 66262,
    "sha1": "5d5c866f3acb73d3edbf9c0cca4c33fde8da251b",
    "destino": "shaderpacks"
+  },
+  {
+   "file": "iris-neoforge-1.8.12+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/t3ruzodq/iris-neoforge-1.8.12%2Bmc1.21.1.jar",
+   "size": 2438548,
+   "sha1": "a3e6355915c7d3b2bc392724795113e51d289378"
   }
  ],
  "recontra": [
