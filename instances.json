@@ -138,6 +138,14 @@
    "version": "1.20.1",
    "loader": "forge",
    "puro": true
+  },
+  "terrorpuro": {
+   "nombre": "1.21.1 Terror Puro",
+   "ruta": "terrorpuro",
+   "server": "",
+   "version": "1.21.1",
+   "loader": "neoforge",
+   "puro": true
   }
  }
 }

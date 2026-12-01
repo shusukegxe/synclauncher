@@ -7191,5 +7191,67 @@
    "size": 16094515,
    "sha1": "525b28cdf83085983cb738c9ad37ad99919c8458"
   }
+ ],
+ "terrorpuro": [
+  {
+   "file": "thebrokenscript-neoforge-2.0.5-hotfix+mc1.21.1-build.3850.jar",
+   "url": "https://cdn.modrinth.com/data/TocuaDpt/versions/s3f4vrvX/thebrokenscript-neoforge-2.0.5-hotfix%2Bmc1.21.1-build.3850.jar",
+   "size": 312903190,
+   "sha1": "a42a86d7fd547badf7c74f85570bdc2d3ba1a254"
+  },
+  {
+   "file": "backrooms-2.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/eEGSRZhq/versions/B3HCcecM/backrooms-2.0.0.jar",
+   "size": 311746,
+   "sha1": "2994d905871bc615287fb85c584bf35d768be08c"
+  },
+  {
+   "file": "places-0.5.5-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Ic0nDh2h/versions/Qeq2ckbB/places-0.5.5-neoforge-1.21.1.jar",
+   "size": 128015428,
+   "sha1": "0ebee1a87176657c1c47f74861fc398395e380e7"
+  },
+  {
+   "file": "continuity-3.0.0+1.21.neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/1IjD5062/versions/eXGUs5sy/continuity-3.0.0%2B1.21.neoforge.jar",
+   "size": 1014626,
+   "sha1": "0aecd2d043ac25299254623fafdd9129ab2ba9c2"
+  },
+  {
+   "file": "backbone-neoforge-1.2.3.jar",
+   "url": "https://cdn.modrinth.com/data/cUdfdzGr/versions/PLihP7TD/backbone-neoforge-1.2.3.jar",
+   "size": 84864,
+   "sha1": "14dbfab328d218088edb96be38482ab3f3be8cd6"
+  },
+  {
+   "file": "connector-2.0.0-beta.17+1.21.1-full.jar",
+   "url": "https://cdn.modrinth.com/data/u58R1TMW/versions/IITF0PRC/connector-2.0.0-beta.17%2B1.21.1-full.jar",
+   "size": 4573244,
+   "sha1": "15e652d3628b1bcb644b93576fcab154496f770a"
+  },
+  {
+   "file": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Aqlf1Shp/versions/C4eskNuR/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
+   "size": 5612888,
+   "sha1": "1fe1ca9f440cd30c86186e42505694b70ececc11"
+  },
+  {
+   "file": "ArPhEx-4.1.1-neoforge-1.21.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/6098/123/ArPhEx-4.1.1-neoforge-1.21.1.jar",
+   "size": 8468106,
+   "sha1": "4bca62c3a6606b5cc187364c4ba8eaacd00bc6e3"
+  },
+  {
+   "file": "geckolib-neoforge-1.21.1-4.9.6.jar",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+   "size": 639024,
+   "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0"
+  },
+  {
+   "file": "Safra-neoforge-1.21.1-3.2.jar",
+   "url": "https://cdn.modrinth.com/data/XtEbzMqr/versions/H1x4MHnv/Safra-neoforge-1.21.1-3.2.jar",
+   "size": 990588,
+   "sha1": "2d2ba02e0a8f084ce42bf08e6cbcbf2a719b9159"
+  }
  ]
 }
