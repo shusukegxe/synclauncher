@@ -7130,6 +7130,18 @@
    "url": "https://mediafilez.forgecdn.net/files/9935/954/ARACHNID-2.0.0.jar",
    "size": 15470259,
    "sha1": "59cab9a80d8b57459e27a879148c8e78612c4109"
+  },
+  {
+   "file": "1.20.1_spider_moth_dweller-1.0.11.jar",
+   "url": "https://mediafilez.forgecdn.net/files/5067/263/1.20.1_spider_moth_dweller-1.0.11.jar",
+   "size": 1252924,
+   "sha1": "a9c272a3d2382de6e658ee0cc645c032027f6e63"
+  },
+  {
+   "file": "porkyslegacy_eoc-1.1.333-forge-1.20.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/5951/921/porkyslegacy_eoc-1.1.333-forge-1.20.1.jar",
+   "size": 16094515,
+   "sha1": "525b28cdf83085983cb738c9ad37ad99919c8458"
   }
  ]
 }
