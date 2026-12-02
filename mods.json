@@ -7336,6 +7336,24 @@
    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
    "size": 220193,
    "sha1": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e"
+  },
+  {
+   "file": "veinminer-neoforge-2.14.1+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/hVrwHlYt/veinminer-neoforge-2.14.1%2B1.21.1.jar",
+   "size": 1258412,
+   "sha1": "1d61424b673a49ab178b63309fc563b1ba100f9e"
+  },
+  {
+   "file": "TreeChop-1.21.1-neoforge-0.19.3.jar",
+   "url": "https://cdn.modrinth.com/data/gHoB7SHO/versions/iLXWmfax/TreeChop-1.21.1-neoforge-0.19.3.jar",
+   "size": 517750,
+   "sha1": "7bf7c1bde0f574e3fb9077115a2d4f59e534486c"
+  },
+  {
+   "file": "KotlinLangForge-2.20.1-k2.4.21-3.0+neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/1vrSzlao/versions/vSEW1q8r/KotlinLangForge-2.20.1-k2.4.21-3.0%2Bneoforge.jar",
+   "size": 8244141,
+   "sha1": "d5f0e1027e276105b3daef7df899aa9bb6336c04"
   }
  ]
 }
