@@ -7354,6 +7354,18 @@
    "url": "https://cdn.modrinth.com/data/1vrSzlao/versions/vSEW1q8r/KotlinLangForge-2.20.1-k2.4.21-3.0%2Bneoforge.jar",
    "size": 8244141,
    "sha1": "d5f0e1027e276105b3daef7df899aa9bb6336c04"
+  },
+  {
+   "file": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/7461/802/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+   "size": 1015871,
+   "sha1": "3b9253fcfaa11586ce528fbc0a26175991c9408f"
+  },
+  {
+   "file": "Ksyxis-1.4.6.jar",
+   "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
+   "size": 23873,
+   "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f"
   }
  ]
 }
