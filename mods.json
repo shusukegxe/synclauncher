@@ -7494,6 +7494,42 @@
    "sha1": "588180ddc78759d985f661fd37d744c9b8cda5e4",
    "destino": "resourcepacks",
    "solo_si_falta": true
+  },
+  {
+   "file": "canary-mc1.20.1-0.3.3.jar",
+   "url": "https://cdn.modrinth.com/data/qa2H4BS9/versions/lauzXB0n/canary-mc1.20.1-0.3.3.jar",
+   "size": 594191,
+   "sha1": "898abd9e337ef1c677ce93f5589497a09c7e9850"
+  },
+  {
+   "file": "entityculling-forge-1.12.2-mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/emm9vBGn/entityculling-forge-1.12.2-mc1.20.1.jar",
+   "size": 1529393,
+   "sha1": "f8f6564ad5a3861fbf6751438e8fd830c3da88d9"
+  },
+  {
+   "file": "modernfix-forge-5.28.9+mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar",
+   "size": 1045690,
+   "sha1": "3bc9424f39067142bea6852c33cd6e88d8e9adf9"
+  },
+  {
+   "file": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+   "size": 532063,
+   "sha1": "9eacd407b7dea636d375dc47335d92f616484ea2"
+  },
+  {
+   "file": "memoryleakfix-forge-1.17+-1.1.2.jar",
+   "url": "https://cdn.modrinth.com/data/NRjRiSSD/versions/AK7fR5Ja/memoryleakfix-forge-1.17%2B-1.1.2.jar",
+   "size": 158689,
+   "sha1": "36b7e4aaea3814fac6428a628d3e18988b24f250"
+  },
+  {
+   "file": "embeddium-0.3.31+mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+   "size": 1320675,
+   "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f"
   }
  ]
 }
