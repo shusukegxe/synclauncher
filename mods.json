@@ -7397,5 +7397,63 @@
    "size": 28636,
    "sha1": "cfe55dc815979028d2a2211e26115dbd02273f87"
   }
+ ],
+ "theboiledone": [
+  {
+   "file": "boiled_reimagined-1.0.12-forge-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/R66x3b6s/versions/ZQ9TvLGM/boiled_reimagined-1.0.12-forge-1.20.1.jar",
+   "size": 4928773,
+   "sha1": "048298c2a65c3a714cb575f0500c65e3a761a23b"
+  },
+  {
+   "file": "geckolib-forge-1.20.1-4.8.6.jar",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar",
+   "size": 1045192,
+   "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89"
+  },
+  {
+   "file": "Safra-forge-1.20.1-3.2.jar",
+   "url": "https://cdn.modrinth.com/data/XtEbzMqr/versions/hAa7VcFU/Safra-forge-1.20.1-3.2.jar",
+   "size": 1052487,
+   "sha1": "3f9ec89e409ac72ee76d27b33e5ee397361c8a84"
+  },
+  {
+   "file": "CustomSkinLoader_Universal-15.1.jar",
+   "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
+   "size": 222917,
+   "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
+  },
+  {
+   "file": "ferritecore-6.0.1-forge.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar",
+   "size": 123034,
+   "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba"
+  },
+  {
+   "file": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+   "size": 206984,
+   "sha1": "944b4673bcab118f411d050b2cd6b693262bb664"
+  },
+  {
+   "file": "BoiledOneUnleashed-forge-1.20.1-1.1.jar",
+   "url": "https://cdn.modrinth.com/data/VsbTo4aa/versions/lE5WZas4/BoiledOneUnleashed-forge-1.20.1-1.1.jar",
+   "size": 1241364,
+   "sha1": "a5769731cf785457bee8303432307a4bd5659f03"
+  },
+  {
+   "file": "BoiledOneReclaimed-1.0.5.jar",
+   "url": "https://cdn.modrinth.com/data/TpXrI6vL/versions/tbhguYqp/BoiledOneReclaimed-1.0.5.jar",
+   "size": 4403460,
+   "sha1": "eb8561d5955f907c643bf9a517767363148bc466"
+  },
+  {
+   "file": "options.txt",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/theboiledone/options.txt",
+   "size": 130,
+   "sha1": "c15f0f185b3092e08989dcd79474bc1c72490d31",
+   "destino": "raiz",
+   "solo_si_falta": true
+  }
  ]
 }

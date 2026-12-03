@@ -1,0 +1,8 @@
+renderDistance:6
+simulationDistance:5
+graphicsMode:1
+maxFps:120
+gamma:1.0
+sensitivity:0.5
+soundCategory_master:0.8
+mipmapLevels:4
