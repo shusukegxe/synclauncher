@@ -6602,8 +6602,8 @@
   {
    "file": "options.txt",
    "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/brokenscript/options.txt",
-   "size": 130,
-   "sha1": "c15f0f185b3092e08989dcd79474bc1c72490d31",
+   "size": 186,
+   "sha1": "a5545ef65a625d5b2be18166899c3764ac3f9f0e",
    "destino": "raiz",
    "solo_si_falta": true
   },
@@ -6896,6 +6896,14 @@
    "url": "https://cdn.modrinth.com/data/1vrSzlao/versions/vSEW1q8r/KotlinLangForge-2.20.1-k2.4.21-3.0%2Bneoforge.jar",
    "size": 8244141,
    "sha1": "d5f0e1027e276105b3daef7df899aa9bb6336c04"
+  },
+  {
+   "file": "Alphapack.zip",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/alphapack/Alphapack.zip",
+   "size": 5551384,
+   "sha1": "588180ddc78759d985f661fd37d744c9b8cda5e4",
+   "destino": "resourcepacks",
+   "solo_si_falta": true
   }
  ],
  "recontra": [
@@ -7065,9 +7073,9 @@
   },
   {
    "file": "options.txt",
-   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/wonderland/options.txt",
-   "size": 130,
-   "sha1": "c15f0f185b3092e08989dcd79474bc1c72490d31",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/terrormp/options.txt",
+   "size": 186,
+   "sha1": "a5545ef65a625d5b2be18166899c3764ac3f9f0e",
    "destino": "raiz",
    "solo_si_falta": true
   },
@@ -7208,6 +7216,14 @@
    "url": "https://mediafilez.forgecdn.net/files/5951/921/porkyslegacy_eoc-1.1.333-forge-1.20.1.jar",
    "size": 16094515,
    "sha1": "525b28cdf83085983cb738c9ad37ad99919c8458"
+  },
+  {
+   "file": "Alphapack.zip",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/alphapack/Alphapack.zip",
+   "size": 5551384,
+   "sha1": "588180ddc78759d985f661fd37d744c9b8cda5e4",
+   "destino": "resourcepacks",
+   "solo_si_falta": true
   }
  ],
  "terrorpuro": [
@@ -7396,6 +7412,22 @@
    "url": "https://cdn.modrinth.com/data/5NYPwQRn/versions/IwciHwPN/FastWorkbench-1.21.1-9.1.3.jar",
    "size": 28636,
    "sha1": "cfe55dc815979028d2a2211e26115dbd02273f87"
+  },
+  {
+   "file": "Alphapack.zip",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/alphapack/Alphapack.zip",
+   "size": 5551384,
+   "sha1": "588180ddc78759d985f661fd37d744c9b8cda5e4",
+   "destino": "resourcepacks",
+   "solo_si_falta": true
+  },
+  {
+   "file": "options.txt",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/terrorpuro/options.txt",
+   "size": 186,
+   "sha1": "a5545ef65a625d5b2be18166899c3764ac3f9f0e",
+   "destino": "raiz",
+   "solo_si_falta": true
   }
  ],
  "theboiledone": [
@@ -7450,9 +7482,17 @@
   {
    "file": "options.txt",
    "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/theboiledone/options.txt",
-   "size": 130,
-   "sha1": "c15f0f185b3092e08989dcd79474bc1c72490d31",
+   "size": 186,
+   "sha1": "a5545ef65a625d5b2be18166899c3764ac3f9f0e",
    "destino": "raiz",
+   "solo_si_falta": true
+  },
+  {
+   "file": "Alphapack.zip",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/alphapack/Alphapack.zip",
+   "size": 5551384,
+   "sha1": "588180ddc78759d985f661fd37d744c9b8cda5e4",
+   "destino": "resourcepacks",
    "solo_si_falta": true
   }
  ]
