@@ -7589,5 +7589,171 @@
    "size": 282474,
    "sha1": "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f"
   }
+ ],
+ "alphanostalgia": [
+  {
+   "file": "moderner-beta-fabric-4.1.10+1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/xkrdwmh2/versions/U9E9pkTV/moderner-beta-fabric-4.1.10%2B1.20.1.jar",
+   "size": 2343641,
+   "sha1": "5a79ebf113bd2dcc3ed2333f39e54da1b8e75132"
+  },
+  {
+   "file": "NostalgicTweaks-mc1.20.1-Fabric-2.0.0-beta.922.jar",
+   "url": "https://cdn.modrinth.com/data/l1rj36Ob/versions/reUPJIcX/NostalgicTweaks-mc1.20.1-Fabric-2.0.0-beta.922.jar",
+   "size": 11307007,
+   "sha1": "cd9c9fa2cc03607d76238fd46972f25d796087ce"
+  },
+  {
+   "file": "lyricsplus-4.0.0+mc1.20-1.20.6.jar",
+   "url": "https://cdn.modrinth.com/data/osdgU9Kf/versions/snihDXQ4/lyricsplus-4.0.0%2Bmc1.20-1.20.6.jar",
+   "size": 558593,
+   "sha1": "694187907e15c597d0e629a2cc0e9a5179ba8c13"
+  },
+  {
+   "file": "fabric-api-0.92.13+1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/yrEIcolH/fabric-api-0.92.13%2B1.20.1.jar",
+   "size": 2137259,
+   "sha1": "075a98bb7ad393f2965f10a129302074e1d61074"
+  },
+  {
+   "file": "architectury-9.2.14-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WbL7MStR/architectury-9.2.14-fabric.jar",
+   "size": 585207,
+   "sha1": "4fa65e32dbf63a871a30fe8ec6fbff9a4b8d007d"
+  },
+  {
+   "file": "cloth-config-11.1.136-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/2xQdCMyG/cloth-config-11.1.136-fabric.jar",
+   "size": 1172214,
+   "sha1": "d5fe84a0cc9ed5c7290a76ba570e1f8716afecab"
+  },
+  {
+   "file": "modmenu-7.2.2.jar",
+   "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/lEkperf6/modmenu-7.2.2.jar",
+   "size": 721366,
+   "sha1": "099c68feeb74887cbbbd8ce9a27c6123804a2c5a"
+  },
+  {
+   "file": "sodium-fabric-0.5.13+mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/OihdIimA/sodium-fabric-0.5.13%2Bmc1.20.1.jar",
+   "size": 971552,
+   "sha1": "bcdbf37d9494e405cba210d7a80ed58e756297b5"
+  },
+  {
+   "file": "indium-1.0.36+mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/Orvt0mRa/versions/nQHYSjxO/indium-1.0.36%2Bmc1.20.1.jar",
+   "size": 105382,
+   "sha1": "d824614e7a173d273167969f427702f51846aca7"
+  },
+  {
+   "file": "lithium-fabric-mc1.20.1-0.11.4.jar",
+   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/iEcXOkz4/lithium-fabric-mc1.20.1-0.11.4.jar",
+   "size": 691483,
+   "sha1": "048227ed60a3005cf9fa55880dfe0cf20b0ba680"
+  },
+  {
+   "file": "ferritecore-6.0.1-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/unerR5MN/ferritecore-6.0.1-fabric.jar",
+   "size": 125197,
+   "sha1": "8fa3b84fc5860dbc30fdf8cced02af68dffcf3fa"
+  },
+  {
+   "file": "entityculling-fabric-1.12.2-mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/rYDYcz8z/entityculling-fabric-1.12.2-mc1.20.1.jar",
+   "size": 1531140,
+   "sha1": "6c8f57ac4666f8fca5ee332ef7ca7a6e530ff7f0"
+  },
+  {
+   "file": "ImmediatelyFast-Fabric-1.5.5+1.20.4.jar",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/iwYUrQJO/ImmediatelyFast-Fabric-1.5.5%2B1.20.4.jar",
+   "size": 348818,
+   "sha1": "9f0110b60dc752ca093f2fc10a72d221b6dc8ac3"
+  },
+  {
+   "file": "memoryleakfix-fabric-1.17+-1.1.5.jar",
+   "url": "https://cdn.modrinth.com/data/NRjRiSSD/versions/5xvCCRjJ/memoryleakfix-fabric-1.17%2B-1.1.5.jar",
+   "size": 49334,
+   "sha1": "784bbbe9c64ac9d3d4ad19786c02291e607fcf4e"
+  },
+  {
+   "file": "krypton-0.2.3.jar",
+   "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/jiDwS0W1/krypton-0.2.3.jar",
+   "size": 185895,
+   "sha1": "4d499819effd8afe811e5d93952fcc46765a00df"
+  },
+  {
+   "file": "dynamic-fps-3.11.4+minecraft-1.20.0-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/QwPQBhiQ/dynamic-fps-3.11.4%2Bminecraft-1.20.0-fabric.jar",
+   "size": 223261,
+   "sha1": "38196ee5bcfb3605f9bb9e52a45916b250216313"
+  },
+  {
+   "file": "Clumps-fabric-1.20.1-12.0.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/hefSwtn6/Clumps-fabric-1.20.1-12.0.0.4.jar",
+   "size": 21987,
+   "sha1": "a20cfe0b0ee0b897887f81c4919af9d220ba22e7"
+  },
+  {
+   "file": "moreculling-1.20.1-0.24.6.jar",
+   "url": "https://cdn.modrinth.com/data/51shyZVL/versions/MI90wAbW/moreculling-1.20.1-0.24.6.jar",
+   "size": 274523,
+   "sha1": "c99e1ede1b0a6b90467078a8abdd6259c83d77f4"
+  },
+  {
+   "file": "Ksyxis-1.4.6.jar",
+   "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
+   "size": 23873,
+   "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f"
+  },
+  {
+   "file": "Safra-fabric-1.20.1-3.2.jar",
+   "url": "https://cdn.modrinth.com/data/XtEbzMqr/versions/IoWBVGBn/Safra-fabric-1.20.1-3.2.jar",
+   "size": 955381,
+   "sha1": "10d373a1b8ef2e3420642affa0b49435323788e5"
+  },
+  {
+   "file": "CustomSkinLoader_Universal-15.1.jar",
+   "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
+   "size": 222917,
+   "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
+  },
+  {
+   "file": "untitledlog-1.0.4+beta-1.20.1.jar",
+   "url": "https://edge.forgecdn.net/files/7842/071/untitledlog-1.0.4+beta-1.20.1.jar",
+   "size": 22569016,
+   "sha1": "6f03b7b6242c4f02d2be4527cc23fa71029f0484"
+  },
+  {
+   "file": "golden-days-base-16.8-[1.20-to-26.4].zip",
+   "url": "https://cdn.modrinth.com/data/BFzJ6aQL/versions/NuAGXyft/golden-days-base-16.8-%5B1.20-to-26.4%5D.zip",
+   "size": 5659187,
+   "sha1": "c00349c0115bf8192d12b1ef4945679a735989ae",
+   "destino": "resourcepacks",
+   "solo_si_falta": true
+  },
+  {
+   "file": "golden-days-alpha-16.8-[1.20-to-26.4].zip",
+   "url": "https://cdn.modrinth.com/data/GalExSh7/versions/iVxC71PM/golden-days-alpha-16.8-%5B1.20-to-26.4%5D.zip",
+   "size": 386684,
+   "sha1": "d8d13fb6641b3c2ef4d031b56c31c02a712b079c",
+   "destino": "resourcepacks",
+   "solo_si_falta": true
+  },
+  {
+   "file": "Alphapack.zip",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/alphapack/Alphapack.zip",
+   "size": 5551384,
+   "sha1": "588180ddc78759d985f661fd37d744c9b8cda5e4",
+   "destino": "resourcepacks",
+   "solo_si_falta": true
+  },
+  {
+   "file": "options.txt",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/alphanostalgia/options.txt",
+   "size": 283,
+   "sha1": "0e46a83ed9eac8cc7bbed7233433180ba658a92b",
+   "destino": "raiz",
+   "solo_si_falta": true
+  }
  ]
 }
