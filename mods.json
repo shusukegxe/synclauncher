@@ -7822,6 +7822,18 @@
    "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/s5eFLITc/iris-1.7.6%2Bmc1.20.1.jar",
    "size": 2726899,
    "sha1": "880c0b9ce38bb4997645793407c1801df83f4233"
+  },
+  {
+   "file": "noisium-fabric-2.3.0+mc1.20-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/erSJnRcq/noisium-fabric-2.3.0%2Bmc1.20-1.20.1.jar",
+   "size": 214902,
+   "sha1": "be85535cf1efe82bd8c41bcf851becaad498a598"
+  },
+  {
+   "file": "lazydfu-0.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/hvFnDODi/versions/0.1.3/lazydfu-0.1.3.jar",
+   "size": 14531,
+   "sha1": "0dfa8b03ed408fb7fdada29e01cfebba02af1049"
   }
  ]
 }
