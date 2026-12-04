@@ -3,7 +3,9 @@
  "instances": {
   "bros": {
    "nombre": "1.21.1",
-   "ruta": "bros"
+   "ruta": "bros",
+   "version": "26.2",
+   "loader": "fabric"
   },
   "backrooms": {
    "nombre": "1.20.1",
