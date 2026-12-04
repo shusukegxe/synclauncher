@@ -7768,22 +7768,10 @@
    "sha1": "b06a2eb31bcfe3d98463d1323e4787ac2b378bff"
   },
   {
-   "file": "firstperson-fabric-2.7.3-mc1.20.1.jar",
-   "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/vSfLd8fO/firstperson-fabric-2.7.3-mc1.20.1.jar",
-   "size": 1543580,
-   "sha1": "f685dbdf86c0356ed3e10a84d4e20bcac02de6d2"
-  },
-  {
    "file": "notenoughanimations-fabric-1.12.7-mc1.20.1.jar",
    "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/PdFmKT5K/notenoughanimations-fabric-1.12.7-mc1.20.1.jar",
    "size": 1872786,
    "sha1": "5e31920726dbf8a6d6427de0b7775bbc1f9d0d27"
-  },
-  {
-   "file": "voicechat-fabric-1.20.1-2.6.22.jar",
-   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/u5T0ji6n/voicechat-fabric-1.20.1-2.6.22.jar",
-   "size": 5279173,
-   "sha1": "389d1b23340cb3ef547b021cfd6378b1bb1bd22a"
   },
   {
    "file": "fallingleaves-1.15.6+1.20.1.jar",
