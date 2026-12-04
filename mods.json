@@ -7718,12 +7718,6 @@
    "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
   },
   {
-   "file": "untitledlog-1.0.4+beta-1.20.1.jar",
-   "url": "https://edge.forgecdn.net/files/7842/071/untitledlog-1.0.4+beta-1.20.1.jar",
-   "size": 22569016,
-   "sha1": "6f03b7b6242c4f02d2be4527cc23fa71029f0484"
-  },
-  {
    "file": "golden-days-base-16.8-[1.20-to-26.4].zip",
    "url": "https://cdn.modrinth.com/data/BFzJ6aQL/versions/NuAGXyft/golden-days-base-16.8-%5B1.20-to-26.4%5D.zip",
    "size": 5659187,
@@ -7754,6 +7748,12 @@
    "sha1": "0e46a83ed9eac8cc7bbed7233433180ba658a92b",
    "destino": "raiz",
    "solo_si_falta": true
+  },
+  {
+   "file": "untitledlog-1.0.6+beta-1.20.1.jar",
+   "url": "https://edge.forgecdn.net/files/7898/086/untitledlog-1.0.6+beta-1.20.1.jar",
+   "size": 27675417,
+   "sha1": "7b49431d7f0c8066ab9d0ec357fa48036cbe05ed"
   }
  ]
 }
