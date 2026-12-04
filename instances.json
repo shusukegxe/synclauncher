@@ -155,9 +155,9 @@
    "loader": "forge",
    "puro": true
   },
-  "alphanostalgia": {
-   "nombre": "1.20.1 Alpha Nostalgia",
-   "ruta": "alphanostalgia",
+  "untitled.log": {
+   "nombre": "untitled.log",
+   "ruta": "untitled.log",
    "server": "",
    "version": "1.20.1",
    "loader": "fabric",

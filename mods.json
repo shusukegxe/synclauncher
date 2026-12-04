@@ -7590,7 +7590,7 @@
    "sha1": "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f"
   }
  ],
- "alphanostalgia": [
+ "untitled.log": [
   {
    "file": "moderner-beta-fabric-4.1.10+1.20.1.jar",
    "url": "https://cdn.modrinth.com/data/xkrdwmh2/versions/U9E9pkTV/moderner-beta-fabric-4.1.10%2B1.20.1.jar",
@@ -7816,6 +7816,12 @@
    "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
    "destino": "resourcepacks",
    "solo_si_falta": true
+  },
+  {
+   "file": "iris-1.7.6+mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/s5eFLITc/iris-1.7.6%2Bmc1.20.1.jar",
+   "size": 2726899,
+   "sha1": "880c0b9ce38bb4997645793407c1801df83f4233"
   }
  ]
 }
