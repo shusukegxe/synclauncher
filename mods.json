@@ -7778,6 +7778,36 @@
    "url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/flPXaySR/fallingleaves-1.15.6%2B1.20.1.jar",
    "size": 156773,
    "sha1": "9950aaea2a33b1cfc972e881c533384e3bb0a0fb"
+  },
+  {
+   "file": "continuity-3.0.0+1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/1IjD5062/versions/qGTDcjHM/continuity-3.0.0%2B1.20.1.jar",
+   "size": 1016063,
+   "sha1": "b9b3908c93efed3da5ad7caaf733b9d5b678c85f"
+  },
+  {
+   "file": "entity_model_features-3.3.15-1.20.1-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/eixNcXWc/entity_model_features-3.3.15-1.20.1-fabric.jar",
+   "size": 663136,
+   "sha1": "0533d429e4ac447903e636f20835843b0caadbfa"
+  },
+  {
+   "file": "entity_texture_features-7.2.8-1.20.1-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/Iv3z9nkZ/entity_texture_features-7.2.8-1.20.1-fabric.jar",
+   "size": 819126,
+   "sha1": "83449793856bfd3dd4f656418c046af51fcea2b5"
+  },
+  {
+   "file": "konkrete_fabric_1.8.1_MC_1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/RlBGFlWp/konkrete_fabric_1.8.1_MC_1.20.1.jar",
+   "size": 892067,
+   "sha1": "38d3201d95a08bdeb12a8cd3687c6d0b8f5e7f3d"
+  },
+  {
+   "file": "geckolib-fabric-1.20.1-4.8.6.jar",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/rt5We1KU/geckolib-fabric-1.20.1-4.8.6.jar",
+   "size": 976843,
+   "sha1": "71a2e848724d8445d60cced5439e40155ce6d23b"
   }
  ]
 }
