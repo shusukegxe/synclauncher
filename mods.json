@@ -7754,6 +7754,42 @@
    "url": "https://edge.forgecdn.net/files/7898/086/untitledlog-1.0.6+beta-1.20.1.jar",
    "size": 27675417,
    "sha1": "7b49431d7f0c8066ab9d0ec357fa48036cbe05ed"
+  },
+  {
+   "file": "PresenceFootsteps-1.10.1+1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/k0t6DSmw/PresenceFootsteps-1.10.1%2B1.20.1.jar",
+   "size": 5664952,
+   "sha1": "8f88195dea52509564fabc3dfac966b09290d905"
+  },
+  {
+   "file": "sound-physics-remastered-fabric-1.20.1-1.5.1.jar",
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/sCsWXt85/sound-physics-remastered-fabric-1.20.1-1.5.1.jar",
+   "size": 205569,
+   "sha1": "b06a2eb31bcfe3d98463d1323e4787ac2b378bff"
+  },
+  {
+   "file": "firstperson-fabric-2.7.3-mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/vSfLd8fO/firstperson-fabric-2.7.3-mc1.20.1.jar",
+   "size": 1543580,
+   "sha1": "f685dbdf86c0356ed3e10a84d4e20bcac02de6d2"
+  },
+  {
+   "file": "notenoughanimations-fabric-1.12.7-mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/PdFmKT5K/notenoughanimations-fabric-1.12.7-mc1.20.1.jar",
+   "size": 1872786,
+   "sha1": "5e31920726dbf8a6d6427de0b7775bbc1f9d0d27"
+  },
+  {
+   "file": "voicechat-fabric-1.20.1-2.6.22.jar",
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/u5T0ji6n/voicechat-fabric-1.20.1-2.6.22.jar",
+   "size": 5279173,
+   "sha1": "389d1b23340cb3ef547b021cfd6378b1bb1bd22a"
+  },
+  {
+   "file": "fallingleaves-1.15.6+1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/flPXaySR/fallingleaves-1.15.6%2B1.20.1.jar",
+   "size": 156773,
+   "sha1": "9950aaea2a33b1cfc972e881c533384e3bb0a0fb"
   }
  ]
 }
