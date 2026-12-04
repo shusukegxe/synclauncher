@@ -7482,8 +7482,8 @@
   {
    "file": "options.txt",
    "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/theboiledone/options.txt",
-   "size": 186,
-   "sha1": "a5545ef65a625d5b2be18166899c3764ac3f9f0e",
+   "size": 283,
+   "sha1": "0e46a83ed9eac8cc7bbed7233433180ba658a92b",
    "destino": "raiz",
    "solo_si_falta": true
   },
@@ -7530,6 +7530,64 @@
    "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
    "size": 1320675,
    "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f"
+  },
+  {
+   "file": "moderner-beta-forge-4.1.10+1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/xkrdwmh2/versions/GCiNHFPF/moderner-beta-forge-4.1.10%2B1.20.1.jar",
+   "size": 3162056,
+   "sha1": "a86d26fff9aba6a498aa64e33241188a2d06b685"
+  },
+  {
+   "file": "NostalgicTweaks-mc1.20.1-Forge-2.0.0-beta.902.jar",
+   "url": "https://mediafilez.forgecdn.net/files/5576/145/NostalgicTweaks-mc1.20.1-Forge-2.0.0-beta.902.jar",
+   "size": 19226568,
+   "sha1": "8f13d38a552a83a2eebc8d3dc04985ea8d64991d"
+  },
+  {
+   "file": "lyricsplus-4.0.0-forge-1.20.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9395/210/lyricsplus-4.0.0-forge-1.20.1.jar",
+   "size": 560219,
+   "sha1": "20b958c49522fc89832e206923fd112b9bbbdb6a"
+  },
+  {
+   "file": "golden-days-base-16.8-[1.20-to-26.4].zip",
+   "url": "https://cdn.modrinth.com/data/BFzJ6aQL/versions/NuAGXyft/golden-days-base-16.8-%5B1.20-to-26.4%5D.zip",
+   "size": 5659187,
+   "sha1": "c00349c0115bf8192d12b1ef4945679a735989ae",
+   "destino": "resourcepacks",
+   "solo_si_falta": true
+  },
+  {
+   "file": "golden-days-alpha-16.8-[1.20-to-26.4].zip",
+   "url": "https://cdn.modrinth.com/data/GalExSh7/versions/iVxC71PM/golden-days-alpha-16.8-%5B1.20-to-26.4%5D.zip",
+   "size": 386684,
+   "sha1": "d8d13fb6641b3c2ef4d031b56c31c02a712b079c",
+   "destino": "resourcepacks",
+   "solo_si_falta": true
+  },
+  {
+   "file": "Clumps-forge-1.20.1-12.0.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar",
+   "size": 20300,
+   "sha1": "8809c7aa6c71389e9c59abfe5def52c1cb8d4f1c"
+  },
+  {
+   "file": "dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+   "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/EjdIWWqG/dynamic-fps-3.11.4%2Bminecraft-1.20.0-forge.jar",
+   "size": 402345,
+   "sha1": "43b3e0766a9e7a30651cc01756476657b865b7a2"
+  },
+  {
+   "file": "FastWorkbench-1.20.1-8.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/5NYPwQRn/versions/ymC5ORfn/FastWorkbench-1.20.1-8.0.4.jar",
+   "size": 28188,
+   "sha1": "1a322a85e7c7024b8a0715c12d27b5ed0930d729"
+  },
+  {
+   "file": "Placebo-1.20.1-8.6.3.jar",
+   "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/6SkuAGoz/Placebo-1.20.1-8.6.3.jar",
+   "size": 282474,
+   "sha1": "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f"
   }
  ]
 }
