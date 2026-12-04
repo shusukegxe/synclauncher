@@ -7744,8 +7744,8 @@
   {
    "file": "options.txt",
    "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/alphanostalgia/options.txt",
-   "size": 283,
-   "sha1": "0e46a83ed9eac8cc7bbed7233433180ba658a92b",
+   "size": 324,
+   "sha1": "cbdb30430ae0ea4b557e989d08ee9d172e3f9fd1",
    "destino": "raiz",
    "solo_si_falta": true
   },
@@ -7808,6 +7808,14 @@
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/rt5We1KU/geckolib-fabric-1.20.1-4.8.6.jar",
    "size": 976843,
    "sha1": "71a2e848724d8445d60cced5439e40155ce6d23b"
+  },
+  {
+   "file": "FreshAnimations_v1.11.2_1.20+.zip",
+   "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
+   "size": 742790,
+   "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
+   "destino": "resourcepacks",
+   "solo_si_falta": true
   }
  ]
 }

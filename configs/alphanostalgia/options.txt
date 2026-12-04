@@ -7,4 +7,4 @@ gamma:0.0
 sensitivity:0.5
 soundCategory_master:0.8
 mipmapLevels:4
-resourcePacks:["vanilla","file/golden-days-base-16.8-[1.20-to-26.4].zip","file/golden-days-alpha-16.8-[1.20-to-26.4].zip","file/Alphapack.zip"]
+resourcePacks:["vanilla","file/golden-days-base-16.8-[1.20-to-26.4].zip","file/golden-days-alpha-16.8-[1.20-to-26.4].zip","file/Alphapack.zip","file/FreshAnimations_v1.11.2_1.20+.zip"]
