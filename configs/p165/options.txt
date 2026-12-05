@@ -1,6 +1,6 @@
 renderDistance:2
 simulationDistance:5
-maxFps:30
+maxFps:80
 ao:false
 mipmapLevels:0
 biomeBlendRadius:0
