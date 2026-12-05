@@ -8045,5 +8045,58 @@
    "size": 14531,
    "sha1": "0dfa8b03ed408fb7fdada29e01cfebba02af1049"
   }
+ ],
+ "p165": [
+  {
+   "file": "Safra-fabric-1.16.5-3.0.jar",
+   "url": "https://cdn.modrinth.com/data/XtEbzMqr/versions/hzRltxW6/Safra-fabric-1.16.5-3.0.jar",
+   "size": 856476,
+   "sha1": "e40f87b64fd0574097dc46f011da674d4eb9e738",
+   "deps": [
+    "fabric-api"
+   ]
+  },
+  {
+   "file": "fabric-api-0.42.0+1.16.jar",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/0.42.0%2B1.16/fabric-api-0.42.0%2B1.16.jar",
+   "size": 1090414,
+   "sha1": "54970c87bc1cf0bb93df57ec3a0b3bbb67c7ab0c",
+   "deps": []
+  },
+  {
+   "file": "CustomSkinLoader_Universal-15.1.jar",
+   "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
+   "size": 222917,
+   "sha1": "324e6921ecd576e44875981466e7f22170b6541a",
+   "deps": []
+  },
+  {
+   "file": "sodium-fabric-mc1.16.5-0.2.0+build.4.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/mc1.16.5-0.2.0/sodium-fabric-mc1.16.5-0.2.0%2Bbuild.4.jar",
+   "size": 507710,
+   "sha1": "bf03460f1f82f355d1fe23a27ee81c3ed24e54dc",
+   "deps": []
+  },
+  {
+   "file": "lithium-fabric-mc1.16.5-0.6.6.jar",
+   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/mc1.16.5-0.6.6/lithium-fabric-mc1.16.5-0.6.6.jar",
+   "size": 349400,
+   "sha1": "ff9416b228333b481cdc98ec50c5f9944225d16b",
+   "deps": []
+  },
+  {
+   "file": "ferritecore-2.1.1-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/3UkWIj4a/ferritecore-2.1.1-fabric.jar",
+   "size": 109960,
+   "sha1": "d099bf16b03666705173120d933facd0c0f33e44",
+   "deps": []
+  },
+  {
+   "file": "krypton-0.1.2.jar",
+   "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/0.1.2/krypton-0.1.2.jar",
+   "size": 118261,
+   "sha1": "785618b9a11a7b267659a5583804fcaf20cd14d4",
+   "deps": []
+  }
  ]
 }
