@@ -8111,6 +8111,67 @@
    "url": "https://cdn.modrinth.com/data/WD8q5Wod/versions/nPGvLzZr/%5B1.16.5%5DMultiplayerFIX-1.1-fabric.jar",
    "size": 4048,
    "sha1": "066a711716bce6d9581ba423f9cceb70251b316a"
+  },
+  {
+   "file": "hydrogen-fabric-mc1.16.5-0.2.jar",
+   "url": "https://cdn.modrinth.com/data/AZomiSrC/versions/mc1.16.5-v0.2.0/hydrogen-fabric-mc1.16.5-0.2.jar",
+   "size": 117236,
+   "sha1": "258be27079ef4ea4021191518d353e3d28ed1dc7",
+   "deps": []
+  },
+  {
+   "file": "dashloader-1.4.5.jar",
+   "url": "https://cdn.modrinth.com/data/ZfQ3kTvR/versions/1.4.5-experimental/dashloader-1.4.5.jar",
+   "size": 622439,
+   "sha1": "a5cde3ffa83826c3ed418f2fe1d26ea3a47eda06",
+   "deps": []
+  },
+  {
+   "file": "lazydfu-0.1.2.jar",
+   "url": "https://cdn.modrinth.com/data/hvFnDODi/versions/0.1.2/lazydfu-0.1.2.jar",
+   "size": 15517,
+   "sha1": "2efec5781f1271bdcdae462eee402ccb97bff6fe",
+   "deps": []
+  },
+  {
+   "file": "sodium-extra-0.4.18+mc1.16.5-build.96.jar",
+   "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/Et3PybAh/sodium-extra-0.4.18%2Bmc1.16.5-build.96.jar",
+   "size": 326716,
+   "sha1": "7e0f25e88a516e5438779ef506b11b88f2aa1739",
+   "deps": [
+    "sodium",
+    "fabric-api"
+   ]
+  },
+  {
+   "file": "cullleaves-2.1.0.jar",
+   "url": "https://cdn.modrinth.com/data/GNxdLCoP/versions/2.1.0/cullleaves-2.1.0.jar",
+   "size": 44708,
+   "sha1": "1ab8a22169bbe19c48328258bfb5fa608dac9ef1",
+   "deps": []
+  },
+  {
+   "file": "enhancedblockentities-0.4--1.16.x.jar",
+   "url": "https://cdn.modrinth.com/data/OVuFYfre/versions/0.4/enhancedblockentities-0.4--1.16.x.jar",
+   "size": 247198,
+   "sha1": "5b815b595ac5e40123845e1bb03c95392ad1a7dd",
+   "deps": []
+  },
+  {
+   "file": "dynamic-fps-3.11.4+minecraft-1.16.4-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/mYMcM6vv/dynamic-fps-3.11.4%2Bminecraft-1.16.4-fabric.jar",
+   "size": 285497,
+   "sha1": "aab43c33e73a4ff3cc2f2854b4d42ed56e5f0c6a",
+   "deps": [
+    "fabric-api"
+   ]
+  },
+  {
+   "file": "betterbeds-1.1.0.jar",
+   "url": "https://cdn.modrinth.com/data/kKwy3HU9/versions/1.1.0/betterbeds-1.1.0.jar",
+   "size": 52682,
+   "sha1": "25461e63f31eea51e098ed870dbf08ca248b6c65",
+   "deps": []
   }
  ]
 }
