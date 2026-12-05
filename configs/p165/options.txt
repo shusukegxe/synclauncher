@@ -1,0 +1,13 @@
+renderDistance:2
+simulationDistance:5
+maxFps:30
+ao:false
+mipmapLevels:0
+biomeBlendRadius:0
+entityShadows:false
+gamma:0.5
+graphicsMode:0
+sensitivity:0.5
+soundCategory_master:0.8
+fullscreen:false
+vsync:false

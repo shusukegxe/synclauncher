@@ -8097,6 +8097,14 @@
    "size": 118261,
    "sha1": "785618b9a11a7b267659a5583804fcaf20cd14d4",
    "deps": []
+  },
+  {
+   "file": "options.txt",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/p165/options.txt",
+   "size": 206,
+   "sha1": "9bec04ec13a70a366fefe1e85fb373670285ade1",
+   "destino": "raiz",
+   "solo_si_falta": true
   }
  ]
 }
