@@ -8165,6 +8165,12 @@
    "size": 52682,
    "sha1": "25461e63f31eea51e098ed870dbf08ca248b6c65",
    "deps": []
+  },
+  {
+   "file": "modernfix-fabric-5.18.0+mc1.16.5.jar",
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/mDqpjmKe/modernfix-fabric-5.18.0%2Bmc1.16.5.jar",
+   "size": 614422,
+   "sha1": "a9971e7a3c7652409747a2daf23245a90703cf4d"
   }
  ]
 }
