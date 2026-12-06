@@ -8224,6 +8224,55 @@
    "size": 4285,
    "sha1": "2b39c395b6df2328c3d7c94b34fa27b529f35af9",
    "destino": "config"
+  },
+  {
+   "file": "modmenu-1.16.23.jar",
+   "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/1.16.23/modmenu-1.16.23.jar",
+   "size": 317076,
+   "sha1": "62f87d6d548da07c46687baa09fb29daf0510870",
+   "deps": []
+  },
+  {
+   "file": "xaerominimap-fabric-1.16.5-26.6.0.jar",
+   "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/L9dtgutr/xaerominimap-fabric-1.16.5-26.6.0.jar",
+   "size": 2257633,
+   "sha1": "4d4be221628e6709d00af144ac388d6cfa16fe97",
+   "deps": []
+  },
+  {
+   "file": "appleskin-fabric-mc1.16.5-2.5.1.jar",
+   "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/8N1HVFeQ/appleskin-fabric-mc1.16.5-2.5.1.jar",
+   "size": 928888,
+   "sha1": "5723e5df8c443e54aaccfbc2443343fece2cd31a",
+   "deps": []
+  },
+  {
+   "file": "chat_heads-0.6.0-fabric-1.16.5.jar",
+   "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/16AYFLM3/chat_heads-0.6.0-fabric-1.16.5.jar",
+   "size": 25526,
+   "sha1": "2414c637657791c5b05e4968ab1d4795813adc9b",
+   "deps": []
+  },
+  {
+   "file": "cloth-config-4.17.101-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/xMTUxQCV/cloth-config-4.17.101-fabric.jar",
+   "size": 1117847,
+   "sha1": "0c1311b8657bcde82b8cc755e9a5da5479a8e984",
+   "deps": []
+  },
+  {
+   "file": "NaturesCompass-1.16.5-2.0.1-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/7Gu21rMe/NaturesCompass-1.16.5-2.0.1-fabric.jar",
+   "size": 210406,
+   "sha1": "d275c81b5d6ef47f4868e660ca57a8ef1bb3f4e4",
+   "deps": []
+  },
+  {
+   "file": "minecraft-music-player-2.2.4-fabricmc1.16.5.jar",
+   "url": "https://cdn.modrinth.com/data/78Fe2Plq/versions/5FJtW6R2/minecraft-music-player-2.2.4-fabricmc1.16.5.jar",
+   "size": 937772,
+   "sha1": "93f75d0dcf072658bdada29c165b7141e334e1e8",
+   "deps": []
   }
  ]
 }
