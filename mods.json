@@ -8171,6 +8171,24 @@
    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/mDqpjmKe/modernfix-fabric-5.18.0%2Bmc1.16.5.jar",
    "size": 614422,
    "sha1": "a9971e7a3c7652409747a2daf23245a90703cf4d"
+  },
+  {
+   "file": "veinmining-fabric-0.0.12-1.16.5.jar",
+   "url": "https://cdn.modrinth.com/data/bRAPbNyF/versions/q1lv56ew/veinmining-fabric-0.0.12-1.16.5.jar",
+   "size": 828271,
+   "sha1": "6382c1c1792196e24276f7dd721a42d4fd3b6720"
+  },
+  {
+   "file": "treeharvester-fabric_1.16.5-5.9.jar",
+   "url": "https://cdn.modrinth.com/data/abooMhox/versions/TRYojAfG/treeharvester-fabric_1.16.5-5.9.jar",
+   "size": 58383,
+   "sha1": "7dc10b768477418901612c64bb8ef41a3514cf73"
+  },
+  {
+   "file": "collective-fabric-1.16.5-5.50.jar",
+   "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/diqQmTlH/collective-fabric-1.16.5-5.50.jar",
+   "size": 555560,
+   "sha1": "d4f1f933e67752f8562095b8d5411f9d744499d2"
   }
  ]
 }
