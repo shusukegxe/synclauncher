@@ -8210,6 +8210,20 @@
    "size": 171413,
    "sha1": "70eac83f31f6be9d172f48f5093c34b9ca675072",
    "deps": []
+  },
+  {
+   "file": "enhanced_bes.properties",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/p165/enhanced_bes.properties",
+   "size": 301,
+   "sha1": "dff14072196367fcc1be212b08e4aff7aa8f3291",
+   "destino": "config"
+  },
+  {
+   "file": "veinmining.json5",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/p165/veinmining.json5",
+   "size": 4285,
+   "sha1": "2b39c395b6df2328c3d7c94b34fa27b529f35af9",
+   "destino": "config"
   }
  ]
 }
