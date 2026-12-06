@@ -8268,10 +8268,10 @@
    "deps": []
   },
   {
-   "file": "minecraft-music-player-2.2.4-fabricmc1.16.5.jar",
-   "url": "https://cdn.modrinth.com/data/78Fe2Plq/versions/5FJtW6R2/minecraft-music-player-2.2.4-fabricmc1.16.5.jar",
-   "size": 937772,
-   "sha1": "93f75d0dcf072658bdada29c165b7141e334e1e8",
+   "file": "minecraft-music-player-2.2.3-fabricmc1.16.5.jar",
+   "url": "https://cdn.modrinth.com/data/78Fe2Plq/versions/2J5q4x9h/minecraft-music-player-2.2.3-fabricmc1.16.5.jar",
+   "size": 895810,
+   "sha1": "f4f3fa9ac1df62dab02c7c1259f7d15ec7751a0b",
    "deps": []
   }
  ]
