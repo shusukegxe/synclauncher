@@ -8203,6 +8203,13 @@
    "size": 239295,
    "sha1": "704a39d4452797fbaceb834e015c1855f4f07935",
    "destino": "shaderpacks"
+  },
+  {
+   "file": "mooseman-fabric-1.0.0+1.16.5.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/mooseman-fabric-1.0.0+1.16.5.jar",
+   "size": 171929,
+   "sha1": "f406a81658258608b0f421d06bd34347adaa1c98",
+   "deps": []
   }
  ]
 }
