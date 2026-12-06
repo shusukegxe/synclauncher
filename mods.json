@@ -8189,6 +8189,20 @@
    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/diqQmTlH/collective-fabric-1.16.5-5.50.jar",
    "size": 555560,
    "sha1": "d4f1f933e67752f8562095b8d5411f9d744499d2"
+  },
+  {
+   "file": "iris-mc1.16.5-1.4.5.jar",
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/1turazSM/iris-mc1.16.5-1.4.5.jar",
+   "size": 2557920,
+   "sha1": "acb756a485f35d1d34682eb89009555284951b99",
+   "deps": []
+  },
+  {
+   "file": "Snowimagined-1.1.zip",
+   "url": "https://cdn.modrinth.com/data/RC7Z2EaZ/versions/j9JJRIVO/Snowimagined-1.1.zip",
+   "size": 239295,
+   "sha1": "704a39d4452797fbaceb834e015c1855f4f07935",
+   "destino": "shaderpacks"
   }
  ]
 }
