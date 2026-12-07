@@ -4190,12 +4190,6 @@
    "sha1": "0c84eb55036d82e34b329658c481fd8b84c6f0e1"
   },
   {
-   "file": "c2me-fabric-mc26.2-0.4.2-alpha.0.71.jar",
-   "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/qwS7dYKj/c2me-fabric-mc26.2-0.4.2-alpha.0.71.jar",
-   "size": 4104762,
-   "sha1": "e107e87c92c3a099aa5f6d46f111ab2a0a90f0d2"
-  },
-  {
    "file": "Jade-mc26.2-Fabric-26.2.11.jar",
    "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/ue8CO97w/Jade-mc26.2-Fabric-26.2.11.jar",
    "size": 1043764,
@@ -4262,22 +4256,10 @@
    "sha1": "bcfda58c9d74f4d1a5734343d191a73df4125538"
   },
   {
-   "file": "eaglerbreakable-1.0.0.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/eaglerbreakable-1.0.0.jar",
-   "size": 4922,
-   "sha1": "ed07228f6e54674c75bf6566ff57299e8ae3d92f"
-  },
-  {
    "file": "CustomSkinLoader_Universal-15.1.jar",
    "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
    "size": 222917,
    "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
-  },
-  {
-   "file": "almanac-fabric-26.2-1.26.11.1.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/almanac-fabric-26.2-1.26.11.1.jar",
-   "size": 438553,
-   "sha1": "a15bfee20bf540f7b2c894bd7efcadf098f38626"
   },
   {
    "file": "alternate-current-mc26.2-1.9.0.jar",
@@ -4292,12 +4274,6 @@
    "sha1": "472a089042560b48afa0949ddd4adae3decaeff9"
   },
   {
-   "file": "audioplayer-fabric-2.5.2+26.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/audioplayer-fabric-2.5.2+26.2.jar",
-   "size": 1204044,
-   "sha1": "da878788eee17a9352a5bdfed16f99e39c3a022f"
-  },
-  {
    "file": "badpackets-fabric-0.12.3.jar",
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/badpackets-fabric-0.12.3.jar",
    "size": 54465,
@@ -4310,22 +4286,10 @@
    "sha1": "2f28d2e5f37d95b89cdf51c0cc39c1c9455bc3b7"
   },
   {
-   "file": "collective-fabric-26.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/collective-fabric-26.2.jar",
-   "size": 1333274,
-   "sha1": "10fa02f71c89845d62cb9adc73c0bb641a46eae3"
-  },
-  {
    "file": "cristellib-fabric-26.2-3.1.13.jar",
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/cristellib-fabric-26.2-3.1.13.jar",
    "size": 588321,
    "sha1": "e8f96d2d6d62a00a375c4f82eea7a310d22ac268"
-  },
-  {
-   "file": "essential_commands-0.41.0-mc26.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/essential_commands-0.41.0-mc26.2.jar",
-   "size": 1006505,
-   "sha1": "34a7fef356de7a57f3c1e61f746d7fdb9d1d315b"
   },
   {
    "file": "graves-3.12.0+26.2.jar",
@@ -4334,64 +4298,16 @@
    "sha1": "56c26a9318c739908dbd0c66cee85b842567c276"
   },
   {
-   "file": "letmedespawn-fabric-26.2-1.26.11.1.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/letmedespawn-fabric-26.2-1.26.11.1.jar",
-   "size": 30351,
-   "sha1": "9a03113cece0c3d804e684505f774a69bafee713"
-  },
-  {
-   "file": "peerless-dedicated-1.0.0.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/peerless-dedicated-1.0.0.jar",
-   "size": 3281,
-   "sha1": "7018bf2241d324cd3844e8d429df4d1490455188"
-  },
-  {
-   "file": "polychess-0.1.3+26.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/polychess-0.1.3+26.2.jar",
-   "size": 232292,
-   "sha1": "8ae10720b0cfc104236cca14be2be1bf6dd2a8cc"
-  },
-  {
    "file": "polymer-bundled-0.17.5+26.2.jar",
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/polymer-bundled-0.17.5+26.2.jar",
    "size": 1408068,
    "sha1": "115afd5dc50584d1ac294fe71b5aeb4e9138e434"
   },
   {
-   "file": "servercore-fabric-1.5.19+26.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/servercore-fabric-1.5.19+26.2.jar",
-   "size": 909932,
-   "sha1": "43eda9e44e32e0e736ada0ff125f83cb87cbd59a"
-  },
-  {
    "file": "t_and_t-fabric-neoforge-1.13.11.jar",
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/t_and_t-fabric-neoforge-1.13.11.jar",
    "size": 3566810,
    "sha1": "4cd47ac4de700ff8dc4d5c0cbfe9d2bf1535a92a"
-  },
-  {
-   "file": "tntbreaksbedrock-26.2.0-3.7.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/tntbreaksbedrock-26.2.0-3.7.jar",
-   "size": 34189,
-   "sha1": "974717660d827fed373cb89a6c7f6b0666dd5637"
-  },
-  {
-   "file": "treefeller-mc26.2-fabric-1.2.0.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/treefeller-mc26.2-fabric-1.2.0.jar",
-   "size": 13223,
-   "sha1": "3b195bc5c68ce0ba6db77befe57f7af34391570d"
-  },
-  {
-   "file": "veinminer-fabric-2.12.1.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/veinminer-fabric-2.12.1.jar",
-   "size": 523832,
-   "sha1": "673ba8467e77aced932271d3f67d2d80e04c9f21"
-  },
-  {
-   "file": "worldedit-mod-7.4.5.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/worldedit-mod-7.4.5.jar",
-   "size": 5154613,
-   "sha1": "7d909b53f5fb76756bca1db08113151304cc173a"
   }
  ],
  "lite263": [
