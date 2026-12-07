@@ -4064,12 +4064,6 @@
    "sha1": "c926fde87a0bb70fb7d849b6a4fd8529a8dfc217"
   },
   {
-   "file": "better-end-26.201.6.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/better-end-26.201.6.jar",
-   "size": 94646801,
-   "sha1": "6b1d3c3b4bf10c83079d8173892a88e6441edb98"
-  },
-  {
    "file": "RoughlyEnoughItems-26.2.820.jar",
    "url": "https://cdn.modrinth.com/data/nfn13YXA/versions/4o0NSIMj/RoughlyEnoughItems-26.2.820.jar",
    "size": 2419949,
@@ -4280,78 +4274,6 @@
    "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
   },
   {
-   "file": "Amplified_Nether_26.2_v1.2.16.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/Amplified_Nether_26.2_v1.2.16.jar",
-   "size": 108430,
-   "sha1": "66c053e74379607c614ad252b8f838d3a2533e32"
-  },
-  {
-   "file": "HopoBetterRuinedPortals-[26.2]-1.5.1.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/HopoBetterRuinedPortals-[26.2]-1.5.1.jar",
-   "size": 435621,
-   "sha1": "9f41dce3e5c6153e2181fae4db4da9be8d30c3de"
-  },
-  {
-   "file": "Incendium_26.2_v5.5.1.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/Incendium_26.2_v5.5.1.jar",
-   "size": 4175523,
-   "sha1": "95ef784f21e4ae02ef8c3b1879fc300f01b4cb9c"
-  },
-  {
-   "file": "MoogsEndStructures-universal-1.21-2.1.1.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/MoogsEndStructures-universal-1.21-2.1.1.jar",
-   "size": 2285901,
-   "sha1": "ef5f57f0e5d06a2f8bec5c073e01ddb061ad477a"
-  },
-  {
-   "file": "MoogsNetherStructures-universal-1.21-3.1.1.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/MoogsNetherStructures-universal-1.21-3.1.1.jar",
-   "size": 3916038,
-   "sha1": "78845cb7bccaa7812bacce4efdd5481b81b8c347"
-  },
-  {
-   "file": "MoogsStructureLib-fabric-26.2-3.4.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/MoogsStructureLib-fabric-26.2-3.4.2.jar",
-   "size": 1092285,
-   "sha1": "1e1fa7f007569d8966f44b472af8fcf304a79964"
-  },
-  {
-   "file": "MoogsVoyagerStructures-universal-1.21-5.1.3.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/MoogsVoyagerStructures-universal-1.21-5.1.3.jar",
-   "size": 2234287,
-   "sha1": "6759fa57891f731e54f865c13ffa0601a829b76a"
-  },
-  {
-   "file": "Nullscape_26.2_v1.2.20.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/Nullscape_26.2_v1.2.20.jar",
-   "size": 346840,
-   "sha1": "db8286ca9a8005a19a45b615b1c92e88b236c584"
-  },
-  {
-   "file": "Structory_26.2_v1.3.7.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/Structory_26.2_v1.3.7.jar",
-   "size": 1261346,
-   "sha1": "8a9a1a1b3f74398310420b6fbe2c26ef142bed42"
-  },
-  {
-   "file": "Structory_Towers_26.2_v1.0.17.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/Structory_Towers_26.2_v1.0.17.jar",
-   "size": 491515,
-   "sha1": "fa40253068726262f9db9fa048c41b96750fd4b7"
-  },
-  {
-   "file": "Terralith_26.2_v2.6.4.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/Terralith_26.2_v2.6.4.jar",
-   "size": 2974843,
-   "sha1": "8cc631f84f5f38e96448892791d282ad5bb1f083"
-  },
-  {
-   "file": "[Fabric]CTOV-26-2-4.1.1.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/[Fabric]CTOV-26-2-4.1.1.jar",
-   "size": 7206464,
-   "sha1": "5fd53fb90288da991c2d687e1dd3384606b94a6c"
-  },
-  {
    "file": "almanac-fabric-26.2-1.26.11.1.jar",
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/almanac-fabric-26.2-1.26.11.1.jar",
    "size": 438553,
@@ -4400,12 +4322,6 @@
    "sha1": "e8f96d2d6d62a00a375c4f82eea7a310d22ac268"
   },
   {
-   "file": "dungeons-and-taverns-5.3.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/dungeons-and-taverns-5.3.2.jar",
-   "size": 39642964,
-   "sha1": "11d740c9d0b8c5917626531608af79e295521837"
-  },
-  {
    "file": "essential_commands-0.41.0-mc26.2.jar",
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/essential_commands-0.41.0-mc26.2.jar",
    "size": 1006505,
@@ -4422,12 +4338,6 @@
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/letmedespawn-fabric-26.2-1.26.11.1.jar",
    "size": 30351,
    "sha1": "9a03113cece0c3d804e684505f774a69bafee713"
-  },
-  {
-   "file": "lithostitched-1.8.0-fabric-26.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/lithostitched-1.8.0-fabric-26.2.jar",
-   "size": 1022295,
-   "sha1": "9de54ca37ead8701e533a1b6ae17c529a5322d0b"
   },
   {
    "file": "peerless-dedicated-1.0.0.jar",
@@ -4448,12 +4358,6 @@
    "sha1": "115afd5dc50584d1ac294fe71b5aeb4e9138e434"
   },
   {
-   "file": "repurposed_structures-7.7.6+26.2-fabric.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/repurposed_structures-7.7.6+26.2-fabric.jar",
-   "size": 8327794,
-   "sha1": "f56b118fd1129f5fd9def4c4b4c63ed974b8ba3c"
-  },
-  {
    "file": "servercore-fabric-1.5.19+26.2.jar",
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/servercore-fabric-1.5.19+26.2.jar",
    "size": 909932,
@@ -4464,12 +4368,6 @@
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/t_and_t-fabric-neoforge-1.13.11.jar",
    "size": 3566810,
    "sha1": "4cd47ac4de700ff8dc4d5c0cbfe9d2bf1535a92a"
-  },
-  {
-   "file": "tectonic-3.0.28-fabric-26.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/tectonic-3.0.28-fabric-26.2.jar",
-   "size": 451635,
-   "sha1": "11268df5a441a6f47644560c3e76266291b4940c"
   },
   {
    "file": "tntbreaksbedrock-26.2.0-3.7.jar",
