@@ -4194,6 +4194,18 @@
    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/qwS7dYKj/c2me-fabric-mc26.2-0.4.2-alpha.0.71.jar",
    "size": 4104762,
    "sha1": "e107e87c92c3a099aa5f6d46f111ab2a0a90f0d2"
+  },
+  {
+   "file": "geckolib-fabric-26.2-5.5.5.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/geckolib-fabric-26.2-5.5.5.jar",
+   "size": 1185836,
+   "sha1": "66bd0b658dadc9345d9b885641b4322e3686094c"
+  },
+  {
+   "file": "the-deep-void-fabric-1.99.3.1.4-26.2.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/the-deep-void-fabric-1.99.3.1.4-26.2.jar",
+   "size": 72156518,
+   "sha1": "9481e95f4e5f0a979c27399026490e2a158f09d0"
   }
  ],
  "lite263": [
