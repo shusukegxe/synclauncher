@@ -4422,6 +4422,13 @@
    "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/aAow4a9f/DistantHorizons-3.3.3-26.2-fabric-neoforge.jar",
    "size": 27766022,
    "sha1": "22fa56cc57d6ed045ef3c4a3758ea5207ca5bcff"
+  },
+  {
+   "file": "uncrafteverything-common.toml",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/terrorpro/uncrafteverything-common.toml",
+   "size": 2501,
+   "sha1": "5610e1b3d9420c4a2436b7d9e6b79d7758d50552",
+   "destino": "config"
   }
  ],
  "lite263": [
