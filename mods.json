@@ -3974,18 +3974,6 @@
    "sha1": "8b8de0cf0f287b16d40a760f8b882ad2ad7f551b"
   },
   {
-   "file": "remorphed-fabric-8.1.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/remorphed-fabric-8.1.jar",
-   "size": 778593,
-   "sha1": "27ff8042267afb6c8e32a7e0c52703be7a3ff135"
-  },
-  {
-   "file": "walkers-fabric-8.3.2.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/walkers-fabric-8.3.2.jar",
-   "size": 1178857,
-   "sha1": "15baa6639dd193f7e5da6a3f9e0dd9307d3cb52d"
-  },
-  {
    "file": "craftedcore-fabric-8.2.1.jar",
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/craftedcore-fabric-8.2.1.jar",
    "size": 798183,
@@ -4260,12 +4248,6 @@
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/veinminer-fabric-2.12.1.jar",
    "size": 523832,
    "sha1": "673ba8467e77aced932271d3f67d2d80e04c9f21"
-  },
-  {
-   "file": "worldedit-mod-7.4.5.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/worldedit-mod-7.4.5.jar",
-   "size": 5154613,
-   "sha1": "7d909b53f5fb76756bca1db08113151304cc173a"
   },
   {
    "file": "create-fabric-26.2-6.0.9-2.jar",
