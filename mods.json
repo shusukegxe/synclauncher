@@ -4404,6 +4404,24 @@
    "url": "https://cdn.modrinth.com/data/DT56YDir/versions/9LqYyyKp/universalenchants-v26.2.2-mc26.2.x%2Bfabric.jar",
    "size": 200608,
    "sha1": "c6e864472ecdaf773652d0fe9ba2bde4575d2603"
+  },
+  {
+   "file": "worldweaver-26.201.6.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/worldweaver-26.201.6.jar",
+   "size": 2970787,
+   "sha1": "f56ff26f8da2fa9e1042f18617a1c877ffd6aef0"
+  },
+  {
+   "file": "bclib-26.201.6.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/bclib-26.201.6.jar",
+   "size": 1337181,
+   "sha1": "c926fde87a0bb70fb7d849b6a4fd8529a8dfc217"
+  },
+  {
+   "file": "apollib-1.2.2-fabric-26.2.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/apollib-1.2.2-fabric-26.2.jar",
+   "size": 103962,
+   "sha1": "472a089042560b48afa0949ddd4adae3decaeff9"
   }
  ],
  "lite263": [
