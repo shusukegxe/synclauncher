@@ -4416,6 +4416,12 @@
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/apollib-1.2.2-fabric-26.2.jar",
    "size": 103962,
    "sha1": "472a089042560b48afa0949ddd4adae3decaeff9"
+  },
+  {
+   "file": "DistantHorizons-3.3.3-26.2-fabric-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/aAow4a9f/DistantHorizons-3.3.3-26.2-fabric-neoforge.jar",
+   "size": 27766022,
+   "sha1": "22fa56cc57d6ed045ef3c4a3758ea5207ca5bcff"
   }
  ],
  "lite263": [
