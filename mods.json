@@ -4374,6 +4374,36 @@
    "url": "https://cdn.modrinth.com/data/LTPpAg1Z/versions/ND3azNBf/armor-upgrades-1.0.5.jar",
    "size": 1897765,
    "sha1": "167b55a20b1906723e52f765c4d2a13f9c845934"
+  },
+  {
+   "file": "advancednetherite-fabric-2.4.2-26.2.jar",
+   "url": "https://cdn.modrinth.com/data/CFX9ftUJ/versions/5lXHbz4w/advancednetherite-fabric-2.4.2-26.2.jar",
+   "size": 565991,
+   "sha1": "1b7709c66e220935ef792769d27ceb1c572787bc"
+  },
+  {
+   "file": "BetterThanMending-2.3.0-merged.jar",
+   "url": "https://cdn.modrinth.com/data/Lvv4SHrK/versions/SydvTww2/BetterThanMending-2.3.0-merged.jar",
+   "size": 29294,
+   "sha1": "de0c2e98e8ebb907bede012679c7b3c024e848d6"
+  },
+  {
+   "file": "more-armor-trims-1.5.4-26.2.jar",
+   "url": "https://cdn.modrinth.com/data/FGNYBAJ6/versions/mHjToaWG/more-armor-trims-1.5.4-26.2.jar",
+   "size": 221039,
+   "sha1": "42c29130ac1a910798b9ddc37ba3f3170ad39bd7"
+  },
+  {
+   "file": "tool-trims-v3.0.8-for-1.21.11+.jar",
+   "url": "https://cdn.modrinth.com/data/uXeEiQk1/versions/ZWBkCoF2/tool-trims-v3.0.8-for-1.21.11%2B.jar",
+   "size": 2327644,
+   "sha1": "befa4d50bc3de7fc7a2e86244ccfaf1848c2baed"
+  },
+  {
+   "file": "universalenchants-v26.2.2-mc26.2.x+fabric.jar",
+   "url": "https://cdn.modrinth.com/data/DT56YDir/versions/9LqYyyKp/universalenchants-v26.2.2-mc26.2.x%2Bfabric.jar",
+   "size": 200608,
+   "sha1": "c6e864472ecdaf773652d0fe9ba2bde4575d2603"
   }
  ],
  "lite263": [
