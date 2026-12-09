@@ -4344,6 +4344,36 @@
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/server262/tectonic-3.0.28-fabric-26.2.jar",
    "size": 451635,
    "sha1": "11268df5a441a6f47644560c3e76266291b4940c"
+  },
+  {
+   "file": "ledger-1.3.23.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ledger-1.3.23.jar",
+   "size": 20042664,
+   "sha1": "b9f0e97a2af3bedadce42d4619c3a3cbc31b59e1"
+  },
+  {
+   "file": "adlods-26.2.0.2-fabric-build.0134.jar",
+   "url": "https://cdn.modrinth.com/data/Y3a9lWnU/versions/sVvMPF4Z/adlods-26.2.0.2-fabric-build.0134.jar",
+   "size": 248414,
+   "sha1": "9433f09107550f6f92c1857db87fae80c8ed6357"
+  },
+  {
+   "file": "forgeendertech-26.2.0.3-fabric-build.0201.jar",
+   "url": "https://cdn.modrinth.com/data/EgS8gGp8/versions/MTDsjyFM/forgeendertech-26.2.0.3-fabric-build.0201.jar",
+   "size": 640646,
+   "sha1": "eb285fa3cb9f08eb7734b8800f13daf58618997b"
+  },
+  {
+   "file": "Throwing-Disc-Backport-1.1.0.2-26.2-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/lUJCpo1Z/versions/2DfUT2uh/Throwing-Disc-Backport-1.1.0.2-26.2-fabric.jar",
+   "size": 35962,
+   "sha1": "616a6791d933edbafcc02aa41f3fb2cfdd105ba8"
+  },
+  {
+   "file": "armor-upgrades-1.0.5.jar",
+   "url": "https://cdn.modrinth.com/data/LTPpAg1Z/versions/ND3azNBf/armor-upgrades-1.0.5.jar",
+   "size": 1897765,
+   "sha1": "167b55a20b1906723e52f765c4d2a13f9c845934"
   }
  ],
  "lite263": [
