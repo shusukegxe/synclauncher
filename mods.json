@@ -4429,6 +4429,13 @@
    "size": 2501,
    "sha1": "5610e1b3d9420c4a2436b7d9e6b79d7758d50552",
    "destino": "config"
+  },
+  {
+   "file": "DistantHorizons.toml",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/terrorpro/DistantHorizons.toml",
+   "size": 37001,
+   "sha1": "81dd66ce1c8f189f55451bbb5154afc7eb2dd11b",
+   "destino": "config"
   }
  ],
  "lite263": [
