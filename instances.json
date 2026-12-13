@@ -180,6 +180,14 @@
    "version": "1.20.1",
    "loader": "forge",
    "puro": true
+  },
+  "forge1201b": {
+   "nombre": "1.20.1 Forge Vol. 2",
+   "ruta": "forge1201b",
+   "server": "",
+   "version": "1.20.1",
+   "loader": "forge",
+   "puro": true
   }
  }
 }
