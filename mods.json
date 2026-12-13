@@ -8290,5 +8290,223 @@
    "size": 188661,
    "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0"
   }
+ ],
+ "forge1201b": [
+  {
+   "file": "BadOptimizations-3.0.1-1.20.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/BadOptimizations-3.0.1-1.20.1.jar",
+   "size": 444649,
+   "sha1": "959ca433a73c221422109a0dd02fd0a6ec75fd3a"
+  },
+  {
+   "file": "Clumps-forge-1.20.1-12.0.0.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/Clumps-forge-1.20.1-12.0.0.4.jar",
+   "size": 20300,
+   "sha1": "8809c7aa6c71389e9c59abfe5def52c1cb8d4f1c"
+  },
+  {
+   "file": "Connector-1.0.0-beta.49+1.20.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/Connector-1.0.0-beta.49+1.20.1.jar",
+   "size": 5046109,
+   "sha1": "2b167110353c0622939a674b80ae35b1ed6b5625"
+  },
+  {
+   "file": "CustomSkinLoader_Universal-15.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/CustomSkinLoader_Universal-15.1.jar",
+   "size": 222917,
+   "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
+  },
+  {
+   "file": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+   "size": 532063,
+   "sha1": "9eacd407b7dea636d375dc47335d92f616484ea2"
+  },
+  {
+   "file": "Safra-forge-1.20.1-3.3.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/Safra-forge-1.20.1-3.3.jar",
+   "size": 1076653,
+   "sha1": "45f157909aa47c4e040998889dc71cea1055aaee"
+  },
+  {
+   "file": "ad_astra-forge-1.20.1-1.15.21.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ad_astra-forge-1.20.1-1.15.21.jar",
+   "size": 7508773,
+   "sha1": "562b28ad84cde481f857562c7991a8750b814e24"
+  },
+  {
+   "file": "appleskin-forge-mc1.20.1-2.5.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/appleskin-forge-mc1.20.1-2.5.1.jar",
+   "size": 47428,
+   "sha1": "81919356f84eab14258db98924b66c3c38e372b1"
+  },
+  {
+   "file": "badpackets-forge-0.4.3.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/badpackets-forge-0.4.3.jar",
+   "size": 27919,
+   "sha1": "34b4ae0b51fe8bb55529dd20968bf58e20b4a21e"
+  },
+  {
+   "file": "bettervillage-forge-1.20.1-3.3.1-all.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/bettervillage-forge-1.20.1-3.3.1-all.jar",
+   "size": 2612507,
+   "sha1": "9b7090217b1eab1fe0e84c50305d9623ad530485"
+  },
+  {
+   "file": "botarium-forge-1.20.1-2.3.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/botarium-forge-1.20.1-2.3.4.jar",
+   "size": 157633,
+   "sha1": "a6928cb03b7c5f81900d3d3c8e8c8f6a89a51a5b"
+  },
+  {
+   "file": "collective-1.20.1-8.97.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/collective-1.20.1-8.97.jar",
+   "size": 1208910,
+   "sha1": "9193adf9fabec8aaf281a691030812716c3c569f"
+  },
+  {
+   "file": "continuity-3.0.0+1.20.1.forge.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/continuity-3.0.0+1.20.1.forge.jar",
+   "size": 1016666,
+   "sha1": "816c1bb15c3686f67143dabced87bd4811cc43d2"
+  },
+  {
+   "file": "ct-1.0.0 (1).jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ct-1.0.0%20(1).jar",
+   "size": 62674,
+   "sha1": "a5ee18f053b9e1a1f2247866c1a6e750a1f121e0"
+  },
+  {
+   "file": "curios-forge-5.14.1+1.20.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/curios-forge-5.14.1+1.20.1.jar",
+   "size": 398066,
+   "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480"
+  },
+  {
+   "file": "dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+   "size": 402345,
+   "sha1": "43b3e0766a9e7a30651cc01756476657b865b7a2"
+  },
+  {
+   "file": "entityculling-forge-1.12.3-mc1.20.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/entityculling-forge-1.12.3-mc1.20.1.jar",
+   "size": 1532642,
+   "sha1": "07642eb0a0ad168c1299bf33ca41a8f044d9f42e"
+  },
+  {
+   "file": "fabric-api-0.92.6+1.11.15+1.20.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/fabric-api-0.92.6+1.11.15+1.20.1.jar",
+   "size": 3065833,
+   "sha1": "a37689ff8da8a32f82304ea4a1011873bb4c7eca"
+  },
+  {
+   "file": "ferritecore-6.0.1-forge.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ferritecore-6.0.1-forge.jar",
+   "size": 123034,
+   "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba"
+  },
+  {
+   "file": "geckolib-forge-1.20.1-4.8.6.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/geckolib-forge-1.20.1-4.8.6.jar",
+   "size": 1045192,
+   "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89"
+  },
+  {
+   "file": "irons_lib-1.20.1-2.4.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/irons_lib-1.20.1-2.4.0.jar",
+   "size": 1152936,
+   "sha1": "30f90c83ac5a2c0f1ccc9a11666a1d5469b524c0"
+  },
+  {
+   "file": "jei-1.20.1-forge-15.75.0.244.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/jei-1.20.1-forge-15.75.0.244.jar",
+   "size": 6629966,
+   "sha1": "b937806f542099faf1b8df9b88ab425158a55183"
+  },
+  {
+   "file": "libraryferret-forge-1.20.1-4.0.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/libraryferret-forge-1.20.1-4.0.0.jar",
+   "size": 244410,
+   "sha1": "d99bd31f1b8f85cd97e86c2771dc7e715fde4807"
+  },
+  {
+   "file": "lootr-forge-1.20-0.7.35.94.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/lootr-forge-1.20-0.7.35.94.jar",
+   "size": 463485,
+   "sha1": "1ec77a7df8adbf3290a296bf25b8f99f37a60020"
+  },
+  {
+   "file": "memoryleakfix-forge-1.17+-1.1.5.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/memoryleakfix-forge-1.17+-1.1.5.jar",
+   "size": 227925,
+   "sha1": "9f60142dd94631800386a16a4ad70ad9e84cd78a"
+  },
+  {
+   "file": "mezz_config-1.20.1-forge-0.7.3.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/mezz_config-1.20.1-forge-0.7.3.jar",
+   "size": 387068,
+   "sha1": "343f826f385ba3b2cddf77a4ecff964dc142fc9b"
+  },
+  {
+   "file": "modernfix-forge-5.28.9+mc1.20.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/modernfix-forge-5.28.9+mc1.20.1.jar",
+   "size": 1045690,
+   "sha1": "3bc9424f39067142bea6852c33cd6e88d8e9adf9"
+  },
+  {
+   "file": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+   "size": 188661,
+   "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0"
+  },
+  {
+   "file": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+   "size": 181437,
+   "sha1": "16808f94a41d45d8e986b4e4ea6b02ba57fa058a"
+  },
+  {
+   "file": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "size": 136923,
+   "sha1": "597d40920dcc935f963842c817dcc4901862ab14"
+  },
+  {
+   "file": "resourcefullib-forge-1.20.1-2.1.29.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/resourcefullib-forge-1.20.1-2.1.29.jar",
+   "size": 432753,
+   "sha1": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa"
+  },
+  {
+   "file": "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+   "size": 1350084,
+   "sha1": "2cb4af9d24eea23fbf4844ecac915a5633b020ac"
+  },
+  {
+   "file": "sophisticatedcore-1.20.1-1.5.47.2523.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/sophisticatedcore-1.20.1-1.5.47.2523.jar",
+   "size": 1811716,
+   "sha1": "0e786d55da2089cd2faf151ef90e8d0ea345a501"
+  },
+  {
+   "file": "starterkit-1.20.1-9.2.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/starterkit-1.20.1-9.2.jar",
+   "size": 200730,
+   "sha1": "e5afa88266db7f3a60fd8fbcf201fdda8a430073"
+  },
+  {
+   "file": "veinminer-1.1.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/veinminer-1.1.0.jar",
+   "size": 46917,
+   "sha1": "9dccfe9d5bc5079c3b7c3dff6467364460af43c7"
+  },
+  {
+   "file": "villagernames-1.20.1-9.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/villagernames-1.20.1-9.0.jar",
+   "size": 59412,
+   "sha1": "be31be9378b90fe95ec3476dd91e52d581ce3f14"
+  }
  ]
 }
