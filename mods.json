@@ -8216,5 +8216,79 @@
    "sha1": "f4f3fa9ac1df62dab02c7c1259f7d15ec7751a0b",
    "deps": []
   }
+ ],
+ "forge1201": [
+  {
+   "file": "Clumps-forge-1.20.1-12.0.0.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/Clumps-forge-1.20.1-12.0.0.4.jar",
+   "size": 20300,
+   "sha1": "8809c7aa6c71389e9c59abfe5def52c1cb8d4f1c"
+  },
+  {
+   "file": "CustomSkinLoader_Universal-15.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/CustomSkinLoader_Universal-15.1.jar",
+   "size": 222917,
+   "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
+  },
+  {
+   "file": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+   "size": 532063,
+   "sha1": "9eacd407b7dea636d375dc47335d92f616484ea2"
+  },
+  {
+   "file": "Safra-forge-1.20.1-3.3.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/Safra-forge-1.20.1-3.3.jar",
+   "size": 1076653,
+   "sha1": "45f157909aa47c4e040998889dc71cea1055aaee"
+  },
+  {
+   "file": "beyond-the-window-forge-1.20.1-2.1.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/beyond-the-window-forge-1.20.1-2.1.1.jar",
+   "size": 1132122,
+   "sha1": "733756c5165ee1b52667fa58f944b482fb48d92f"
+  },
+  {
+   "file": "dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+   "size": 402345,
+   "sha1": "43b3e0766a9e7a30651cc01756476657b865b7a2"
+  },
+  {
+   "file": "entity_model_features-3.3.16-1.20.1-forge.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/entity_model_features-3.3.16-1.20.1-forge.jar",
+   "size": 861615,
+   "sha1": "069b346e61ec478dcbe7265ab224016f18478ac8"
+  },
+  {
+   "file": "entity_texture_features-7.2.9-1.20.1-forge.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/entity_texture_features-7.2.9-1.20.1-forge.jar",
+   "size": 1012373,
+   "sha1": "c5b919fcd5fff1ef5aa9e83d0a8824c24332a81a"
+  },
+  {
+   "file": "entityculling-forge-1.12.3-mc1.20.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/entityculling-forge-1.12.3-mc1.20.1.jar",
+   "size": 1532642,
+   "sha1": "07642eb0a0ad168c1299bf33ca41a8f044d9f42e"
+  },
+  {
+   "file": "ferritecore-6.0.1-forge.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ferritecore-6.0.1-forge.jar",
+   "size": 123034,
+   "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba"
+  },
+  {
+   "file": "memoryleakfix-forge-1.17+-1.1.5.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/memoryleakfix-forge-1.17+-1.1.5.jar",
+   "size": 227925,
+   "sha1": "9f60142dd94631800386a16a4ad70ad9e84cd78a"
+  },
+  {
+   "file": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+   "size": 188661,
+   "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0"
+  }
  ]
 }
