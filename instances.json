@@ -172,6 +172,14 @@
    "version": "1.16.5",
    "loader": "fabric",
    "puro": true
+  },
+  "forge1201": {
+   "nombre": "1.20.1 Forge",
+   "ruta": "forge1201",
+   "server": "",
+   "version": "1.20.1",
+   "loader": "forge",
+   "puro": true
   }
  }
 }
