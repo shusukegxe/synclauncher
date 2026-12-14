@@ -4139,10 +4139,10 @@
    "destino": "shaderpacks"
   },
   {
-   "file": "cubic-sun-moon-v1.8.1a.zip",
-   "url": "https://cdn.modrinth.com/data/g4bSYbrU/versions/3svw5AHq/cubic-sun-moon-v1.8.1a.zip",
-   "size": 19483440,
-   "sha1": "e60672e9bb6ecffe5ba34596212a800312e2b198",
+   "file": "cubic-sun-moon-v1.8.5.zip",
+   "url": "https://cdn.modrinth.com/data/g4bSYbrU/versions/zHa4qeKn/cubic-sun-moon-v1.8.5.zip",
+   "size": 16194897,
+   "sha1": "16c5dbbe6214e5f2d7560707afaca9c71a8107fe",
    "destino": "resourcepacks"
   },
   {
@@ -4153,31 +4153,31 @@
    "destino": "resourcepacks"
   },
   {
-   "file": "animated-items 1.21.x-26.3 - v1.6.3.zip",
-   "url": "https://cdn.modrinth.com/data/uBBepXuH/versions/OwMX7WV9/animated-items%201.21.x-26.3%20-%20v1.6.3.zip",
-   "size": 1783851,
-   "sha1": "e1932eda40baedcab207975679ac161bd0168b9d",
+   "file": "animated-items 1.21.x-26.4 - v1.7.1.zip",
+   "url": "https://cdn.modrinth.com/data/uBBepXuH/versions/dTBLoIsL/animated-items%201.21.x-26.4%20-%20v1.7.1.zip",
+   "size": 1559182,
+   "sha1": "1ff2c1a87aac66a7f97af4ca0020f3bfa1531af4",
    "destino": "resourcepacks"
   },
   {
    "file": "Enchantment Outlines.zip",
-   "url": "https://cdn.modrinth.com/data/A32gwfe8/versions/2OjKyOYN/Enchantment%20Outlines.zip",
-   "size": 1220387,
-   "sha1": "517bd444ea55bd23d2a15856edeebce7a3a225b1",
+   "url": "https://cdn.modrinth.com/data/A32gwfe8/versions/OQyBZ2nD/Enchantment%20Outlines.zip",
+   "size": 2044618,
+   "sha1": "3f38aac8df4c9ae74dacc94081a156168fdb0a86",
    "destino": "resourcepacks"
   },
   {
-   "file": "Vocal Villagers 1.4.zip",
-   "url": "https://cdn.modrinth.com/data/SEt2q8cl/versions/B0ExDjpO/%C2%A7a%C2%A7lVocal%20Villagers%20%C2%A7r%C2%A771.4.zip",
-   "size": 1148298,
-   "sha1": "a80f9bf96570575cae80b55b30b34b9e9406436d",
+   "file": "§a§lVocal Villagers §r§71.5.zip",
+   "url": "https://cdn.modrinth.com/data/SEt2q8cl/versions/dYoh6GWk/%C2%A7a%C2%A7lVocal%20Villagers%20%C2%A7r%C2%A771.5.zip",
+   "size": 1148267,
+   "sha1": "1f1022ee1a87b6524dce5fa7b6c51188ea161d38",
    "destino": "resourcepacks"
   },
   {
-   "file": "Default-Dark-Mode-1.20.2+-2024.6.0.zip",
-   "url": "https://cdn.modrinth.com/data/6SLU7tS5/versions/KW0bu9nm/Default-Dark-Mode-1.20.2%2B-2024.6.0.zip",
-   "size": 750624,
-   "sha1": "4eedb17ea58f2d90ac0569b8b93a072fa650123e",
+   "file": "Default-Dark-Mode-1.21.4-2026.12.0.zip",
+   "url": "https://cdn.modrinth.com/data/6SLU7tS5/versions/auJ4Mlkz/Default-Dark-Mode-1.21.4-2026.12.0.zip",
+   "size": 751445,
+   "sha1": "0c995fb7bf9dc58da98c8f1c080943360d6c5f59",
    "destino": "resourcepacks"
   },
   {
@@ -4196,9 +4196,9 @@
   },
   {
    "file": "Clean Connected Glass [1.20-26.x].zip",
-   "url": "https://cdn.modrinth.com/data/dIyWZMgP/versions/O4iOjqoN/Clean%20Connected%20Glass%20%5B1.20-26.x%5D.zip",
-   "size": 344430,
-   "sha1": "94a31f94dc81e6e7829a846d9d5b74dc813fa587",
+   "url": "https://cdn.modrinth.com/data/dIyWZMgP/versions/xvJ7iBOr/Clean%20Connected%20Glass%20%5B1.20-26.x%5D.zip",
+   "size": 343093,
+   "sha1": "c9ba6b65d840057ddac7f3e8acb214ea5c318040",
    "destino": "resourcepacks"
   },
   {
@@ -4209,10 +4209,10 @@
    "destino": "resourcepacks"
   },
   {
-   "file": "Particles+ V.1.5.zip",
-   "url": "https://cdn.modrinth.com/data/M7KG4X7U/versions/zoVYWD1j/Particles%2B%20V.1.5.zip",
-   "size": 224822,
-   "sha1": "be2409cec9b4425d396ded015d666e8dde812e37",
+   "file": "Particles + v.1.6.zip",
+   "url": "https://cdn.modrinth.com/data/M7KG4X7U/versions/DdVhOAGu/Particles%20%2B%20v.1.6.zip",
+   "size": 254651,
+   "sha1": "050f117772141d6eb6019c0b1416122ee13ffe21",
    "destino": "resourcepacks"
   },
   {
@@ -4231,16 +4231,16 @@
   },
   {
    "file": "Better Bows.zip",
-   "url": "https://cdn.modrinth.com/data/IPRL7R5J/versions/3IeWaPtN/Better%20Bows.zip",
-   "size": 18559,
-   "sha1": "ff133ff965f5b9b6bd26dda0ba72186c4c79e35c",
+   "url": "https://cdn.modrinth.com/data/IPRL7R5J/versions/vDY2drWn/Better%20Bows.zip",
+   "size": 67024,
+   "sha1": "98a58d6d7ac8f3211d28755555e384ccfaefa223",
    "destino": "resourcepacks"
   },
   {
-   "file": "Colourful Containers GUI.zip",
-   "url": "https://cdn.modrinth.com/data/L85p0yMA/versions/UYoeJi2O/%C2%A7lcolourful%20containers%C2%A78.zip",
-   "size": 750332,
-   "sha1": "a88029867e985399620e43610294897db3f72477",
+   "file": "§lColourful Containers§8.zip",
+   "url": "https://cdn.modrinth.com/data/L85p0yMA/versions/qLi6CArI/%C2%A7lColourful%20Containers%C2%A78.zip",
+   "size": 629815,
+   "sha1": "480fc2dac50da80442195e53c59e359c3f03e2b2",
    "destino": "resourcepacks"
   },
   {
@@ -4328,6 +4328,54 @@
    "size": 273002,
    "sha1": "5bbfbc64d6a187d85344b2f1f446e3fff4210c39",
    "destino": "resourcepacks"
+  },
+  {
+   "file": "CustomSkinLoader_Universal-15.1.jar",
+   "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
+   "size": 222917,
+   "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
+  },
+  {
+   "file": "ImmediatelyFast-Fabric-1.8.7+1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/gF6yVXr9/ImmediatelyFast-Fabric-1.8.7%2B1.21.4.jar",
+   "size": 332486,
+   "sha1": "209dc1c476438f4d613e4d9d697971cef32f042a"
+  },
+  {
+   "file": "Safra-fabric-1.21.4-3.0.jar",
+   "url": "https://cdn.modrinth.com/data/XtEbzMqr/versions/fnd8bmWi/Safra-fabric-1.21.4-3.0.jar",
+   "size": 314337,
+   "sha1": "30cfb70970512e423688f9fd1edf03191ed1a7bf"
+  },
+  {
+   "file": "craftedcore-6.2.jar",
+   "url": "https://cdn.modrinth.com/data/Dg7PHdkJ/versions/QHPXXdPW/craftedcore-6.2.jar",
+   "size": 343447,
+   "sha1": "476958663aa0ec079b234dde11ad8ab31fb54995"
+  },
+  {
+   "file": "entity_model_features-3.3.16-1.21.4-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/EEaHQTNV/entity_model_features-3.3.16-1.21.4-fabric.jar",
+   "size": 679417,
+   "sha1": "155a199eacf29d2b84841ef916b88a16843c51ef"
+  },
+  {
+   "file": "entity_texture_features-7.2.9-1.21.4-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/So8Y05YY/entity_texture_features-7.2.9-1.21.4-fabric.jar",
+   "size": 818647,
+   "sha1": "835e97e6098a8e41256db38ee49211fe1a1e0ec7"
+  },
+  {
+   "file": "entityculling-fabric-1.12.3-mc1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/9ZHqxyOt/entityculling-fabric-1.12.3-mc1.21.4.jar",
+   "size": 1538987,
+   "sha1": "2d0d5f2a25bb11039832374db3374dd012c6e659"
+  },
+  {
+   "file": "skinshifter-1.5.jar",
+   "url": "https://cdn.modrinth.com/data/dSkZ41Y3/versions/Ngm5Lukc/skinshifter-1.5.jar",
+   "size": 37497,
+   "sha1": "fdee7335ea35d7992976586a0dc0e2b498467d16"
   }
  ],
  "lite263": [
