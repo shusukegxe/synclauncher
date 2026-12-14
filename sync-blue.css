@@ -486,15 +486,16 @@ html {
 #versionHits { max-height:130px; overflow:auto }
 #versionHits [aria-pressed=true] { background:#1262e8; color:white }
 .packInfo { justify-content:space-between; margin:12px 0 }
-#mpExplore { display:grid; gap:8px; max-height:clamp(260px,54vh,680px); overflow-y:auto; padding-right:6px; scrollbar-color:#385277 #11161d; overflow-anchor:none }
-.catalogMod { display:grid; grid-template-columns:42px minmax(0,1fr) auto auto; align-items:center; gap:14px; padding:12px; background:#161a20; border:1px solid #2b323e; border-radius:12px }
+#mpExplore { display:grid; grid-auto-rows:max-content; gap:6px; padding-right:6px; scrollbar-color:#385277 #11161d; overflow-anchor:none }
+.catalogMod { display:grid; grid-template-columns:36px minmax(0,1fr) auto auto; align-items:center; gap:10px; padding:8px 10px; background:#161a20; border:1px solid #2b323e; border-radius:12px }
 .catalogMod:hover { border-color:#416798 }
 .catalogMod strong,.catalogMod p { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
 .catalogMod button { padding:9px 13px; min-width:98px }
 .catalogMod.inPack { opacity:.65; filter:grayscale(1) }
 .catalogMod.inPack button { cursor:default }
-.modIcon,.modIcon img { width:42px; height:42px; border-radius:9px }
-.modIcon { display:grid; place-items:center; background:#263954; font-weight:bold }
+.modIcon img { object-fit:contain; max-width:100%; max-height:100% }
+.modIcon,.modIcon img { width:36px; height:36px; border-radius:9px }
+.modIcon { overflow:hidden; display:grid; place-items:center; background:#263954; font-weight:bold }
 #mpSelectedTitle { margin-bottom:10px; scroll-margin-top:20px }
 .chosenMod { padding-left:12px; font-size:13px }
 @media(max-width:720px){

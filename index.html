@@ -391,7 +391,7 @@ input::placeholder{color:var(--dim);opacity:.7}
   .view.active,.sect,.hero,.card,.online-row,.mod-row,.panel,.help-block{animation:none}
 }
 </style>
-<link rel="stylesheet" href="./sync-blue.css">
+<link rel="stylesheet" href="./sync-blue.css?v=compact1">
 </head>
 <body>
 <div id="aurora" aria-hidden="true"><span class="b b1"></span><span class="b b2"></span><span class="b b3"></span></div>
@@ -588,7 +588,7 @@ input::placeholder{color:var(--dim);opacity:.7}
           <button id="mpSearchBtn" class="btn">Buscar</button>
         </div>
         <div class="packTools packInfo"><span class="dim small" id="mpCount" role="status"></span><button class="copy-mini" id="jumpSelection"></button></div>
-        <div id="mpExplore" tabindex="0" aria-label="Resultados de Modrinth"></div>
+        <div id="mpExplore" style="max-height:clamp(260px,52vh,540px);overflow-y:auto" tabindex="0" aria-label="Resultados de Modrinth"></div>
       </div>
       <div class="panel">
         <h3 id="mpSelectedTitle">Tu selección</h3>
@@ -784,7 +784,7 @@ input::placeholder{color:var(--dim);opacity:.7}
 <div id="toast" hidden></div>
 <div id="testBadge" hidden>modo prueba</div>
 <script src="./personal-instances.js"></script>
-<script src="./mod-browser.js"></script>
+<script src="./mod-browser.js?v=compact1"></script>
 <script>
 'use strict';
 /* Sync — BrosLauncher web · single-file (sin build) */

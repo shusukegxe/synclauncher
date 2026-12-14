@@ -57,6 +57,8 @@ function mpInit() {
     if (hit.icon_url) {
       const img = new Image();
       img.alt = '';
+      img.width = img.height = 36;
+      img.decoding = 'async';
       img.loading = 'lazy';
       img.referrerPolicy = 'no-referrer';
       img.onerror = () => (icon.textContent = hit.title.slice(0, 1));
@@ -92,20 +94,21 @@ function mpInit() {
       const index = sort.value === 'auto' ? (q ? 'relevance' : 'downloads') : sort.value;
       session = {
         offset: 0,
+        lastScroll: 0,
         seen: new Set(),
-        params: { facets: JSON.stringify(facets), query: q, index, limit: '30' },
+        params: { facets: JSON.stringify(facets), query: q, index, limit: '12' },
       };
       load();
     }, wait);
   }
   function nearEnd() {
-    if (
-      session &&
-      !session.failed &&
-      list.clientHeight &&
-      list.scrollHeight - list.scrollTop - list.clientHeight < 320
-    )
-      load();
+    const s = session;
+    if (!s) return;
+    const top = list.scrollTop;
+    const down = top > s.lastScroll;
+    s.lastScroll = top;
+    if (!down || s.failed || !list.clientHeight || list.scrollHeight <= list.clientHeight) return;
+    if (list.scrollHeight - top - list.clientHeight <= 120) load();
   }
   async function load() {
     const s = session;
@@ -153,7 +156,6 @@ function mpInit() {
         row.lastChild.disabled = true;
         row.lastChild.textContent = '✓ Agregado';
       }
-      requestAnimationFrame(nearEnd);
     } catch (e) {
       if (s !== session) return;
       s.failed = true;
@@ -166,7 +168,6 @@ function mpInit() {
   }
   more.onclick = load;
   list.addEventListener('scroll', nearEnd, { passive: true });
-  new ResizeObserver(nearEnd).observe(list);
   query.oninput = () => reset(300);
   query.onkeydown = (e) => {
     if (e.key === 'Enter') reset();
