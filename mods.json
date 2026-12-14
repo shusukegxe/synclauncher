@@ -3573,10 +3573,10 @@
    "sha1": "4345795ff11f2f45655ecc14a48a22d93b169608"
   },
   {
-   "file": "entityculling-fabric-1.12.3-mc1.21.4-sin-trender.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/entityculling-fabric-1.12.3-mc1.21.4-sin-trender.jar",
-   "size": 102553,
-   "sha1": "5106ceb404244142973e66985416bd333407c2bb"
+   "file": "entityculling-fabric-1.12.3-mc1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/9ZHqxyOt/entityculling-fabric-1.12.3-mc1.21.4.jar",
+   "size": 1538987,
+   "sha1": "2d0d5f2a25bb11039832374db3374dd012c6e659"
   },
   {
    "file": "essential_commands-0.37.0-mc1.21.4.jar",
