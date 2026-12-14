@@ -8454,5 +8454,187 @@
    "size": 59412,
    "sha1": "be31be9378b90fe95ec3476dd91e52d581ce3f14"
   }
+ ],
+ "lite1214": [
+  {
+   "file": "alternate-current-mc1.21.2-1.9.1.jar",
+   "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/DwfiGUVU/alternate-current-mc1.21.2-1.9.1.jar",
+   "size": 53253,
+   "sha1": "a6f82f98db09439b166863f6f307a02651d8a7c3"
+  },
+  {
+   "file": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+   "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+   "size": 122050,
+   "sha1": "80bcb46057b0f7b8c0e4995f5408d894af994257"
+  },
+  {
+   "file": "c2me-fabric-mc1.21.4-0.3.1.3.0-j21.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/c2me-fabric-mc1.21.4-0.3.1.3.0-j21.jar",
+   "size": 3910913,
+   "sha1": "6dc2ce1b941a6b002cf361e3777c28ce5102023e"
+  },
+  {
+   "file": "cloth-config-17.0.144-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/TJ6o2sr4/cloth-config-17.0.144-fabric.jar",
+   "size": 1152857,
+   "sha1": "63a1a3b25c642f5a745dfcc9bdc0841660f560af"
+  },
+  {
+   "file": "Clumps-fabric-1.21.4-22.0.0.1.jar",
+   "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/1ZHtT6Xo/Clumps-fabric-1.21.4-22.0.0.1.jar",
+   "size": 20721,
+   "sha1": "d1f522452cfa1286349525ccace065a8ec7eb940"
+  },
+  {
+   "file": "CustomSkinLoader_Universal-15.1.jar",
+   "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
+   "size": 222917,
+   "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
+  },
+  {
+   "file": "dynamic-fps-3.11.8+minecraft-1.21.2-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/wMNsaKHd/dynamic-fps-3.11.8%2Bminecraft-1.21.2-fabric.jar",
+   "size": 222371,
+   "sha1": "59df2468ef923b95980b4c78709ab3c57d9528bf"
+  },
+  {
+   "file": "entityculling-fabric-1.12.3-mc1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/9ZHqxyOt/entityculling-fabric-1.12.3-mc1.21.4.jar",
+   "size": 1538987,
+   "sha1": "2d0d5f2a25bb11039832374db3374dd012c6e659"
+  },
+  {
+   "file": "fabric-api-0.119.4+1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar",
+   "size": 2149128,
+   "sha1": "1c7871b6af04edc8b8f0dbad12606d67f6118a11"
+  },
+  {
+   "file": "fast-ip-ping-v1.0.13-mc1.21.4-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/fDTNxeox/fast-ip-ping-v1.0.13-mc1.21.4-fabric.jar",
+   "size": 10198,
+   "sha1": "92e1396db5efe9ba559a7cd37cc2ab1251e1c552"
+  },
+  {
+   "file": "fastquit-3.0.0+1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/x1hIzbuY/versions/HdbAWjaF/fastquit-3.0.0%2B1.21.4.jar",
+   "size": 59241,
+   "sha1": "44e32d51d5ee75d9aaf5947394714af0640d798d"
+  },
+  {
+   "file": "ferritecore-7.1.3-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/7KqeXPRS/ferritecore-7.1.3-fabric.jar",
+   "size": 109879,
+   "sha1": "7b08d3c7242b18c9e15c11d365d368dde6955a9c"
+  },
+  {
+   "file": "ImmediatelyFast-Fabric-1.8.7+1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/gF6yVXr9/ImmediatelyFast-Fabric-1.8.7%2B1.21.4.jar",
+   "size": 332486,
+   "sha1": "209dc1c476438f4d613e4d9d697971cef32f042a"
+  },
+  {
+   "file": "krypton-0.2.8.jar",
+   "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/Acz3ttTp/krypton-0.2.8.jar",
+   "size": 161045,
+   "sha1": "73e792eb5f120787becda4b87b6ff18b26caea50"
+  },
+  {
+   "file": "Ksyxis-1.4.6.jar",
+   "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
+   "size": 23873,
+   "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f"
+  },
+  {
+   "file": "language-reload-1.7.6+1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/vxcPpG8h/language-reload-1.7.6%2B1.21.4.jar",
+   "size": 74631,
+   "sha1": "599952d8018d6e1d89410f72033c162600e3cdea"
+  },
+  {
+   "file": "lithium-fabric-0.15.3+mc1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/u8pHPXJl/lithium-fabric-0.15.3%2Bmc1.21.4.jar",
+   "size": 797555,
+   "sha1": "b7100505d1178b0f9a1dac4a24472ad1293b890c"
+  },
+  {
+   "file": "moreculling-fabric-1.21.4-1.2.10.jar",
+   "url": "https://cdn.modrinth.com/data/51shyZVL/versions/gWgOJqk8/moreculling-fabric-1.21.4-1.2.10.jar",
+   "size": 349756,
+   "sha1": "9caa2f4d72cf2f5a80ebafab54ae4ee73f1b6bb5"
+  },
+  {
+   "file": "ScalableLux-0.1.2+fabric.87468e8-all.jar",
+   "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/brerLvPf/ScalableLux-0.1.2%2Bfabric.87468e8-all.jar",
+   "size": 182479,
+   "sha1": "202eacf9d7cce3f8ae09c8235a346610d6a973b7"
+  },
+  {
+   "file": "servercore-fabric-1.5.8+1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/uJYh4tBK/servercore-fabric-1.5.8%2B1.21.4.jar",
+   "size": 902030,
+   "sha1": "f9c7fe0fcc84dc9a9fb6e3a0e2da23ec731bd78f"
+  },
+  {
+   "file": "sodium-fabric-0.6.13+mc1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/c3YkZvne/sodium-fabric-0.6.13%2Bmc1.21.4.jar",
+   "size": 1306799,
+   "sha1": "c881d2db971207c396b5629632437f1520c0c478"
+  },
+  {
+   "file": "Throwing-Disc-Backport-1.1.0.2-1.21.4-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/lUJCpo1Z/versions/QQo02cC8/Throwing-Disc-Backport-1.1.0.2-1.21.4-fabric.jar",
+   "size": 34630,
+   "sha1": "a595a61812696ca65d886dee1a5e5a50ad26b034"
+  },
+  {
+   "file": "xaerominimap-fabric-1.21.4-26.5.0.jar",
+   "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/XsKw9RY8/xaerominimap-fabric-1.21.4-26.5.0.jar",
+   "size": 2221992,
+   "sha1": "154599be4efc33cd2e2c92d3c79cad5a598ac1eb"
+  },
+  {
+   "file": "xaeroworldmap-fabric-1.21.4-1.46.0.jar",
+   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/IoGJS3fE/xaeroworldmap-fabric-1.21.4-1.46.0.jar",
+   "size": 1445910,
+   "sha1": "279ae06d35a63e076bf7dcc8d6625d96be06e41f"
+  },
+  {
+   "file": "kiss-a-friend-2.0.1+1.21.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/kiss-a-friend-2.0.1+1.21.4.jar",
+   "size": 410019,
+   "sha1": "b768bdea39ade8694b5e5b7314e9a32b555092ac"
+  },
+  {
+   "file": "treefeller-1.2.0+1.21.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/treefeller-1.2.0+1.21.4.jar",
+   "size": 13621,
+   "sha1": "53206d82f7625ad81e55a3af726116acf0086006"
+  },
+  {
+   "file": "shared_pets-1.0.1+1.21.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/shared_pets-1.0.1+1.21.4.jar",
+   "size": 160068,
+   "sha1": "0c603c45fd5bd441d76d7093d439f7ce6424bd7e"
+  },
+  {
+   "file": "toolleveling-fabric-1.5.2+1.21.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/toolleveling-fabric-1.5.2+1.21.4.jar",
+   "size": 70708,
+   "sha1": "3dce1e6480c3bba669fa1963800f1d67b2a7eaf6"
+  },
+  {
+   "file": "absolutrevive-1.2.1-b1.21.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/absolutrevive-1.2.1-b1.21.4.jar",
+   "size": 1012583,
+   "sha1": "c472a1b1c5416c6039b549e6faf99b1fecaf7e49"
+  },
+  {
+   "file": "mixinextras-fabric-0.4.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/mixinextras-fabric-0.4.1.jar",
+   "size": 202066,
+   "sha1": "8d1a9e96afb990367fa1f904d17580d164da72e3"
+  }
  ]
 }
