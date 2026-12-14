@@ -3525,12 +3525,6 @@
    "sha1": "ad74bd823d10b777c0c5ef247667bcd5270a789c"
   },
   {
-   "file": "craftedcore-6.2.jar",
-   "url": "https://cdn.modrinth.com/data/Dg7PHdkJ/versions/QHPXXdPW/craftedcore-6.2.jar",
-   "size": 343447,
-   "sha1": "476958663aa0ec079b234dde11ad8ab31fb54995"
-  },
-  {
    "file": "CreativeCore_FABRIC_v2.12.35_mc1.21.4.jar",
    "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/ixu9AXyq/CreativeCore_FABRIC_v2.12.35_mc1.21.4.jar",
    "size": 1201558,
@@ -3541,12 +3535,6 @@
    "url": "https://cdn.modrinth.com/data/fgmhI8kH/versions/ZElsnCT3/%5Bfabric%5Dctov-3.5.10a.jar",
    "size": 7050044,
    "sha1": "056b225b9dd49c097810a3474e3262aaa0bc02c3"
-  },
-  {
-   "file": "CustomSkinLoader_Universal-15.1.jar",
-   "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
-   "size": 222917,
-   "sha1": "324e6921ecd576e44875981466e7f22170b6541a"
   },
   {
    "file": "DistantHorizons-3.4.1-1.21.4-fabric-neoforge.jar",
@@ -3571,12 +3559,6 @@
    "url": "https://cdn.modrinth.com/data/ePv85y52/versions/OSFpDKSd/EnchantingInfuser-v21.4.0-1.21.4-Fabric.jar",
    "size": 177305,
    "sha1": "4345795ff11f2f45655ecc14a48a22d93b169608"
-  },
-  {
-   "file": "entityculling-fabric-1.12.3-mc1.21.4.jar",
-   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/9ZHqxyOt/entityculling-fabric-1.12.3-mc1.21.4.jar",
-   "size": 1538987,
-   "sha1": "2d0d5f2a25bb11039832374db3374dd012c6e659"
   },
   {
    "file": "essential_commands-0.37.0-mc1.21.4.jar",
@@ -3655,12 +3637,6 @@
    "url": "https://cdn.modrinth.com/data/hIpLSyga/versions/31DRiEea/HopoBetterRuinedPortals-%5B1.21.4%5D-1.4.5.jar",
    "size": 466088,
    "sha1": "5579483b320bcd41edc4efb172dc62557d8a655f"
-  },
-  {
-   "file": "ImmediatelyFast-Fabric-1.8.7+1.21.4.jar",
-   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/gF6yVXr9/ImmediatelyFast-Fabric-1.8.7%2B1.21.4.jar",
-   "size": 332486,
-   "sha1": "209dc1c476438f4d613e4d9d697971cef32f042a"
   },
   {
    "file": "Incendium_1.21.x_v5.4.4.jar",
@@ -3861,12 +3837,6 @@
    "sha1": "3d9b097679596bb48c8b6468536e75431c302383"
   },
   {
-   "file": "Safra-fabric-1.21.4-3.0.jar",
-   "url": "https://cdn.modrinth.com/data/XtEbzMqr/versions/fnd8bmWi/Safra-fabric-1.21.4-3.0.jar",
-   "size": 314337,
-   "sha1": "30cfb70970512e423688f9fd1edf03191ed1a7bf"
-  },
-  {
    "file": "ScalableLux-0.1.2+fabric.87468e8-all.jar",
    "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/brerLvPf/ScalableLux-0.1.2%2Bfabric.87468e8-all.jar",
    "size": 182479,
@@ -3895,12 +3865,6 @@
    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/8kxVjTds/voicechat-fabric-1.21.4-2.6.22.jar",
    "size": 5376736,
    "sha1": "0d6f07474d1e6ef4936299762cb83ce2aba6a965"
-  },
-  {
-   "file": "skinshifter-1.5.jar",
-   "url": "https://cdn.modrinth.com/data/dSkZ41Y3/versions/Ngm5Lukc/skinshifter-1.5.jar",
-   "size": 37497,
-   "sha1": "fdee7335ea35d7992976586a0dc0e2b498467d16"
   },
   {
    "file": "sodium-fabric-0.6.13+mc1.21.4.jar",
