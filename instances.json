@@ -188,6 +188,14 @@
    "version": "1.20.1",
    "loader": "forge",
    "puro": true
+  },
+  "lite1214": {
+   "nombre": "1.21.4 Lite",
+   "ruta": "lite1214",
+   "server": "0thbm253.free.tryportwarp.cc:13302",
+   "version": "1.21.4",
+   "puro": true,
+   "servidor_dinamico": true
   }
  }
 }
