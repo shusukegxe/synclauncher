@@ -3411,6 +3411,12 @@
  ],
  "terrorpro": [
   {
+   "file": "toolleveling-fabric-1.5.2+1.21.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/toolleveling-fabric-1.5.2+1.21.4.jar",
+   "size": 70708,
+   "sha1": "3dce1e6480c3bba669fa1963800f1d67b2a7eaf6"
+  },
+  {
    "file": "advancednetherite-fabric-2.3.1-1.21.4.jar",
    "url": "https://cdn.modrinth.com/data/CFX9ftUJ/versions/lguXwNOL/advancednetherite-fabric-2.3.1-1.21.4.jar",
    "size": 541266,
