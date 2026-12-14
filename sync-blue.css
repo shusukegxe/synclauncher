@@ -449,3 +449,62 @@ html {
   color: white;
 }
 #testBadge { left: auto; right: 16px; bottom: 12px; background: #101e32; border-color: #365b8e; }
+
+.private-actions {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0;
+  padding: 18px;
+  border-radius: 14px;
+  background: #0c111b;
+  border: 1px solid #293c56;
+  overflow-wrap: anywhere;
+}
+.private-actions h3 { font: 400 14px var(--display); }
+#privateStatus { color: #a4ceff; font-size: 13px; }
+#privateFile:empty { display: none; }
+
+/* Instancias personales y catálogo de Modrinth */
+#myPackRow { padding-top:12px; border-top:1px solid #ffffff24; }
+#personalPills:empty { display:none }
+.personalChip,.chosenMod { display:inline-flex; align-items:center; background:#142642; border:1px solid #30527d; border-radius:16px; max-width:100%; overflow-wrap:anywhere }
+.personalChip .inst-pill { border:0; margin:0 }
+.personalChip button,.chosenMod button { color:#fff }
+.removePack,.chosenMod button { cursor:pointer; background:none; border:none; font-size:18px; padding:3px 10px; border-radius:16px }
+.removePack:hover,.chosenMod button:hover { background:#782f40 }
+#view-modpacks .panel { min-width:0; padding:18px }
+.packFields { display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:12px }
+.packFields label { display:grid; gap:6px; color:#c8cfdb; font-size:13px; min-width:0 }
+#view-modpacks :is(input:not([type=checkbox]),select) { min-width:0; width:100%; padding:11px; font-size:14px; border:1px solid #343e4c; border-radius:9px }
+.packTools,#mpMods { display:flex; gap:9px; align-items:center; flex-wrap:wrap; flex-direction:row }
+.packTools input:not([type=checkbox]) { flex:1 1 190px }
+.packTools select { flex:1 1 125px; max-width:180px }
+#versionTools summary,#privateDetails summary { cursor:pointer; color:var(--acc); padding:8px 0 }
+#versionTools .packTools { margin:8px 0 }
+#versionTypes label { display:flex; align-items:center; gap:7px; cursor:pointer; padding:5px; font-size:13px }
+#versionTypes input { width:16px; height:16px; accent-color:#257bff }
+#versionHits { max-height:130px; overflow:auto }
+#versionHits [aria-pressed=true] { background:#1262e8; color:white }
+.packInfo { justify-content:space-between; margin:12px 0 }
+#mpExplore { display:grid; gap:8px; max-height:clamp(260px,54vh,680px); overflow-y:auto; padding-right:6px; scrollbar-color:#385277 #11161d; overflow-anchor:none }
+.catalogMod { display:grid; grid-template-columns:42px minmax(0,1fr) auto auto; align-items:center; gap:14px; padding:12px; background:#161a20; border:1px solid #2b323e; border-radius:12px }
+.catalogMod:hover { border-color:#416798 }
+.catalogMod strong,.catalogMod p { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+.catalogMod button { padding:9px 13px; min-width:98px }
+.catalogMod.inPack { opacity:.65; filter:grayscale(1) }
+.catalogMod.inPack button { cursor:default }
+.modIcon,.modIcon img { width:42px; height:42px; border-radius:9px }
+.modIcon { display:grid; place-items:center; background:#263954; font-weight:bold }
+#mpSelectedTitle { margin-bottom:10px; scroll-margin-top:20px }
+.chosenMod { padding-left:12px; font-size:13px }
+@media(max-width:720px){
+  .packFields { grid-template-columns:1fr 1fr }
+  .packFields label:first-child { grid-column:1/-1 }
+  #view-modpacks .panel { padding:10px }
+  #view-modpacks #mpQuery { flex-basis:100% }
+  .catalogMod { gap:7px; grid-template-columns:32px minmax(0,1fr) auto; padding:8px }
+  .modIcon,.modIcon img { width:32px;height:32px }
+  .catalogMod>span { display:none }
+  .catalogMod button { min-width:0;padding:8px;font-size:11px }
+  #privateFiles { min-width:0 }
+}
