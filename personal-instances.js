@@ -142,6 +142,51 @@ const localInstances = (() => {
     return importRegistry(await handle.getFile());
   }
 
+  const access = { mode: 'readwrite' };
+  async function rememberedRoot() {
+    return folder || (await idbGet('privateRoot').catch(() => null)) || state.dir || state.needsPerm;
+  }
+
+  async function connect(change = false) {
+    const root =
+      (!change && (await rememberedRoot())) ||
+      (await window.showDirectoryPicker({ id: 'sync-installation', ...access }));
+    let permission = await root.queryPermission(access);
+    if (permission === 'prompt') permission = await root.requestPermission(access);
+    if (permission !== 'granted') {
+      throw Error('Acceso denegado. Revisá los permisos del sitio o elegí otra carpeta de Sync.');
+    }
+    try {
+      await root.getFileHandle('SyncApp.exe');
+    } catch {
+      throw Error('Elegí la carpeta que contiene SyncApp.exe, no la subcarpeta packs.');
+    }
+    folder = root;
+    byId('privateFolder').textContent = 'Cambiar carpeta';
+    byId('privateAccess').textContent = 'Carpeta autorizada · ' + root.name + '/packs';
+    try {
+      await idbSet('privateRoot', root);
+    } catch {
+      byId('privateAccess').textContent += ' · Solo durante esta sesión';
+    }
+    return root;
+  }
+
+  async function restoreAccess() {
+    const root = await rememberedRoot();
+    if (!root || folder) return;
+    byId('privateFolder').textContent = 'Cambiar carpeta';
+    if ((await root.queryPermission(access)) !== 'granted') {
+      byId('privateAccess').textContent = 'Se solicitará permiso para escribir en ' + root.name + '.';
+      return;
+    }
+    await root.getFileHandle('SyncApp.exe');
+    if (folder) return;
+    folder = root;
+    byId('privateAccess').textContent = 'Carpeta autorizada · ' + root.name + '/packs';
+    if (pending()) await registry(root);
+  }
+
   async function verify() {
     const root = folder || state.dir;
     if (!root) {
@@ -335,22 +380,17 @@ const localInstances = (() => {
     running = true;
     mp.busy = true;
     byId('privateCreate').disabled = true;
+    byId('privateFolder').disabled = true;
     try {
       let root = null;
       if (hasPicker && !state.test) {
-        const savedRoot = await idbGet('privateRoot').catch(() => null);
-        root =
-          folder || state.dir || savedRoot || (await window.showDirectoryPicker({ mode: 'readwrite' }));
-        if ((await root.requestPermission({ mode: 'readwrite' })) !== 'granted')
-          throw Error('Sync necesita permiso de escritura.');
-        await root.getFileHandle('SyncApp.exe');
+        root = await connect();
         try {
           await registry(root);
         } catch (e) {
           if (e.name !== 'NotFoundError') throw e;
         }
-        folder = root;
-        await idbSet('privateRoot', root).catch(() => {});
+
         try {
           const instances = await root.getDirectoryHandle('instances');
           await instances.getDirectoryHandle(id);
@@ -387,17 +427,18 @@ const localInstances = (() => {
         JSON.stringify({ file, id, nombre, version: pack.version, loader: pack.loader }),
       );
       showPending();
-      message(
-        root
-          ? 'Guardado en ' + root.name + '/packs. Pulsá Instalar con SyncApp.'
-          : 'Guardá el JSON sin renombrarlo en AppSync/packs. Después pulsá Instalar con SyncApp.',
-      );
+      if (root) {
+        openInstaller();
+      } else {
+        message('Guardá el JSON en AppSync/packs y pulsá Instalar con SyncApp.');
+      }
     } catch (e) {
       message(e.name === 'AbortError' ? 'Selección cancelada.' : e.message);
     } finally {
       running = false;
       mp.busy = false;
       byId('privateCreate').disabled = false;
+      byId('privateFolder').disabled = false;
     }
   }
 
@@ -406,6 +447,22 @@ const localInstances = (() => {
       localStorage.removeItem(hiddenKey);
       merge();
     };
+    if (hasPicker && !state.test) {
+      byId('privateCreate').textContent = 'Crear e instalar';
+      byId('privateFolder').hidden = false;
+      byId('privateAccess').textContent =
+        'Autorizá la carpeta de Sync la primera vez. Si el navegador ofrece permitir siempre, podés elegirlo.';
+      byId('privateFolder').onclick = async () => {
+        if (running) return;
+        try {
+          await connect(true);
+          message('Carpeta lista. Al crear la instancia se abrirá SyncApp.');
+        } catch (error) {
+          message(error.name === 'AbortError' ? 'Selección cancelada.' : error.message);
+        }
+      };
+      restoreAccess().catch(() => {});
+    }
     if (!hasPicker)
       byId('privateCreate').closest('.private-actions').querySelector('p').textContent =
         'Agregá al menos un mod. El JSON se descarga para guardarlo en AppSync/packs. Solo se usa en tu PC.';
@@ -421,23 +478,29 @@ const localInstances = (() => {
           message(err.message);
         }
     };
-    byId('privateInstall').onclick = () => {
-      const p = pending();
-      if (!p || state.test) return message('Instalación desactivada en modo prueba.');
-      message('Esperá a que SyncApp termine y pulsá Verificar instalación.');
-      clearInterval(timer);
-      if (folder) {
-        let checks = 0;
-        timer = setInterval(async () => {
-          if (++checks > 120 || !pending()) return clearInterval(timer);
-          try {
-            await registry(folder);
-          } catch {}
-        }, 3000);
-      }
-      location.href = 'mcq://modpackfile?id=' + p.file;
-    };
+    byId('privateInstall').onclick = openInstaller;
     showPending();
+  }
+
+  function openInstaller() {
+    const p = pending();
+    if (!p || state.test) return message('Instalación desactivada en modo prueba.');
+    message(
+      folder
+        ? 'Pack guardado. Si SyncApp no se abre, pulsá Instalar con SyncApp.'
+        : 'Esperá a que SyncApp termine y pulsá Verificar instalación.',
+    );
+    clearInterval(timer);
+    if (folder) {
+      let checks = 0;
+      timer = setInterval(async () => {
+        if (++checks > 120 || !pending()) return clearInterval(timer);
+        try {
+          await registry(folder);
+        } catch {}
+      }, 3000);
+    }
+    location.href = 'mcq://modpackfile?id=' + p.file;
   }
   return { init, merge, renderPill };
 })();

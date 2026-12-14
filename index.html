@@ -597,11 +597,13 @@ input::placeholder{color:var(--dim);opacity:.7}
           <h3>Instancia personal</h3>
           <p class="dim small">Elegí la carpeta que contiene SyncApp.exe. Agregá al menos un mod. Las versiones y las dependencias obligatorias se resuelven automáticamente. Esta opción no publica el pack.</p>
           <div class="field-row">
+            <button id="privateFolder" class="btn btn-ghost" hidden>Autorizar carpeta</button>
             <button id="privateCreate" class="btn">Preparar instancia</button>
             <button id="privateInstall" class="btn" hidden>Instalar con SyncApp</button>
             <button id="privateVerify" class="btn btn-ghost">Verificar instalación</button>
             <input id="privateRegistry" type="file" accept=".json" hidden>
           </div>
+          <small id="privateAccess" class="dim" role="status"></small>
           <details id="privateDetails" hidden>
             <summary id="privateSummary"></summary>
             <pre id="privateFiles" style="white-space:pre-wrap;overflow-wrap:anywhere;max-height:220px;overflow:auto"></pre>
@@ -783,7 +785,7 @@ input::placeholder{color:var(--dim);opacity:.7}
 </div>
 <div id="toast" hidden></div>
 <div id="testBadge" hidden>modo prueba</div>
-<script src="./personal-instances.js"></script>
+<script src="./personal-instances.js?v=permissions1"></script>
 <script src="./mod-browser.js?v=compact1"></script>
 <script>
 'use strict';
