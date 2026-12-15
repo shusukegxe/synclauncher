@@ -4363,6 +4363,18 @@
    "url": "https://cdn.modrinth.com/data/dSkZ41Y3/versions/Ngm5Lukc/skinshifter-1.5.jar",
    "size": 37497,
    "sha1": "fdee7335ea35d7992976586a0dc0e2b498467d16"
+  },
+  {
+   "file": "disenchanting_table-merged-1.21.4-5.0.2.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/disenchanting_table-merged-1.21.4-5.0.2.jar",
+   "size": 309441,
+   "sha1": "ab40397e13521048d41e7918002c4fd089adf9d8"
+  },
+  {
+   "file": "monolib-fabric-1.21.4-2.1.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/monolib-fabric-1.21.4-2.1.0.jar",
+   "size": 194827,
+   "sha1": "ba795693ff37e6adb42c6ef16cc2ee630cc94539"
   }
  ],
  "lite263": [
