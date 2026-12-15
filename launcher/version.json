@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-15-2200",
-  "sha256": "3838e598e5563f5875397419044f20ef1eea5383a06951339820e9e756135384",
+  "version": "2026-12-16-0000",
+  "sha256": "1b61905f804f10be15776a4b1bd69bc820d4a85f19d2e48a1365f656dc87f0dc",
   "url": "https://shusukegxe.github.io/synclauncher/installer/Instalador.exe",
-  "nota": "version = const SyncBuild del fuente; comparacion lexicografica yyyy-MM-dd-HHmm"
+  "cambios": "fix runtime: no se confia en java sin release legible (1.21.4 con JRE 17) + verificacion del java recien bajado"
 }
