@@ -1,6 +1,6 @@
 {
   "version": "2026-12-16-0000",
-  "sha256": "1b61905f804f10be15776a4b1bd69bc820d4a85f19d2e48a1365f656dc87f0dc",
+  "sha256": "728a9319ff06b42aa0a9391af8d833d09274261db7e8b0a52099dde851b8bd3e",
   "url": "https://shusukegxe.github.io/synclauncher/installer/Instalador.exe",
-  "cambios": "fix runtime: no se confia en java sin release legible (1.21.4 con JRE 17) + verificacion del java recien bajado"
+  "cambios": "fix runtime: no se confia en java sin release legible (1.21.4 con JRE 17) + verificacion del java recien bajado; instalador ya NO abre el juego solo (pedido del dueño)"
 }
