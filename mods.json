@@ -8670,6 +8670,68 @@
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ClickVillagers-fabric-1.4+1.21.4.jar",
    "size": 517662,
    "sha1": "e858af398e5325b8ce59af56a0c93e8559305012"
+  },
+  {
+   "file": "Almanac-1.21.3-4-fabric-1.5.0.jar",
+   "url": "https://cdn.modrinth.com/data/Gi02250Z/versions/37UVvafP/Almanac-1.21.3-4-fabric-1.5.0.jar",
+   "size": 1034248,
+   "sha1": "c69639e3bc9cde885bd21c2afdfecf95d05dfd52"
+  },
+  {
+   "file": "badpackets-fabric-0.8.2.jar",
+   "url": "https://cdn.modrinth.com/data/ftdbN0KK/versions/hjhT2sMz/badpackets-fabric-0.8.2.jar",
+   "size": 55638,
+   "sha1": "5479129bfeaaad1ff2f8c5ebbda8a6dc7c4d7aaf"
+  },
+  {
+   "file": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+   "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+   "size": 8344584,
+   "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
+  },
+  {
+   "file": "letmedespawn-1.21.x-fabric-1.5.0.jar",
+   "url": "https://cdn.modrinth.com/data/vE2FN5qn/versions/Wb7jqi55/letmedespawn-1.21.x-fabric-1.5.0.jar",
+   "size": 14791,
+   "sha1": "e88e3167ea203fae1b084360fc8242bdfff63128"
+  },
+  {
+   "file": "midnightlib-fabric-1.10.1+1.21.5.jar",
+   "url": "https://cdn.modrinth.com/data/codAaoxh/versions/koODI2O2/midnightlib-fabric-1.10.1%2B1.21.5.jar",
+   "size": 66120,
+   "sha1": "de8bd1bc533211ed7634a8698ce4f02db215761a"
+  },
+  {
+   "file": "placeholder-api-2.5.2+1.21.3.jar",
+   "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/eeN3FuMY/placeholder-api-2.5.2%2B1.21.3.jar",
+   "size": 237288,
+   "sha1": "841b1ef57880fc0f94a22ab268b737c3830b5595"
+  },
+  {
+   "file": "reeses-sodium-options-fabric-1.8.3+mc1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/KoUrx3jJ/reeses-sodium-options-fabric-1.8.3%2Bmc1.21.4.jar",
+   "size": 81067,
+   "sha1": "c72f07a8f139f0420cbce29bd9eb29fb24db427f"
+  },
+  {
+   "file": "sodium-extra-fabric-0.6.1+mc1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/f4TfteNb/sodium-extra-fabric-0.6.1%2Bmc1.21.4.jar",
+   "size": 360180,
+   "sha1": "c3bd0d2121653fec3c0f82a841d88e85e87f9796"
+  },
+  {
+   "file": "sodium-options.json",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/pro262/sodium-options.json",
+   "size": 746,
+   "sha1": "a2a7e80571e5a9177cbdf0807c07e71376dea931",
+   "destino": "config",
+   "solo_si_falta": true
+  },
+  {
+   "file": "Safra-fabric-1.21.4-3.0.jar",
+   "url": "https://cdn.modrinth.com/data/XtEbzMqr/versions/fnd8bmWi/Safra-fabric-1.21.4-3.0.jar",
+   "size": 314337,
+   "sha1": "30cfb70970512e423688f9fd1edf03191ed1a7bf"
   }
  ]
 }
