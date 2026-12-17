@@ -196,6 +196,14 @@
    "version": "1.21.4",
    "puro": true,
    "servidor_dinamico": true
+  },
+  "lan1214": {
+   "nombre": "1.21.4 Terror Pro",
+   "ruta": "terrorpro",
+   "server": "",
+   "version": "1.21.4",
+   "puro": true,
+   "servidor_dinamico": true
   }
  }
 }
