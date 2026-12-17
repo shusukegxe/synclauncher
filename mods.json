@@ -9330,5 +9330,55 @@
    "size": 130000,
    "sha1": "ed8aa15c5dc3ee68ef638a7840e44ca6d8aa537f"
   }
+ ],
+ "nuevos1214": [
+  {
+   "file": "disenchanting_table-merged-1.21.4-5.0.2.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/disenchanting_table-merged-1.21.4-5.0.2.jar",
+   "size": 309441,
+   "sha1": "ab40397e13521048d41e7918002c4fd089adf9d8"
+  },
+  {
+   "file": "monolib-fabric-1.21.4-2.1.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/monolib-fabric-1.21.4-2.1.0.jar",
+   "size": 194827,
+   "sha1": "ba795693ff37e6adb42c6ef16cc2ee630cc94539"
+  },
+  {
+   "file": "trade-cycling-fabric-1.21.4-1.0.20.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/trade-cycling-fabric-1.21.4-1.0.20.jar",
+   "size": 527908,
+   "sha1": "7febb4118a081ef959a68c79da04811ec9334c12"
+  },
+  {
+   "file": "Morevillagers-1.21.2-3-4-fabric-5.2.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/Morevillagers-1.21.2-3-4-fabric-5.2.0.jar",
+   "size": 1443571,
+   "sha1": "7cafaff1ae0b3edd3dc58f003695082580a2a051"
+  },
+  {
+   "file": "ClickVillagers-fabric-1.4+1.21.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ClickVillagers-fabric-1.4+1.21.4.jar",
+   "size": 517662,
+   "sha1": "e858af398e5325b8ce59af56a0c93e8559305012"
+  },
+  {
+   "file": "reroll-trades-fabric-3.2.0-1.21.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/reroll-trades-fabric-3.2.0-1.21.4.jar",
+   "size": 130000,
+   "sha1": "ed8aa15c5dc3ee68ef638a7840e44ca6d8aa537f"
+  },
+  {
+   "file": "cloth-config-17.0.144-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/TJ6o2sr4/cloth-config-17.0.144-fabric.jar",
+   "size": 1152857,
+   "sha1": "63a1a3b25c642f5a745dfcc9bdc0841660f560af"
+  },
+  {
+   "file": "fabric-api-0.119.4+1.21.4.jar",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar",
+   "size": 2149128,
+   "sha1": "1c7871b6af04edc8b8f0dbad12606d67f6118a11"
+  }
  ]
 }
