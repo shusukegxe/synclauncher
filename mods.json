@@ -8748,18 +8748,6 @@
    "sha1": "d040048abaaa2fac4d67e4f3bf9e9d62de07d5c2"
   },
   {
-   "file": "Almanac-1.21.3-4-fabric-1.5.0.jar",
-   "url": "https://cdn.modrinth.com/data/Gi02250Z/versions/37UVvafP/Almanac-1.21.3-4-fabric-1.5.0.jar",
-   "size": 1034248,
-   "sha1": "c69639e3bc9cde885bd21c2afdfecf95d05dfd52"
-  },
-  {
-   "file": "alternate-current-mc1.21.2-1.9.1.jar",
-   "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/DwfiGUVU/alternate-current-mc1.21.2-1.9.1.jar",
-   "size": 53253,
-   "sha1": "a6f82f98db09439b166863f6f307a02651d8a7c3"
-  },
-  {
    "file": "Amplified_Nether_26.2_v1.2.16.jar",
    "url": "https://cdn.modrinth.com/data/wXiGiyGX/versions/agiByWs3/Amplified_Nether_26.2_v1.2.16.jar",
    "size": 108430,
@@ -8812,12 +8800,6 @@
    "url": "https://cdn.modrinth.com/data/ibrXRi3U/versions/Oe09PV1v/breakable-blocks-0.8.1.jar",
    "size": 863630,
    "sha1": "2e47cc187fad8e0eb7a7f203ce5deb7c940f7a04"
-  },
-  {
-   "file": "c2me-fabric-mc1.21.4-0.3.1.3.0-j21.jar",
-   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/c2me-fabric-mc1.21.4-0.3.1.3.0-j21.jar",
-   "size": 3910913,
-   "sha1": "6dc2ce1b941a6b002cf361e3777c28ce5102023e"
   },
   {
    "file": "Camerapture-1.10.1+mc1.21.4-fabric.jar",
@@ -8964,12 +8946,6 @@
    "sha1": "99d87c4f2913f52c2458415c4e37d019b65991d9"
   },
   {
-   "file": "krypton-0.2.8.jar",
-   "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/Acz3ttTp/krypton-0.2.8.jar",
-   "size": 161045,
-   "sha1": "73e792eb5f120787becda4b87b6ff18b26caea50"
-  },
-  {
    "file": "Ksyxis-1.4.6.jar",
    "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
    "size": 23873,
@@ -8988,22 +8964,10 @@
    "sha1": "6308bfc0d94c5414afded1c38c3dddccf8240986"
   },
   {
-   "file": "lithium-fabric-0.15.3+mc1.21.4.jar",
-   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/u8pHPXJl/lithium-fabric-0.15.3%2Bmc1.21.4.jar",
-   "size": 797555,
-   "sha1": "b7100505d1178b0f9a1dac4a24472ad1293b890c"
-  },
-  {
    "file": "lithostitched-fabric-1.21.4-1.4.5.jar",
    "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/n1TiLJEh/lithostitched-fabric-1.21.4-1.4.5.jar",
    "size": 453812,
    "sha1": "bac02272eadaff536f51d6f1f253d784c4d0e48c"
-  },
-  {
-   "file": "letmedespawn-1.21.x-fabric-1.5.0.jar",
-   "url": "https://cdn.modrinth.com/data/vE2FN5qn/versions/Wb7jqi55/letmedespawn-1.21.x-fabric-1.5.0.jar",
-   "size": 14791,
-   "sha1": "e88e3167ea203fae1b084360fc8242bdfff63128"
   },
   {
    "file": "malilib-fabric-1.21.4-0.23.5.jar",
@@ -9130,18 +9094,6 @@
    "url": "https://cdn.modrinth.com/data/muf0XoRe/versions/SLFpJJdu/repurposed_structures-7.5.15%2B1.21.4-fabric.jar",
    "size": 8196063,
    "sha1": "68d73204db9c355b285eb8bd5aad31d8b79e3347"
-  },
-  {
-   "file": "ScalableLux-0.1.2+fabric.87468e8-all.jar",
-   "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/brerLvPf/ScalableLux-0.1.2%2Bfabric.87468e8-all.jar",
-   "size": 182479,
-   "sha1": "202eacf9d7cce3f8ae09c8235a346610d6a973b7"
-  },
-  {
-   "file": "servercore-fabric-1.5.8+1.21.4.jar",
-   "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/uJYh4tBK/servercore-fabric-1.5.8%2B1.21.4.jar",
-   "size": 902030,
-   "sha1": "f9c7fe0fcc84dc9a9fb6e3a0e2da23ec731bd78f"
   },
   {
    "file": "shulkerboxtooltip-fabric-5.2.6+1.21.4.jar",
