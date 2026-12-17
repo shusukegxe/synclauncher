@@ -212,6 +212,14 @@
    "version": "1.21.4",
    "puro": true,
    "servidor_dinamico": true
+  },
+  "guns1211": {
+   "nombre": "1.21.4 Terror Pro",
+   "ruta": "terrorpro",
+   "server": "",
+   "version": "1.21.1",
+   "puro": true,
+   "servidor_dinamico": true
   }
  }
 }

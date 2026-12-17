@@ -9380,5 +9380,193 @@
    "size": 2149128,
    "sha1": "1c7871b6af04edc8b8f0dbad12606d67f6118a11"
   }
+ ],
+ "guns1211": [
+  {
+   "file": "reimagined-intro-fabric-1.21.1-4.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/BsnF5g7E/versions/oGcRoERx/reimagined-intro-fabric-1.21.1-4.0.0.jar",
+   "size": 106287537,
+   "sha1": "36be51c08036416acf394f0351458eb2f1eb12b3"
+  },
+  {
+   "file": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+   "size": 122050,
+   "sha1": "80bcb46057b0f7b8c0e4995f5408d894af994257"
+  },
+  {
+   "file": "BetterPingDisplay-Fabric-1.21.1-1.1.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/BetterPingDisplay-Fabric-1.21.1-1.1.1.jar",
+   "size": 14850,
+   "sha1": "534ba30ec8a7ea23048a507d02a651b6ddcaf523"
+  },
+  {
+   "file": "Elite X Quality Guns Fabric v6.1 - 1.21.1 Hotfix.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/Elite%20X%20Quality%20Guns%20Fabric%20v6.1%20-%201.21.1%20Hotfix.jar",
+   "size": 80159320,
+   "sha1": "a7abf61d6e014b3d672beadc487429088166e294"
+  },
+  {
+   "file": "ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+   "size": 633065,
+   "sha1": "18bf1f21cd2db6dcd4e42db85eae54e2a49a48ee"
+  },
+  {
+   "file": "ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+   "size": 342235,
+   "sha1": "5067bdff1d5cc6d2dd89986f98bd8bd7ae62fb98"
+  },
+  {
+   "file": "Safra-fabric-1.21.1-3.3.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/Safra-fabric-1.21.1-3.3.jar",
+   "size": 975061,
+   "sha1": "d8a103502b82ee030cb3f6c026a6737c19e2ac82"
+  },
+  {
+   "file": "appleskin-fabric-mc1.21-3.0.6.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/appleskin-fabric-mc1.21-3.0.6.jar",
+   "size": 1082585,
+   "sha1": "97452cfadfde1f8f8c67838643019eabafa58fbb"
+  },
+  {
+   "file": "azurelib-fabric-1.21.1-3.1.22.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/azurelib-fabric-1.21.1-3.1.22.jar",
+   "size": 988774,
+   "sha1": "fdf8099faa3daee8aba999cf4ac291d9c40b7374"
+  },
+  {
+   "file": "cloth-config-15.0.166-fabric.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/cloth-config-15.0.166-fabric.jar",
+   "size": 1157952,
+   "sha1": "7953cdac56f2849b7232c68e8bebb9168c8e312f"
+  },
+  {
+   "file": "common-networking-fabric-1.0.21-1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/common-networking-fabric-1.0.21-1.21.1.jar",
+   "size": 26543,
+   "sha1": "2ff48203cec0247792234de3375b5db06ca42fb4"
+  },
+  {
+   "file": "entityculling-fabric-1.12.3-mc1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/entityculling-fabric-1.12.3-mc1.21.1.jar",
+   "size": 1536680,
+   "sha1": "f4e1efe2c9423c83b9caa61b19f82634a8d18528"
+  },
+  {
+   "file": "fabric-api-0.116.19+1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/fabric-api-0.116.19+1.21.1.jar",
+   "size": 2453994,
+   "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf"
+  },
+  {
+   "file": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+   "size": 8344584,
+   "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
+  },
+  {
+   "file": "ferritecore-7.0.3-fabric.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ferritecore-7.0.3-fabric.jar",
+   "size": 123450,
+   "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad"
+  },
+  {
+   "file": "hwg-fabric-1.21.1-3.0.5.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/hwg-fabric-1.21.1-3.0.5.jar",
+   "size": 937615,
+   "sha1": "b4c7ccb1617f4638d1c4506f41f884394ba6325d"
+  },
+  {
+   "file": "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+   "size": 2791343,
+   "sha1": "6776c0340845887477bfa463acc736ce7fcb6de5"
+  },
+  {
+   "file": "keybindfixplus-2.0.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/keybindfixplus-2.0.0.jar",
+   "size": 23486,
+   "sha1": "fcae7a2ed11ce0dd5cfb187d9b9e97b065b98294"
+  },
+  {
+   "file": "kohs_death_effects-2.2.1+mc1.21-1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/kohs_death_effects-2.2.1+mc1.21-1.21.1.jar",
+   "size": 4575851,
+   "sha1": "77d1239e817ee0472334991245f4cb45b51dacfa"
+  },
+  {
+   "file": "krypton-0.2.8.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/krypton-0.2.8.jar",
+   "size": 161045,
+   "sha1": "73e792eb5f120787becda4b87b6ff18b26caea50"
+  },
+  {
+   "file": "lithium-fabric-0.15.4+mc1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/lithium-fabric-0.15.4+mc1.21.1.jar",
+   "size": 797454,
+   "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63"
+  },
+  {
+   "file": "modernfix-fabric-5.25.1+mc1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/modernfix-fabric-5.25.1+mc1.21.1.jar",
+   "size": 471258,
+   "sha1": "4ab39e9c736e7204146792c545ec5b29fc0a3872"
+  },
+  {
+   "file": "modmenu-11.0.5.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/modmenu-11.0.5.jar",
+   "size": 975846,
+   "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d"
+  },
+  {
+   "file": "moreculling-fabric-1.21.1-1.0.11.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/moreculling-fabric-1.21.1-1.0.11.jar",
+   "size": 333742,
+   "sha1": "f962d360322dbc37146bf32391f80bef0d3491f3"
+  },
+  {
+   "file": "noisium-fabric-2.3.0+mc1.21-1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/noisium-fabric-2.3.0+mc1.21-1.21.1.jar",
+   "size": 216183,
+   "sha1": "642a672cfc60ff1e1262a39d7e160b1381c5120c"
+  },
+  {
+   "file": "placeholder-api-2.4.2+1.21.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/placeholder-api-2.4.2+1.21.jar",
+   "size": 232325,
+   "sha1": "aa1b9a49f9f190dfe4825c502b150817dd2998c3"
+  },
+  {
+   "file": "servercore-fabric-1.5.19+1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/servercore-fabric-1.5.19+1.21.1.jar",
+   "size": 897353,
+   "sha1": "a6982d25211a307416c6c050e41b087306caf6e8"
+  },
+  {
+   "file": "simpleblood-fabric-1.4.1+1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/simpleblood-fabric-1.4.1+1.21.1.jar",
+   "size": 1335117,
+   "sha1": "371f8871de591ecd09b7a2f93aa38d3c981253f4"
+  },
+  {
+   "file": "sodium-fabric-0.8.13+mc1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/sodium-fabric-0.8.13+mc1.21.1.jar",
+   "size": 1574609,
+   "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1"
+  },
+  {
+   "file": "tacz-refabricated-1.0.2-neo1.2.0-hotfix2+mc1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/tacz-refabricated-1.0.2-neo1.2.0-hotfix2+mc1.21.1.jar",
+   "size": 69076536,
+   "sha1": "e8c061aa9994a00cb565f4812c3f6a0e9077d1aa"
+  },
+  {
+   "file": "voicechat-fabric-1.21.1-2.6.28.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/voicechat-fabric-1.21.1-2.6.28.jar",
+   "size": 5389009,
+   "sha1": "1913a296f307f554f8956391f442f7f6f1cdb68d"
+  }
  ]
 }
