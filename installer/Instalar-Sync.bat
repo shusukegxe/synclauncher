@@ -1,6 +1,6 @@
 @echo off
 rem ============================================================
-rem  Sync - instalador del lanzador Bros 26.2 (sin permisos de admin)
+rem  Sync - instalador del lanzador (multi-version, sin permisos de admin)
 rem  Instala en %APPDATA%\AppSync, registra mcq:// y crea accesos directos
 rem ============================================================
 setlocal EnableDelayedExpansion
