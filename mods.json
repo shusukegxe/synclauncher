@@ -4406,6 +4406,30 @@
    "size": 31042,
    "sha1": "54171d2dc066ba1873af14136754eac27e667e3a",
    "destino": "shaderpacks"
+  },
+  {
+   "file": "ascenso-armaduras-0.3.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ascenso-armaduras-0.3.1.jar",
+   "size": 192875,
+   "sha1": "5a63edf662f89284864ec5bd8791fc08e894f0b9"
+  },
+  {
+   "file": "lana-a-hilo-1.0.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/lana-a-hilo-1.0.0.jar",
+   "size": 1244,
+   "sha1": "374ce31a9489edf6316fd17ee2914922d11b5ce5"
+  },
+  {
+   "file": "tratos-sin-esmeraldas-0.1.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/tratos-sin-esmeraldas-0.1.0.jar",
+   "size": 8851,
+   "sha1": "55145500cd2693f214e1e8cda64abeb060eed50b"
+  },
+  {
+   "file": "idk-fabric-1.0.0+1.21.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/idk-fabric-1.0.0%2B1.21.4.jar",
+   "size": 64305,
+   "sha1": "d6294b8e79746ad1fa8dd9cf8d5a4081f50b2bae"
   }
  ],
  "lite263": [
@@ -8739,6 +8763,30 @@
    "url": "https://cdn.modrinth.com/data/XtEbzMqr/versions/fnd8bmWi/Safra-fabric-1.21.4-3.0.jar",
    "size": 314337,
    "sha1": "30cfb70970512e423688f9fd1edf03191ed1a7bf"
+  },
+  {
+   "file": "ascenso-armaduras-0.3.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ascenso-armaduras-0.3.1.jar",
+   "size": 192875,
+   "sha1": "5a63edf662f89284864ec5bd8791fc08e894f0b9"
+  },
+  {
+   "file": "lana-a-hilo-1.0.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/lana-a-hilo-1.0.0.jar",
+   "size": 1244,
+   "sha1": "374ce31a9489edf6316fd17ee2914922d11b5ce5"
+  },
+  {
+   "file": "tratos-sin-esmeraldas-0.1.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/tratos-sin-esmeraldas-0.1.0.jar",
+   "size": 8851,
+   "sha1": "55145500cd2693f214e1e8cda64abeb060eed50b"
+  },
+  {
+   "file": "idk-fabric-1.0.0+1.21.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/idk-fabric-1.0.0%2B1.21.4.jar",
+   "size": 64305,
+   "sha1": "d6294b8e79746ad1fa8dd9cf8d5a4081f50b2bae"
   }
  ],
  "lan1214": [
@@ -9329,6 +9377,30 @@
    "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/reroll-trades-fabric-3.2.0-1.21.4.jar",
    "size": 130000,
    "sha1": "ed8aa15c5dc3ee68ef638a7840e44ca6d8aa537f"
+  },
+  {
+   "file": "ascenso-armaduras-0.3.1.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/ascenso-armaduras-0.3.1.jar",
+   "size": 192875,
+   "sha1": "5a63edf662f89284864ec5bd8791fc08e894f0b9"
+  },
+  {
+   "file": "lana-a-hilo-1.0.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/lana-a-hilo-1.0.0.jar",
+   "size": 1244,
+   "sha1": "374ce31a9489edf6316fd17ee2914922d11b5ce5"
+  },
+  {
+   "file": "tratos-sin-esmeraldas-0.1.0.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/tratos-sin-esmeraldas-0.1.0.jar",
+   "size": 8851,
+   "sha1": "55145500cd2693f214e1e8cda64abeb060eed50b"
+  },
+  {
+   "file": "idk-fabric-1.0.0+1.21.4.jar",
+   "url": "https://raw.githubusercontent.com/shusukegxe/modsitosde-miencraft-.v/main/idk-fabric-1.0.0%2B1.21.4.jar",
+   "size": 64305,
+   "sha1": "d6294b8e79746ad1fa8dd9cf8d5a4081f50b2bae"
   }
  ],
  "nuevos1214": [
