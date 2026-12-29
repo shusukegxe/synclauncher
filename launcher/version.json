@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-16-0000",
-  "sha256": "728a9319ff06b42aa0a9391af8d833d09274261db7e8b0a52099dde851b8bd3e",
+  "version": "2026-12-29-0000",
+  "sha256": "a227bfb6b5cebfc3d94a5e6b9b174f852199f9c14f05fa17b3384eb6ef4e5ffa",
   "url": "https://shusukegxe.github.io/synclauncher/installer/Instalador.exe",
-  "cambios": "fix runtime: no se confia en java sin release legible (1.21.4 con JRE 17) + verificacion del java recien bajado; instalador ya NO abre el juego solo (pedido del dueño)"
+  "cambios": "autorreparacion: boton Reparar instalacion + doctor de salud (0-100), descargas con reintentos y reanudacion, caches/opciones rotas se regeneran solas, crash con Reparar y reintentar; instalador reforzado: SIEMPRE limpia todo Sync viejo antes de instalar (carpetas, accesos, registro, temporales) con copias atomicas sha256"
 }

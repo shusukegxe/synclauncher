@@ -677,13 +677,19 @@ input::placeholder{color:var(--dim);opacity:.7}
         <p class="dim small">Si el server "no responde" para todos a la vez, la PC del host se durmió o se cayó un túnel: avisa en Discord y se revive al toque.</p>
       </div>
       <div class="help-block">
-        <h3>7 · Borrar todo y empezar de cero</h3>
+        <h3>7 · No abre o se cierra: Reparar (sin borrar nada)</h3>
+        <p class="dim">El launcher puede revisar y arreglar solo los archivos rotos (Java, juego, librerías, mods, texturas, ajustes). No toca tus mundos y antes guarda una copia de tus ajustes.</p>
+        <p><button class="btn" onclick="location.href='mcq://reparar'">Reparar instalación ahora</button></p>
+        <p class="dim small">También está el botón en <b>Ajustes → Reparar instalación</b>. Si el juego se cerró de golpe, la ventana del launcher trae <b>Reparar y reintentar</b>.</p>
+      </div>
+      <div class="help-block">
+        <h3>8 · Borrar todo y empezar de cero</h3>
         <div class="qa"><span class="tag">1</span><p class="dim">Cierra el juego y el launcher:</p></div>
         <div class="cmd"><code>taskkill /F /IM SyncApp.exe &amp; taskkill /F /IM javaw.exe</code><button data-copy="taskkill /F /IM SyncApp.exe & taskkill /F /IM javaw.exe">Copiar</button></div>
         <div class="qa"><span class="tag">2</span><p class="dim">Borra la carpeta del juego (elige la que tengas):</p></div>
         <div class="cmd"><code>%APPDATA%\AppSync</code><button data-copy="%APPDATA%\AppSync">Copiar</button></div>
         <div class="cmd"><code>%APPDATA%\SyncApp</code><button data-copy="%APPDATA%\SyncApp">Copiar</button></div>
-        <div class="qa"><span class="tag">3</span><p class="dim">Instala de nuevo con el <b>Instalador.exe</b> y JUGAR. (Esto borra también tus mundos de un jugador guardados ahí: solo como último recurso.)</p></div>
+        <div class="qa"><span class="tag">3</span><p class="dim">Instala de nuevo con el <b>Instalador.exe</b> y JUGAR. <b>Ojo:</b> el instalador <b>siempre</b> hace limpieza total antes de instalar — borra la carpeta del juego (incluidos tus mundos de un jugador y ajustes), la carpeta vieja, accesos directos y el registro del launcher — y después copia todo de cero. Si quieres conservar tus mundos, respáldalos antes (carpeta <code>saves</code>).</p></div>
       </div>
       <p class="dim small">¿Nada de esto funcionó? Manda al grupo: qué paso hiciste, en qué te quedaste y el javaw.log. — el MOD</p>
     </section>
@@ -717,7 +723,14 @@ input::placeholder{color:var(--dim);opacity:.7}
           <li>Se instala solo, registra el protocolo <b>mcq://</b> y te avisa con un ✓. Sin admins.</li>
           <li>Vuelve aquí y dale a <b>JUGAR</b> arriba. Eso es todo, siempre.</li>
         </ol>
+        <p class="dim small"><b>Ojo:</b> cada vez que abres el instalador hace <b>limpieza total</b> de lo anterior (carpeta del juego, mundos de un jugador, ajustes, accesos directos y registro) y después instala todo de cero. Si quieres conservar tus mundos, respalda la carpeta <code>saves</code> antes.</p>
         <p class="dim small">Si prefieres el clásico: el <b>MSI</b> tiene asistente y el <b>.bat</b> es el de toda la vida.</p>
+      </div>
+      <h2 class="sect">¿Algo no arranca? Reparar</h2>
+      <div class="panel">
+        <p class="dim small">El launcher revisa y arregla solo lo que esté roto: Java, el juego, librerías, mods, texturas y ajustes. <b>No borra tus mundos</b> (antes de tocar nada hace copia de tus ajustes).</p>
+        <button id="repararBtn" class="btn">Reparar instalación</button>
+        <p class="dim small">Se abre una ventanita que muestra lo que va arreglando. Cuando termine, dale a <b>JUGAR</b> otra vez.</p>
       </div>
       <h2 class="sect">Server</h2>
       <div class="panel">
@@ -1034,8 +1047,19 @@ function launch(qp){
   if (defInst && defInst.dinamico && state.serverAlt && !qp) qp = 'mp:' + state.serverAlt;
   if (qp) u += '&qp=' + encodeURIComponent(qp);
   if (state.test){ toast('PRUEBA · abriría: ' + u); return; }
+  // si el protocolo mcq:// no esta instalado, la pestana no pierde foco: a los 4 s
+  // avisamos con la salida (antes parecia que "no hacia nada")
+  let abrio = false;
+  const marcar = () => { abrio = true; };
+  window.addEventListener('blur', marcar, { once: true });
+  document.addEventListener('visibilitychange', marcar, { once: true });
   location.href = u;
   toast('Abriendo Minecraft… si Windows pregunta, dale a Abrir');
+  setTimeout(() => {
+    if (!abrio && !document.hidden){
+      toast('No se abrió nada: instala el launcher en Ajustes, o prueba «Reparar instalación» en Ajustes.');
+    }
+  }, 4000);
 }
 /* ---------- instancias (multi-pack) ---------- */
 async function loadInstancias(){
@@ -1536,6 +1560,14 @@ function init(){
     toast('Guardado ✓ — hola, ' + n);
   };
   $('#folderPick').onclick = pickFolder;
+  const btnReparar = $('#repararBtn');
+  if (btnReparar) btnReparar.onclick = () => {
+    let u = 'mcq://reparar';
+    if (state.inst) u += '?inst=' + encodeURIComponent(state.inst);
+    if (state.test){ toast('PRUEBA · abriría: ' + u); return; }
+    location.href = u;
+    toast('Abriendo el reparador… si Windows pregunta, dale a Abrir');
+  };
   $('#wizNext').onclick = () => {
     const n = $('#wizNick').value.trim();
     if (!validNick(n)){ $('#wizNickNote').textContent = 'Ese nombre no vale: 3 a 16 letras o números, sin espacios.'; return; }

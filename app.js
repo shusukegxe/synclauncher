@@ -6,14 +6,14 @@ const $$ = s => document.querySelectorAll(s);
 
 const state = {
   server: 'djibouti-entirety.tun.ply.gg:37484',
-  serverAlt: '0thbm253.free.tryportwarp.cc:13302',
+  serverAlt: 'djibouti-entirety.tun.ply.gg:37484',
   eagler: 'wss://jun-starting-big-nuclear.trycloudflare.com',  // cliente Eagler (wss del tunel)
   eaglerAlt: 'ws://192.168.1.204:54201',              // Eagler en la LAN del host
   bedrock: '0thbm253.free.tryportwarp.cc:13302',                                        // puerta Bedrock (se llena sola)
   eaglerWss: 'https://zoloft-protocol-cells-sauce.trycloudflare.com',  // respaldo wss://
-  panels: ['https://phone-intend-penetration-passengers.trycloudflare.com',
+  panels: ['https://fur-arch-stores-ate.trycloudflare.com',
            'http://127.0.0.1:5555', 'http://192.168.1.204:5555'],  // panel: publico + host
-  mapPublic: 'https://dialogue-nights-jackets-discuss.trycloudflare.com',
+  mapPublic: 'https://theatre-gordon-northern-shadows.trycloudflare.com',
   repoWeb: 'https://github.com/shusukegxe/synclauncher',
   repoAvisos: 'shusukegxe/synclauncher',
   repo: 'shusukegxe/modsitosde-miencraft-.v',
@@ -296,8 +296,16 @@ function launch(qp) {
   if (defInst && defInst.dinamico && state.serverAlt && !qp) qp = 'mp:' + state.serverAlt;
   if (qp) u += '&qp=' + encodeURIComponent(qp);
   if (state.test) { toast('PRUEBA · abriría: ' + u); return; }
+  // si el protocolo mcq:// no esta instalado, la pestana no pierde foco: avisar
+  let abrio = false;
+  const marcar = () => { abrio = true; };
+  window.addEventListener('blur', marcar, { once: true });
+  document.addEventListener('visibilitychange', marcar, { once: true });
   location.href = u;
   toast('Abriendo Minecraft… si Windows pregunta, dale a Abrir');
+  setTimeout(() => {
+    if (!abrio && !document.hidden) toast('No se abrió nada: instala el launcher en Ajustes, o prueba «Reparar instalación».');
+  }, 4000);
 }
 
 /* ---------- instancias (multi-pack) ---------- */
