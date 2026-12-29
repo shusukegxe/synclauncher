@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-29-0000",
-  "sha256": "a227bfb6b5cebfc3d94a5e6b9b174f852199f9c14f05fa17b3384eb6ef4e5ffa",
+  "version": "2026-12-29-1200",
+  "sha256": "7a05c2afdead158f9fb46663fd5c4865cfa130b2025dc985cbe72ae61861d207",
   "url": "https://shusukegxe.github.io/synclauncher/installer/Instalador.exe",
-  "cambios": "autorreparacion: boton Reparar instalacion + doctor de salud (0-100), descargas con reintentos y reanudacion, caches/opciones rotas se regeneran solas, crash con Reparar y reintentar; instalador reforzado: SIEMPRE limpia todo Sync viejo antes de instalar (carpetas, accesos, registro, temporales) con copias atomicas sha256"
+  "cambios": "URGENTE: el instalador ya NO borra mundos (preserva las carpetas saves, game/saves e instances/*/saves) — sigue limpiando todo lo demas de Sync antes de instalar; instalador reforzado con copias atomicas sha256; launcher con autorreparacion (reparar/doctor), descargas con reintentos y resume, crash con Reparar y reintentar"
 }
