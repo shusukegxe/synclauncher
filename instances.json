@@ -56,10 +56,10 @@
    "servidor_dinamico": true
   },
   "terrorpro": {
-   "nombre": "1.21.4 Terror Pro",
+   "nombre": "1.21.1 Terror Pro",
    "ruta": "terrorpro",
    "server": "0thbm253.free.tryportwarp.cc:13302",
-   "version": "1.21.4",
+   "version": "1.21.1",
    "puro": true,
    "servidor_dinamico": true
   },
@@ -190,18 +190,18 @@
    "puro": true
   },
   "lite1214": {
-   "nombre": "1.21.4 Lite",
+   "nombre": "1.21.1 Lite",
    "ruta": "lite1214",
    "server": "0thbm253.free.tryportwarp.cc:13302",
-   "version": "1.21.4",
+   "version": "1.21.1",
    "puro": true,
    "servidor_dinamico": true
   },
   "lan1214": {
-   "nombre": "1.21.4 Terror Pro",
+   "nombre": "1.21.1 Terror Pro",
    "ruta": "terrorpro",
    "server": "",
-   "version": "1.21.4",
+   "version": "1.21.1",
    "puro": true,
    "servidor_dinamico": true
   },
