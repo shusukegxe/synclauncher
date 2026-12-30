@@ -165,6 +165,14 @@
    "loader": "fabric",
    "puro": true
   },
+  "fabric1211": {
+    "nombre": "1.21.1 Fabric",
+    "ruta": "fabric1211",
+    "server": "",
+    "version": "1.21.1",
+    "loader": "fabric",
+    "puro": true
+  },
   "p165": {
    "nombre": "1.16.5 P2P",
    "ruta": "p165",

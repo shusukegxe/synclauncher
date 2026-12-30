@@ -8084,6 +8084,266 @@
    "sha1": "0dfa8b03ed408fb7fdada29e01cfebba02af1049"
   }
  ],
+ "fabric1211": [
+  {
+   "file": "AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/fM515JnW/versions/TU7GvIBB/AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar",
+   "size": 85242600,
+   "sha1": "505642cd6b1544c495efcebf0ec56f24c22379d2"
+  },
+  {
+   "file": "appleskin-fabric-mc1.21-3.0.6.jar",
+   "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar",
+   "size": 1082585,
+   "sha1": "97452cfadfde1f8f8c67838643019eabafa58fbb"
+  },
+  {
+   "file": "BadOptimizations-3.0.3-1.20.6-1.21.8.jar",
+   "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/W4WjnUi6/BadOptimizations-3.0.3-1.20.6-1.21.8.jar",
+   "size": 122628,
+   "sha1": "a0ed1398f7b6a276635bfdccdebc46789c28e9fb"
+  },
+  {
+   "file": "c2me-fabric-mc1.21.1-0.4.0-alpha.0.30.jar",
+   "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/KxcgERSN/c2me-fabric-mc1.21.1-0.4.0-alpha.0.30.jar",
+   "size": 3810456,
+   "sha1": "7ce266eb1d7ff617751ed1f0ebb203662ed641b3"
+  },
+  {
+   "file": "carryon-fabric-1.21.1-2.2.8.jar",
+   "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/ortckY6P/carryon-fabric-1.21.1-2.2.8.jar",
+   "size": 374793,
+   "sha1": "8f08766e92f4b99dfa09ae8b704c185b5b9a31c0"
+  },
+  {
+   "file": "chat_heads-0.15.9-fabric-1.21.jar",
+   "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/efOFlch5/chat_heads-0.15.9-fabric-1.21.jar",
+   "size": 86984,
+   "sha1": "e69497770e95c540e6856c2f4eaa6437d9738f54"
+  },
+  {
+   "file": "cloth-config-15.0.166-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar",
+   "size": 1157952,
+   "sha1": "7953cdac56f2849b7232c68e8bebb9168c8e312f"
+  },
+  {
+   "file": "Clumps-fabric-1.21.1-19.0.0.1.jar",
+   "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/3ene3W1l/Clumps-fabric-1.21.1-19.0.0.1.jar",
+   "size": 20723,
+   "sha1": "14628ba309d876cfefc4cef864a66ef12812066c"
+  },
+  {
+   "file": "continuity-3.0.0+1.21.jar",
+   "url": "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar",
+   "size": 1014044,
+   "sha1": "c7f09b53512604c2ba6803b1247bc70e4d0f8f8c"
+  },
+  {
+   "file": "CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/FnfWJFcY/CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar",
+   "size": 1265376,
+   "sha1": "aebb774cc06773e20eb42170776703ee8915152c"
+  },
+  {
+   "file": "CustomSkinLoader_Universal-15.2.jar",
+   "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/MIqTJrm5/CustomSkinLoader_Universal-15.2.jar",
+   "size": 224975,
+   "sha1": "3f9da8a0969866b264eab3519638e4a31c1e6c6f"
+  },
+  {
+   "file": "dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/GBH14HiF/dynamic-fps-3.11.4%2Bminecraft-1.21.0-fabric.jar",
+   "size": 217532,
+   "sha1": "c0ee92c6d8a48e077aa9b02f3470619eab17d59c"
+  },
+  {
+   "file": "entity_model_features-3.3.17-1.21-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/VE3yM5zj/entity_model_features-3.3.17-1.21-fabric.jar",
+   "size": 676268,
+   "sha1": "a4625827b49ab6c8f5058872cb97f69eb7620c83"
+  },
+  {
+   "file": "entityculling-fabric-1.12.3-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/THpz6wLh/entityculling-fabric-1.12.3-mc1.21.1.jar",
+   "size": 1536680,
+   "sha1": "f4e1efe2c9423c83b9caa61b19f82634a8d18528"
+  },
+  {
+   "file": "entity_texture_features-7.2.11-1.21-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/O5yHc5yn/entity_texture_features-7.2.11-1.21-fabric.jar",
+   "size": 830397,
+   "sha1": "2b66b6b02b3122118ec72d0023633b6c41f3e24e"
+  },
+  {
+   "file": "fabric-api-0.116.19+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+   "size": 2453994,
+   "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf"
+  },
+  {
+   "file": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+   "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+   "size": 8344584,
+   "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
+  },
+  {
+   "file": "fast-ip-ping-v1.0.13-mc1.21.1-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/2mnTqHwL/fast-ip-ping-v1.0.13-mc1.21.1-fabric.jar",
+   "size": 10203,
+   "sha1": "e844b5bdd684a95080cc7037542cb2f7e2a4da4c"
+  },
+  {
+   "file": "ferritecore-7.0.3-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
+   "size": 123450,
+   "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad"
+  },
+  {
+   "file": "fzzy_config-0.7.7+1.21.jar",
+   "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/zFccjYag/fzzy_config-0.7.7%2B1.21.jar",
+   "size": 2387721,
+   "sha1": "5e96a2f5b0a26417c7f10f5bdbeaa62ec4ec4cd9"
+  },
+  {
+   "file": "ImmediatelyFast-Fabric-1.6.16+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/ttpvWBTI/ImmediatelyFast-Fabric-1.6.16%2B1.21.1.jar",
+   "size": 341187,
+   "sha1": "f2000731fb13e2b33093989edea7eb73f559db75"
+  },
+  {
+   "file": "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
+   "size": 2791343,
+   "sha1": "6776c0340845887477bfa463acc736ce7fcb6de5"
+  },
+  {
+   "file": "lambdynamiclights-4.8.12+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+   "size": 2023379,
+   "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3"
+  },
+  {
+   "file": "lithium-fabric-0.15.4+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+   "size": 797454,
+   "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63"
+  },
+  {
+   "file": "lithostitched-1.8.1-fabric-21.1.jar",
+   "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/GZFp8lnS/lithostitched-1.8.1-fabric-21.1.jar",
+   "size": 1015426,
+   "sha1": "f295e89ad7f18a2ba20da2deb33efabfbe63ed43"
+  },
+  {
+   "file": "modernfix-fabric-5.25.1+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/NnNX8LBn/modernfix-fabric-5.25.1%2Bmc1.21.1.jar",
+   "size": 471258,
+   "sha1": "4ab39e9c736e7204146792c545ec5b29fc0a3872"
+  },
+  {
+   "file": "modmenu-11.0.5.jar",
+   "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar",
+   "size": 975846,
+   "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d"
+  },
+  {
+   "file": "moreculling-fabric-1.21.1-1.0.11.jar",
+   "url": "https://cdn.modrinth.com/data/51shyZVL/versions/zze1l7gB/moreculling-fabric-1.21.1-1.0.11.jar",
+   "size": 333742,
+   "sha1": "f962d360322dbc37146bf32391f80bef0d3491f3"
+  },
+  {
+   "file": "mru-1.0.49+1.21.1-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/SNVQ2c0g/versions/Nkc35SzQ/mru-1.0.49%2B1.21.1-fabric.jar",
+   "size": 249402,
+   "sha1": "b4470277a9948cd9c7d2ecd7420db34dd6bd6ac9"
+  },
+  {
+   "file": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+   "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/2C41Q8WX/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+   "size": 46623,
+   "sha1": "a8bb6e25807682e72c23bf4065f3cd5f6373ece3"
+  },
+  {
+   "file": "particle_core-0.3.3+1.21.jar",
+   "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/mau4pnKr/particle_core-0.3.3%2B1.21.jar",
+   "size": 147812,
+   "sha1": "21134697c26b73cde41d1575c725ab30736d6b17"
+  },
+  {
+   "file": "placeholder-api-2.4.2+1.21.jar",
+   "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar",
+   "size": 232325,
+   "sha1": "aa1b9a49f9f190dfe4825c502b150817dd2998c3"
+  },
+  {
+   "file": "Safra-fabric-1.21.1-3.3.jar",
+   "url": "https://cdn.modrinth.com/data/XtEbzMqr/versions/a0VSill1/Safra-fabric-1.21.1-3.3.jar",
+   "size": 975061,
+   "sha1": "d8a103502b82ee030cb3f6c026a6737c19e2ac82"
+  },
+  {
+   "file": "servercore-fabric-1.5.19+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/GQ2a51Rl/servercore-fabric-1.5.19%2B1.21.1.jar",
+   "size": 897353,
+   "sha1": "a6982d25211a307416c6c050e41b087306caf6e8"
+  },
+  {
+   "file": "sodium-extra-fabric-0.9.7+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/UsLjElKS/sodium-extra-fabric-0.9.7%2Bmc1.21.1.jar",
+   "size": 492969,
+   "sha1": "9d0cc39450b436230f7902619273111734ec27cb"
+  },
+  {
+   "file": "sodium-fabric-0.8.15+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar",
+   "size": 1578370,
+   "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455"
+  },
+  {
+   "file": "sound-physics-remastered-fabric-1.21.1-1.5.5.jar",
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/6O6AtcYQ/sound-physics-remastered-fabric-1.21.1-1.5.5.jar",
+   "size": 208729,
+   "sha1": "af3e76f92b6de5aa5c8df8a5d41a6dec7fae4d90"
+  },
+  {
+   "file": "sounds-3.0.0+1.21.1-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/ZouiUX7t/versions/e1KnQhyc/sounds-3.0.0%2B1.21.1-fabric.jar",
+   "size": 8244163,
+   "sha1": "a0978239c00021deb0a9184afba3c682747be5bd"
+  },
+  {
+   "file": "Terralith_1.21.x_v2.6.2.jar",
+   "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/eWDLFabb/Terralith_1.21.x_v2.6.2.jar",
+   "size": 2813817,
+   "sha1": "c200e0c01f48aecd7f34c4be337d8ff65b60c2dc"
+  },
+  {
+   "file": "veinminer-fabric-2.14.1+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/54SOuTss/veinminer-fabric-2.14.1%2B1.21.1.jar",
+   "size": 1300728,
+   "sha1": "494c3be5564ae7f147fd97ffcc06df248f469887"
+  },
+  {
+   "file": "xaerominimap-fabric-1.21.1-26.6.0.jar",
+   "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar",
+   "size": 2234556,
+   "sha1": "5fbb03dd3f22c0c3d5466d1366222d7d277a8df3"
+  },
+  {
+   "file": "xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+   "size": 1456162,
+   "sha1": "db7ad23fe512dbc13a8286844fd9277c08a7ef5a"
+  },
+  {
+   "file": "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
+   "size": 1131265,
+   "sha1": "e075503382f70715ab9fc6f66d603397a86eb3e0"
+  }
+ ],
  "p165": [
   {
    "file": "Safra-fabric-1.16.5-3.0.jar",
