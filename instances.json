@@ -173,6 +173,14 @@
    "loader": "fabric",
    "puro": true
   },
+  "p189": {
+   "nombre": "1.8.9 P2P",
+   "ruta": "p189",
+   "server": "",
+   "version": "1.8.9",
+   "loader": "fabric",
+   "puro": true
+  },
   "forge1201": {
    "nombre": "1.20.1 Forge",
    "ruta": "forge1201",

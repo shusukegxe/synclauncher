@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-29-1200",
-  "sha256": "7a05c2afdead158f9fb46663fd5c4865cfa130b2025dc985cbe72ae61861d207",
+  "version": "2026-12-30-0000",
+  "sha256": "72bd2739cf11ded6d034e078cba2449d6b14bfa4b0b912015af1176ef2f6f7e8",
   "url": "https://shusukegxe.github.io/synclauncher/installer/Instalador.exe",
-  "cambios": "URGENTE: el instalador ya NO borra mundos (preserva las carpetas saves, game/saves e instances/*/saves) — sigue limpiando todo lo demas de Sync antes de instalar; instalador reforzado con copias atomicas sha256; launcher con autorreparacion (reparar/doctor), descargas con reintentos y resume, crash con Reparar y reintentar"
+  "cambios": "MC 1.8.9 (Legacy Fabric): el launcher elige meta.legacyfabric.net para <1.14, respeta LWJGL 2.x (no lo swapea a 3.3.3), maven por grupo (fabricmc/legacyfabric), native-windows-${arch}->64 y dedup de libs por version mayor; nueva instancia 1.8.9 P2P (p189)"
 }

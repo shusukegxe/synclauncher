@@ -8313,6 +8313,105 @@
    "deps": []
   }
  ],
+ "p189": [
+  {
+   "file": "legacy-fabric-api-1.13.5.jar",
+   "url": "https://cdn.modrinth.com/data/9CJED7xi/versions/Znk9CSGQ/legacy-fabric-api-1.13.5.jar",
+   "size": 1992764,
+   "sha1": "0fdd09f7a75e33eef8fac7b182e8aa2466dc9c30"
+  },
+  {
+   "file": "legacy-vanillafix-1.0.9+1.8.9.jar",
+   "url": "https://cdn.modrinth.com/data/kzsy7on5/versions/CASpOXB7/legacy-vanillafix-1.0.9%2B1.8.9.jar",
+   "size": 69016,
+   "sha1": "e6c8caef5c46228837b883e8d103e82984658f12"
+  },
+  {
+   "file": "legacyfix-26.11.2.jar",
+   "url": "https://cdn.modrinth.com/data/siR15Ede/versions/Sif5nzHO/legacyfix-26.11.2.jar",
+   "size": 1084666,
+   "sha1": "9697c267a6fd900d73e6017cfc920b52681b55a2"
+  },
+  {
+   "file": "phosphor-legacy-0.1.5+1.8.9.jar",
+   "url": "https://cdn.modrinth.com/data/fLCmgUPa/versions/UdBfSdpd/phosphor-legacy-0.1.5%2B1.8.9.jar",
+   "size": 70221,
+   "sha1": "54c259b7a0a5065dcc439b3cf45b82db003a9dc2"
+  },
+  {
+   "file": "legacy-modmenu-1.1.0.jar",
+   "url": "https://cdn.modrinth.com/data/XzTYkVLx/versions/r7PigOJk/legacy-modmenu-1.1.0.jar",
+   "size": 235177,
+   "sha1": "85ed4b320211a7592df97a013a27de171be3e870"
+  },
+  {
+   "file": "BetterPingDisplay-Fabric-1.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/VCscTdxR/versions/uUNcjhcy/BetterPingDisplay-Fabric-1.1.1.jar",
+   "size": 15127,
+   "sha1": "d4da695502fab96e6e77d6a4730186a9caf6955f"
+  },
+  {
+   "file": "CrashAssistant-fabric-1.8.9-1.11.12.jar",
+   "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/53248Chv/CrashAssistant-fabric-1.8.9-1.11.12.jar",
+   "size": 3702436,
+   "sha1": "2f86c43817e9b52ebadc821b41b54f58395b1156"
+  },
+  {
+   "file": "zume-1.2.2.jar",
+   "url": "https://cdn.modrinth.com/data/o6qsdrrQ/versions/Rh2ImJ86/zume-1.2.2.jar",
+   "size": 99445,
+   "sha1": "cbd353ee0e2a35d122a758b9cbb26b2f54145f3f"
+  },
+  {
+   "file": "e4mc-retro_fabric-1.0.2+1.8.x.jar",
+   "url": "https://cdn.modrinth.com/data/L6TtRc14/versions/PgtUGrDb/e4mc-retro_fabric-1.0.2%2B1.8.x.jar",
+   "size": 17855000,
+   "sha1": "6bd0eb127b045c2d86098ee114a729087a14c616"
+  },
+  {
+   "file": "ViaFabric-0.4.21+130-legacy.jar",
+   "url": "https://cdn.modrinth.com/data/YlKdE5VK/versions/jIfyL2G3/ViaFabric-0.4.21%2B130-legacy.jar",
+   "size": 7295687,
+   "sha1": "1b4c77ae1e502bdbe722e365118c04bb67f7efad"
+  },
+  {
+   "file": "CustomSkinLoader_Universal-15.2.jar",
+   "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/MIqTJrm5/CustomSkinLoader_Universal-15.2.jar",
+   "size": 224975,
+   "sha1": "3f9da8a0969866b264eab3519638e4a31c1e6c6f"
+  },
+  {
+   "file": "yosbr-0.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/WwbubTsV/versions/0.1.1/yosbr-0.1.1.jar",
+   "size": 19206,
+   "sha1": "0643830cab952fc96872702e681b863b550c8530"
+  },
+  {
+   "file": "ModernKeyBinding-LegacyFabric-1.8.9-1.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/rQszQPD2/versions/wnjUlCj5/ModernKeyBinding-LegacyFabric-1.8.9-1.0.0.jar",
+   "size": 50249,
+   "sha1": "65053c5da3877fa0333b61d7e61425a0e5ba5bad"
+  },
+  {
+   "file": "fpsdisplay-3.1.0+1.8.9.jar",
+   "url": "https://cdn.modrinth.com/data/DIlqwRFH/versions/G0lqK9Js/fpsdisplay-3.1.0%2B1.8.9.jar",
+   "size": 20738,
+   "sha1": "c8ae95470a2f1eda358e9231eeee0fa183e216e0"
+  },
+  {
+   "file": "Ksyxis-1.4.6.jar",
+   "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
+   "size": 23873,
+   "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f"
+  },
+  {
+   "file": "options.txt",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/p189/options.txt",
+   "size": 185,
+   "sha1": "8746ce4891b32e8254215540aa72c8b2ef3a8083",
+   "destino": "raiz"
+  }
+ ],
  "forge1201": [
   {
    "file": "Clumps-forge-1.20.1-12.0.0.4.jar",
