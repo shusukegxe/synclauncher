@@ -8086,6 +8086,96 @@
  ],
  "fabric1211": [
   {
+   "file": "watut-fabric-1.21.0-1.2.7.jar",
+   "url": "https://cdn.modrinth.com/data/AtB5mHky/versions/iHAQTK0N/watut-fabric-1.21.0-1.2.7.jar",
+   "size": 839492,
+   "sha1": "31d06c335b9a3a9fd649e8f4518aaf5a65630f57"
+  },
+  {
+   "file": "coroutil-fabric-1.21.1-1.3.8.jar",
+   "url": "https://cdn.modrinth.com/data/rLLJ1OZM/versions/U0NUocji/coroutil-fabric-1.21.1-1.3.8.jar",
+   "size": 2956258,
+   "sha1": "1bb71c0df6959b06915d6d62b8040aa0892f08ae"
+  },
+  {
+   "file": "Geophilic v3.7.mod.jar",
+   "url": "https://cdn.modrinth.com/data/hl5OLM95/versions/5kFV8CEz/Geophilic%20v3.7.mod.jar",
+   "size": 1115993,
+   "sha1": "4d668978e18b450c030ed4be096fce52d3a9ceca"
+  },
+  {
+   "file": "YungsCaveBiomes-1.21.1-Fabric-3.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/cs7iGVq1/versions/geZa9lJS/YungsCaveBiomes-1.21.1-Fabric-3.1.1.jar",
+   "size": 13130733,
+   "sha1": "cffaf7a9f2184d6a19255802eac7f9a0b9acaf52"
+  },
+  {
+   "file": "TerraBlender-fabric-1.21.1-4.1.0.8.jar",
+   "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/XNtIBXyQ/TerraBlender-fabric-1.21.1-4.1.0.8.jar",
+   "size": 337990,
+   "sha1": "4a969dae334681103d3a0977b9448be0c7f4fe07"
+  },
+  {
+   "file": "YungsApi-1.21.1-Fabric-5.1.9.jar",
+   "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/9rzwORd6/YungsApi-1.21.1-Fabric-5.1.9.jar",
+   "size": 1284146,
+   "sha1": "28f46d1f21cf5b1ccb2efbccda6ba66ab2168407"
+  },
+  {
+   "file": "YungsBetterMineshafts-1.21.1-Fabric-5.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/4ybDuGhA/YungsBetterMineshafts-1.21.1-Fabric-5.1.1.jar",
+   "size": 615927,
+   "sha1": "109ff2fb19cd42d1731ea4ed17efbd9b5c1187dc"
+  },
+  {
+   "file": "YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar",
+   "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/fQ7EjDPE/YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar",
+   "size": 909660,
+   "sha1": "1596a14713ed6c1d9deb5a3a328774e9bfa39de6"
+  },
+  {
+   "file": "YungsBetterNetherFortresses-1.21.1-Fabric-3.1.5.jar",
+   "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/gxBGYcIL/YungsBetterNetherFortresses-1.21.1-Fabric-3.1.5.jar",
+   "size": 736418,
+   "sha1": "99096e90aba45f3fb4eec5b9daa8acdb6497fa72"
+  },
+  {
+   "file": "t_and_t-fabric-neoforge-1.13.11.jar",
+   "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/DZxwgj6V/t_and_t-fabric-neoforge-1.13.11.jar",
+   "size": 3553006,
+   "sha1": "8f00e36a11568c0b66bbdf5c0e9ee492e511b303"
+  },
+  {
+   "file": "cristellib-fabric-1.21.1-3.1.7.jar",
+   "url": "https://cdn.modrinth.com/data/cl223EMc/versions/K1dyr5gj/cristellib-fabric-1.21.1-3.1.7.jar",
+   "size": 584853,
+   "sha1": "4f966c3efd6ecfe679aac64ba7c6f4d4a648ad5b"
+  },
+  {
+   "file": "naturalist-2.1.3-fabric-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/xHibx6nP/naturalist-2.1.3-fabric-1.21.1.jar",
+   "size": 16937057,
+   "sha1": "195236ed780b1ef87cd9649bb879e33039f85c5c"
+  },
+  {
+   "file": "CreeperOverhaul-fabric-1.21.1-4.0.6.jar",
+   "url": "https://cdn.modrinth.com/data/MI1LWe93/versions/O6yuPiE8/CreeperOverhaul-fabric-1.21.1-4.0.6.jar",
+   "size": 1180412,
+   "sha1": "1e12b0d7c310ad60bd648dd97cbc459ab57eaa38"
+  },
+  {
+   "file": "resourcefulconfig-fabric-1.21-3.0.11.jar",
+   "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/dQh99ERC/resourcefulconfig-fabric-1.21-3.0.11.jar",
+   "size": 345396,
+   "sha1": "f6a0df7cf464d1c94458ef075bead82033add9c9"
+  },
+  {
+   "file": "geckolib-fabric-1.21.1-4.9.6.jar",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar",
+   "size": 669054,
+   "sha1": "8cad3c9fb8a9005fc9ce8f7f115f4186fac01c7a"
+  },
+  {
    "file": "tectonic-3.0.28-fabric-21.1.jar",
    "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/WdDiEKMn/tectonic-3.0.28-fabric-21.1.jar",
    "size": 458013,
