@@ -8266,6 +8266,13 @@
    "sha1": "8f08766e92f4b99dfa09ae8b704c185b5b9a31c0"
   },
   {
+   "file": "carryon-common.json",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/fabric1211/carryon-common.json",
+   "size": 11463,
+   "sha1": "4563fa0dde6350f3ef8a566c56dbece12578aa14",
+   "destino": "config"
+  },
+  {
    "file": "chat_heads-0.15.9-fabric-1.21.jar",
    "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/efOFlch5/chat_heads-0.15.9-fabric-1.21.jar",
    "size": 86984,
