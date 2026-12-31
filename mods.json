@@ -8086,6 +8086,25 @@
  ],
  "fabric1211": [
   {
+   "file": "collective-1.21.1-9.13.jar",
+   "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/dJCXJcx2/collective-1.21.1-9.13.jar",
+   "size": 1844368,
+   "sha1": "c78679b3082ab33efa690f452e2a4c67e22e0752"
+  },
+  {
+   "file": "treeharvester-1.21.1-11.2.jar",
+   "url": "https://cdn.modrinth.com/data/abooMhox/versions/KArMrypC/treeharvester-1.21.1-11.2.jar",
+   "size": 167973,
+   "sha1": "1deb2aa4cf29962dc08c3b058b42991e2f2b8a11"
+  },
+  {
+   "file": "serilum/treeharvester.json",
+   "url": "https://raw.githubusercontent.com/shusukegxe/synclauncher/main/configs/fabric1211/serilum/treeharvester.json",
+   "size": 5298,
+   "sha1": "8430eccdda9feede0a928996377fca9188c33adf",
+   "destino": "config"
+  },
+  {
    "file": "watut-fabric-1.21.0-1.2.7.jar",
    "url": "https://cdn.modrinth.com/data/AtB5mHky/versions/iHAQTK0N/watut-fabric-1.21.0-1.2.7.jar",
    "size": 839492,
