@@ -244,6 +244,14 @@
    "version": "1.21.1",
    "puro": true,
    "servidor_dinamico": true
+  },
+  "realista1211": {
+   "nombre": "1.21.1 Realista",
+   "ruta": "realista1211",
+   "server": "",
+   "version": "1.21.1",
+   "loader": "fabric",
+   "puro": true
   }
  }
 }
